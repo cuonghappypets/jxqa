@@ -1,0 +1,6965 @@
+{
+  "schema": "jxqa.verified-overrides.v1",
+  "source_sha256": "63FF1592A67A3237C978B2A0001AFF56DAEB8447930408EE1824F642A240636D",
+  "map_audit": {
+    "schema": "jxqa.map-npc-evidence.v1",
+    "source": {
+      "pak/maps.pak": "CC20687FDCC0C0D566C804CCB14C3FEEB98479246CE21B0C87C77E063B150DBF",
+      "pak/maps.pak.txt": "419F740C1F882EB46F13869EADA7B998F4CB5B875B24EDAC4EDCC96D9746F979",
+      "settings/maplist.ini": "7892401A2ACC8B4B9D741D3D51FC73DC50A3360DB904F981DC1DF3E7A7D9FE04",
+      "lang/vn/replacename_npc.txt": "2B3C2DC7FF1880F65CA3A79DBB4BFE5C0A63584D404BADAAF9DD502EDB251DD9",
+      "package.ini": "E784CECA55031A7A6A1047ED28561753A9913C9AB354EA1CEED25113284B9696"
+    },
+    "stats": {
+      "mapped_regions": 83513,
+      "crc_verified_regions": 29466,
+      "parsed_regions": 29465
+    },
+    "parse_errors": {
+      "NPC script layout mismatch": 1
+    },
+    "limits": "Static NPC placement only; no runtime spawn, walkability or task eligibility claim. x/y are integer world units divided by 32; cross-check against guide anchors before use."
+  },
+  "repairs": {
+    "349": {
+      "mode": "faction",
+      "group": 0,
+      "category": 6,
+      "original_fields": [
+        "§Õn La H¸n ®­êng gÆp HuyÒn Nan",
+        "",
+        0,
+        0,
+        103,
+        202,
+        192
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 110,
+        "x": 1605,
+        "y": 3195,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Huyền Nan ở La Hán Đường (map 110), không phải map 103.",
+      "placement": {
+        "name": "Huyền Nan",
+        "name_gbk_hex": "d0fec4d1",
+        "map_ids": [
+          110
+        ],
+        "raw_x": 51373,
+        "raw_y": 102249,
+        "x": 1605,
+        "y": 3195,
+        "template": 70,
+        "region": "\\maps\\中原北区\\少林派\\罗汉堂\\v_099\\100_region_s.dat",
+        "pack_id": "11e207db",
+        "crc32": "78235d8c",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÂÞººÌÃ/npc/Â·ÈË_ÐþÄÑ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÂÞººÌÃ/npc/Â·ÈË_ÐþÄÑ.lua",
+        "sha256": "8C33EE7430A5A1EAFDD926B5D9D03F261FEBE3732C2ECEAF08FC04F062D76D30",
+        "task": 7,
+        "item": null,
+        "matching_lines": [
+          15,
+          45,
+          60,
+          75
+        ]
+      }
+    },
+    "351": {
+      "mode": "faction",
+      "group": 0,
+      "category": 6,
+      "original_fields": [
+        "Mang 4 b¶o vËt vÒ cho HuyÒn Nan, hoµn thµnh nhiÖm vô",
+        0,
+        0,
+        103,
+        202,
+        192
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 110,
+        "x": 1605,
+        "y": 3195,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Huyền Nan ở La Hán Đường (map 110), không phải map 103.",
+      "placement": {
+        "name": "Huyền Nan",
+        "name_gbk_hex": "d0fec4d1",
+        "map_ids": [
+          110
+        ],
+        "raw_x": 51373,
+        "raw_y": 102249,
+        "x": 1605,
+        "y": 3195,
+        "template": 70,
+        "region": "\\maps\\中原北区\\少林派\\罗汉堂\\v_099\\100_region_s.dat",
+        "pack_id": "11e207db",
+        "crc32": "78235d8c",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÂÞººÌÃ/npc/Â·ÈË_ÐþÄÑ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÂÞººÌÃ/npc/Â·ÈË_ÐþÄÑ.lua",
+        "sha256": "8C33EE7430A5A1EAFDD926B5D9D03F261FEBE3732C2ECEAF08FC04F062D76D30",
+        "task": 7,
+        "item": null,
+        "matching_lines": [
+          15,
+          45,
+          60,
+          75
+        ]
+      }
+    },
+    "363": {
+      "mode": "faction",
+      "group": 0,
+      "category": 8,
+      "original_fields": [
+        "§Õn La H¸n ®­êng gÆp HuyÒn Nan",
+        "",
+        0,
+        0,
+        103,
+        202,
+        192
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 110,
+        "x": 1605,
+        "y": 3195,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Huyền Nan ở La Hán Đường (map 110), không phải map 103.",
+      "placement": {
+        "name": "Huyền Nan",
+        "name_gbk_hex": "d0fec4d1",
+        "map_ids": [
+          110
+        ],
+        "raw_x": 51373,
+        "raw_y": 102249,
+        "x": 1605,
+        "y": 3195,
+        "template": 70,
+        "region": "\\maps\\中原北区\\少林派\\罗汉堂\\v_099\\100_region_s.dat",
+        "pack_id": "11e207db",
+        "crc32": "78235d8c",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÂÞººÌÃ/npc/Â·ÈË_ÐþÄÑ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÂÞººÌÃ/npc/Â·ÈË_ÐþÄÑ.lua",
+        "sha256": "8C33EE7430A5A1EAFDD926B5D9D03F261FEBE3732C2ECEAF08FC04F062D76D30",
+        "task": 122,
+        "item": null,
+        "matching_lines": [
+          16,
+          23,
+          69,
+          88,
+          90
+        ]
+      }
+    },
+    "369": {
+      "mode": "faction",
+      "group": 0,
+      "category": 8,
+      "original_fields": [
+        "B¸o tin cho HuyÒn Nan, hoµn thµnh nhiÖm vô",
+        "",
+        0,
+        0,
+        103,
+        202,
+        192
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 110,
+        "x": 1605,
+        "y": 3195,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Huyền Nan ở La Hán Đường (map 110), không phải map 103.",
+      "placement": {
+        "name": "Huyền Nan",
+        "name_gbk_hex": "d0fec4d1",
+        "map_ids": [
+          110
+        ],
+        "raw_x": 51373,
+        "raw_y": 102249,
+        "x": 1605,
+        "y": 3195,
+        "template": 70,
+        "region": "\\maps\\中原北区\\少林派\\罗汉堂\\v_099\\100_region_s.dat",
+        "pack_id": "11e207db",
+        "crc32": "78235d8c",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÂÞººÌÃ/npc/Â·ÈË_ÐþÄÑ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÂÞººÌÃ/npc/Â·ÈË_ÐþÄÑ.lua",
+        "sha256": "8C33EE7430A5A1EAFDD926B5D9D03F261FEBE3732C2ECEAF08FC04F062D76D30",
+        "task": 122,
+        "item": null,
+        "matching_lines": [
+          16,
+          23,
+          69,
+          88,
+          90
+        ]
+      }
+    },
+    "449": {
+      "mode": "faction",
+      "group": 1,
+      "category": 8,
+      "original_fields": [
+        "GÆp Tr­¬ng TiÓu TuyÒn",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 176,
+        "x": 1600,
+        "y": 2960,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Trương Tiểu Tuyền",
+        "name_gbk_hex": "d5c5d0a1c8aa",
+        "map_ids": [
+          176
+        ],
+        "raw_x": 51217,
+        "raw_y": 94738,
+        "x": 1600,
+        "y": 2960,
+        "template": 330,
+        "region": "\\maps\\江南区\\临安\\临安\\v_092\\100_region_s.dat",
+        "pack_id": "f2f150e3",
+        "crc32": "d5af9d75",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/ÁÙ°²/ÁÙ°²/npc/Â·ÈË_ÕÅÐ¡Èª.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/ÁÙ°²/ÁÙ°²/npc/Â·ÈË_ÕÅÐ¡Èª.lua",
+        "sha256": "62A1F02F52FA68CEF05D86D2490D8B5D4CD43E68491B6E4E1CFDE5DF5863B833",
+        "task": 121,
+        "item": null,
+        "matching_lines": [
+          7,
+          36
+        ]
+      }
+    },
+    "450": {
+      "mode": "faction",
+      "group": 1,
+      "category": 8,
+      "original_fields": [
+        "GÆp Hµ Mé TuyÕt",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 155,
+        "x": 1589,
+        "y": 3202,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Hà Mộ Tuyết",
+        "name_gbk_hex": "bacec4bad1a9",
+        "map_ids": [
+          155
+        ],
+        "raw_x": 50863,
+        "raw_y": 102485,
+        "x": 1589,
+        "y": 3202,
+        "template": 128,
+        "region": "\\maps\\西南南区\\翠烟门\\百花厅\\v_100\\099_region_s.dat",
+        "pack_id": "a5fe9d45",
+        "crc32": "2e516dfe",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/°Ù»¨Ìü/npc/Â·ÈË_ºÎÄºÑ©.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/°Ù»¨Ìü/npc/Â·ÈË_ºÎÄºÑ©.lua",
+        "sha256": "BC0A42E30B088BC1DDE7542E56C43A5204C2D8ECF84859E21280D73A53C0D41F",
+        "task": 121,
+        "item": null,
+        "matching_lines": [
+          14,
+          82,
+          93
+        ]
+      }
+    },
+    "452": {
+      "mode": "faction",
+      "group": 1,
+      "category": 8,
+      "original_fields": [
+        "Quay l¹i Hµ Mé TuyÕt",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 155,
+        "x": 1589,
+        "y": 3202,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Hà Mộ Tuyết",
+        "name_gbk_hex": "bacec4bad1a9",
+        "map_ids": [
+          155
+        ],
+        "raw_x": 50863,
+        "raw_y": 102485,
+        "x": 1589,
+        "y": 3202,
+        "template": 128,
+        "region": "\\maps\\西南南区\\翠烟门\\百花厅\\v_100\\099_region_s.dat",
+        "pack_id": "a5fe9d45",
+        "crc32": "2e516dfe",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/°Ù»¨Ìü/npc/Â·ÈË_ºÎÄºÑ©.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/°Ù»¨Ìü/npc/Â·ÈË_ºÎÄºÑ©.lua",
+        "sha256": "BC0A42E30B088BC1DDE7542E56C43A5204C2D8ECF84859E21280D73A53C0D41F",
+        "task": 121,
+        "item": null,
+        "matching_lines": [
+          14,
+          82,
+          93
+        ]
+      }
+    },
+    "451": {
+      "mode": "faction",
+      "group": 1,
+      "category": 8,
+      "original_fields": [
+        "GÆp H÷u Sø D­¬ng Hå",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 59,
+        "x": 1747,
+        "y": 3174,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Hữu Sứ Dương Hồ",
+        "name_gbk_hex": "d3d2cab9d1eebafe",
+        "map_ids": [
+          59
+        ],
+        "raw_x": 55912,
+        "raw_y": 101593,
+        "x": 1747,
+        "y": 3174,
+        "template": 115,
+        "region": "\\maps\\两湖区\\天王帮\\天王帮\\v_099\\109_region_s.dat",
+        "pack_id": "d23bc9fd",
+        "crc32": "25ec123f",
+        "record_offset": 2112,
+        "script": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc03/twnpc03.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc03/twnpc03.lua",
+        "sha256": "FD05B3E2128CA459B31197757AFF63C6A5916308318B7B5266799437E8C10C84",
+        "task": 121,
+        "item": null,
+        "matching_lines": [
+          13,
+          20,
+          65,
+          84,
+          86
+        ]
+      }
+    },
+    "454": {
+      "mode": "faction",
+      "group": 1,
+      "category": 8,
+      "original_fields": [
+        "Quay vÒ H÷u Sø D­¬ng Hå, hoµn thµnh nhiÖm vô",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 59,
+        "x": 1747,
+        "y": 3174,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Hữu Sứ Dương Hồ",
+        "name_gbk_hex": "d3d2cab9d1eebafe",
+        "map_ids": [
+          59
+        ],
+        "raw_x": 55912,
+        "raw_y": 101593,
+        "x": 1747,
+        "y": 3174,
+        "template": 115,
+        "region": "\\maps\\两湖区\\天王帮\\天王帮\\v_099\\109_region_s.dat",
+        "pack_id": "d23bc9fd",
+        "crc32": "25ec123f",
+        "record_offset": 2112,
+        "script": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc03/twnpc03.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc03/twnpc03.lua",
+        "sha256": "FD05B3E2128CA459B31197757AFF63C6A5916308318B7B5266799437E8C10C84",
+        "task": 121,
+        "item": null,
+        "matching_lines": [
+          13,
+          20,
+          65,
+          84,
+          86
+        ]
+      }
+    },
+    "453": {
+      "mode": "faction",
+      "group": 1,
+      "category": 8,
+      "original_fields": [
+        "GÆp Kh©u Anh",
+        "",
+        0,
+        0
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 131,
+        "x": 1563,
+        "y": 3076,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Khâu Anh",
+        "name_gbk_hex": "c7f0d3a2",
+        "map_ids": [
+          131
+        ],
+        "raw_x": 50024,
+        "raw_y": 98452,
+        "x": 1563,
+        "y": 3076,
+        "template": 569,
+        "region": "\\maps\\西北北区\\昆仑派\\昆仑派\\v_096\\097_region_s.dat",
+        "pack_id": "dfa4d00c",
+        "crc32": "f38d5900",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_ÇðÓ¢.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_ÇðÓ¢.lua",
+        "sha256": "DB3CB4D96CB953C3CABFE73362FB5EE2C6AD0346C41F71EF699167450C273041",
+        "task": 121,
+        "item": null,
+        "matching_lines": [
+          9,
+          26
+        ]
+      }
+    },
+    "461": {
+      "mode": "faction",
+      "group": 1,
+      "category": 10,
+      "original_fields": [
+        "GÆp T«n §¹o LÜnh",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 59,
+        "x": 1533,
+        "y": 3373,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Tôn Đạo Lĩnh",
+        "name_gbk_hex": "cbefb5c0c1ec",
+        "map_ids": [
+          59
+        ],
+        "raw_x": 49076,
+        "raw_y": 107938,
+        "x": 1533,
+        "y": 3373,
+        "template": 185,
+        "region": "\\maps\\两湖区\\天王帮\\天王帮\\v_105\\095_region_s.dat",
+        "pack_id": "6968afff",
+        "crc32": "4fd93a4",
+        "record_offset": 2172,
+        "script": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc01/twnpc01.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc01/twnpc01.lua",
+        "sha256": "0F1E721489D2332959175C42760E4CE5C69B047A7201CCF4A30CEFAA19984963",
+        "task": 38,
+        "item": null,
+        "matching_lines": [
+          11,
+          35,
+          36,
+          44,
+          45
+        ]
+      }
+    },
+    "468": {
+      "mode": "faction",
+      "group": 1,
+      "category": 10,
+      "original_fields": [
+        "Mang R­îu cho T«n §¹o LÜnh, hoµn thµnh nhiÖm vô",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 59,
+        "x": 1533,
+        "y": 3373,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Tôn Đạo Lĩnh",
+        "name_gbk_hex": "cbefb5c0c1ec",
+        "map_ids": [
+          59
+        ],
+        "raw_x": 49076,
+        "raw_y": 107938,
+        "x": 1533,
+        "y": 3373,
+        "template": 185,
+        "region": "\\maps\\两湖区\\天王帮\\天王帮\\v_105\\095_region_s.dat",
+        "pack_id": "6968afff",
+        "crc32": "4fd93a4",
+        "record_offset": 2172,
+        "script": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc01/twnpc01.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc01/twnpc01.lua",
+        "sha256": "0F1E721489D2332959175C42760E4CE5C69B047A7201CCF4A30CEFAA19984963",
+        "task": 38,
+        "item": null,
+        "matching_lines": [
+          11,
+          35,
+          36,
+          44,
+          45
+        ]
+      }
+    },
+    "462": {
+      "mode": "faction",
+      "group": 1,
+      "category": 10,
+      "original_fields": [
+        "GÆp ¤ng chñ Töu ®iÕm Ba L¨ng HuyÖn",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 53,
+        "x": 1605,
+        "y": 3120,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Giao đủ 3 dược liệu; chờ một giờ theo NPC, sau đó nhận rượu.",
+      "placement": {
+        "name": "Ông chủ tửu điếm",
+        "name_gbk_hex": "bec6b5eac0cfb0e5",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 51371,
+        "raw_y": 99857,
+        "x": 1605,
+        "y": 3120,
+        "template": 212,
+        "region": "\\maps\\两湖区\\巴陵县\\v_097\\100_region_s.dat",
+        "pack_id": "93ea91b6",
+        "crc32": "730a3cc0",
+        "record_offset": 2112,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_¾ÆµêÀÏ°å¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_¾ÆµêÀÏ°å¶Ô»°.lua",
+        "sha256": "0F4B80285FE7AD2CF510079A4192395090CD779D6C74DCCC5F8612098CCD1D9B",
+        "task": 38,
+        "item": null,
+        "matching_lines": [
+          9,
+          12,
+          25,
+          38
+        ]
+      }
+    },
+    "466": {
+      "mode": "faction",
+      "group": 1,
+      "category": 10,
+      "original_fields": [
+        "Quay vÒ ¤ng chñ Töu ®iÕm (Quay l¹i lÇn n÷a sau 1 tiÕng)",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 53,
+        "x": 1605,
+        "y": 3120,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Giao đủ 3 dược liệu; chờ một giờ theo NPC, sau đó nhận rượu.",
+      "placement": {
+        "name": "Ông chủ tửu điếm",
+        "name_gbk_hex": "bec6b5eac0cfb0e5",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 51371,
+        "raw_y": 99857,
+        "x": 1605,
+        "y": 3120,
+        "template": 212,
+        "region": "\\maps\\两湖区\\巴陵县\\v_097\\100_region_s.dat",
+        "pack_id": "93ea91b6",
+        "crc32": "730a3cc0",
+        "record_offset": 2112,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_¾ÆµêÀÏ°å¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_¾ÆµêÀÏ°å¶Ô»°.lua",
+        "sha256": "0F4B80285FE7AD2CF510079A4192395090CD779D6C74DCCC5F8612098CCD1D9B",
+        "task": 38,
+        "item": null,
+        "matching_lines": [
+          9,
+          12,
+          25,
+          38
+        ]
+      }
+    },
+    "467": {
+      "mode": "faction",
+      "group": 1,
+      "category": 10,
+      "original_fields": [
+        "Quay vÒ ¤ng chñ Töu ®iÕm(",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 53,
+        "x": 1605,
+        "y": 3120,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Giao đủ 3 dược liệu; chờ một giờ theo NPC, sau đó nhận rượu.",
+      "placement": {
+        "name": "Ông chủ tửu điếm",
+        "name_gbk_hex": "bec6b5eac0cfb0e5",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 51371,
+        "raw_y": 99857,
+        "x": 1605,
+        "y": 3120,
+        "template": 212,
+        "region": "\\maps\\两湖区\\巴陵县\\v_097\\100_region_s.dat",
+        "pack_id": "93ea91b6",
+        "crc32": "730a3cc0",
+        "record_offset": 2112,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_¾ÆµêÀÏ°å¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_¾ÆµêÀÏ°å¶Ô»°.lua",
+        "sha256": "0F4B80285FE7AD2CF510079A4192395090CD779D6C74DCCC5F8612098CCD1D9B",
+        "task": 38,
+        "item": null,
+        "matching_lines": [
+          9,
+          12,
+          25,
+          38
+        ]
+      }
+    },
+    "463": {
+      "mode": "faction",
+      "group": 1,
+      "category": 10,
+      "original_fields": [
+        "T×m HuyÒn S©m",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 70,
+        "x": 1660,
+        "y": 2945,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Vị trí một dược liệu trong Vũ Lăng Sơn; nhặt vật phẩm qua NPC/đối tượng gốc.",
+      "placement": {
+        "name": "twobj03.lua",
+        "map_ids": [
+          70
+        ],
+        "raw_x": 53136,
+        "raw_y": 94259,
+        "x": 1660,
+        "y": 2945,
+        "template": 279,
+        "region": "\\maps\\两湖区\\武陵山\\武陵\\v_092\\103_region_s.dat",
+        "pack_id": "628ef0d1",
+        "crc32": "c3a7cac2",
+        "record_offset": 2185,
+        "script": "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj03.lua",
+        "script_exists": true,
+        "record_kind": "object"
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj03.lua",
+        "sha256": "428D0A487CA3ECC6F4CA4FB7873AAEF606018870216D4F86FB3B4C6E26A76659",
+        "task": 38,
+        "item": 135,
+        "matching_lines": [
+          8
+        ]
+      }
+    },
+    "464": {
+      "mode": "faction",
+      "group": 1,
+      "category": 10,
+      "original_fields": [
+        "T×m Linh Chi",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 70,
+        "x": 1688,
+        "y": 2995,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Vị trí một dược liệu trong Vũ Lăng Sơn; nhặt vật phẩm qua NPC/đối tượng gốc.",
+      "placement": {
+        "name": "twobj02.lua",
+        "map_ids": [
+          70
+        ],
+        "raw_x": 54039,
+        "raw_y": 95844,
+        "x": 1688,
+        "y": 2995,
+        "template": 281,
+        "region": "\\maps\\两湖区\\武陵山\\武陵\\v_093\\105_region_s.dat",
+        "pack_id": "6ac344fd",
+        "crc32": "f98b3154",
+        "record_offset": 2368,
+        "script": "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj02.lua",
+        "script_exists": true,
+        "record_kind": "object"
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj02.lua",
+        "sha256": "2ADB4400E7CC78815AAAAB2AAC9F368CB20165EE2A5C574567514C90B0490D45",
+        "task": 38,
+        "item": 116,
+        "matching_lines": [
+          8
+        ]
+      }
+    },
+    "465": {
+      "mode": "faction",
+      "group": 1,
+      "category": 10,
+      "original_fields": [
+        "GÆp Hµ Thñ ¤",
+        "",
+        0,
+        0
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 70,
+        "x": 1608,
+        "y": 2927,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Vị trí một dược liệu trong Vũ Lăng Sơn; nhặt vật phẩm qua NPC/đối tượng gốc.",
+      "placement": {
+        "name": "twobj04.lua",
+        "map_ids": [
+          70
+        ],
+        "raw_x": 51479,
+        "raw_y": 93675,
+        "x": 1608,
+        "y": 2927,
+        "template": 293,
+        "region": "\\maps\\两湖区\\武陵山\\武陵\\v_091\\100_region_s.dat",
+        "pack_id": "8e4e288d",
+        "crc32": "4b8453a5",
+        "record_offset": 2112,
+        "script": "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj04.lua",
+        "script_exists": true,
+        "record_kind": "object"
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj04.lua",
+        "sha256": "1FFE9AD1C4214BFB2D0C025B069B9D0842FDF6F984EE4D3E439CF0D8DBDEF751",
+        "task": 38,
+        "item": 144,
+        "matching_lines": [
+          8
+        ]
+      }
+    },
+    "642": {
+      "mode": "faction",
+      "group": 3,
+      "category": 8,
+      "original_fields": [
+        "GÆp Uy DuÉn Chu©n",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 174,
+        "x": 1652,
+        "y": 3260,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Tên NPC theo bảng Việt hóa: Uy Duẫn Chân.",
+      "placement": {
+        "name": "Uy Duẫn Chân",
+        "name_gbk_hex": "c6ddd4cad5e6",
+        "map_ids": [
+          174
+        ],
+        "raw_x": 52887,
+        "raw_y": 104345,
+        "x": 1652,
+        "y": 3260,
+        "template": 327,
+        "region": "\\maps\\江南区\\龙泉\\v_101\\103_region_s.dat",
+        "pack_id": "9168db48",
+        "crc32": "f46e7c64",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÆÝÔÊÕæ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÆÝÔÊÕæ.lua",
+        "sha256": "C2572270DF7E5815A17003E09B65F7CAACBD8AE0B389E3F73EFDF71B6A7D8CE3",
+        "task": 124,
+        "item": null,
+        "matching_lines": [
+          11,
+          33,
+          56,
+          58
+        ]
+      }
+    },
+    "646": {
+      "mode": "faction",
+      "group": 3,
+      "category": 8,
+      "original_fields": [
+        "Quay l¹i Uy DuÉn Chu©n, hoµn thµnh nhiÖm vô",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 174,
+        "x": 1652,
+        "y": 3260,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Tên NPC theo bảng Việt hóa: Uy Duẫn Chân.",
+      "placement": {
+        "name": "Uy Duẫn Chân",
+        "name_gbk_hex": "c6ddd4cad5e6",
+        "map_ids": [
+          174
+        ],
+        "raw_x": 52887,
+        "raw_y": 104345,
+        "x": 1652,
+        "y": 3260,
+        "template": 327,
+        "region": "\\maps\\江南区\\龙泉\\v_101\\103_region_s.dat",
+        "pack_id": "9168db48",
+        "crc32": "f46e7c64",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÆÝÔÊÕæ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÆÝÔÊÕæ.lua",
+        "sha256": "C2572270DF7E5815A17003E09B65F7CAACBD8AE0B389E3F73EFDF71B6A7D8CE3",
+        "task": 124,
+        "item": null,
+        "matching_lines": [
+          11,
+          33,
+          56,
+          58
+        ]
+      }
+    },
+    "643": {
+      "mode": "faction",
+      "group": 3,
+      "category": 8,
+      "original_fields": [
+        "GÆp V©n BÊt Tµ",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 185,
+        "x": 1603,
+        "y": 3193,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Vân Bất Tà",
+        "name_gbk_hex": "d4c6b2bbd0b0",
+        "map_ids": [
+          185
+        ],
+        "raw_x": 51323,
+        "raw_y": 102202,
+        "x": 1603,
+        "y": 3193,
+        "template": 119,
+        "region": "\\maps\\江南区\\五毒教\\金蛇寨\\v_099\\100_region_s.dat",
+        "pack_id": "545d8764",
+        "crc32": "ff8b9625",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/Îå¶¾½Ì/½ðÉßÕ¯/npc/Â·ÈË_ÔÆ²»Ð°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/Îå¶¾½Ì/½ðÉßÕ¯/npc/Â·ÈË_ÔÆ²»Ð°.lua",
+        "sha256": "ADB0E4F20953D17A5F6D186197783F7C62B4E36C5F48D3CE5BD28B694E5A5A9B",
+        "task": 124,
+        "item": null,
+        "matching_lines": [
+          26,
+          43,
+          48,
+          93
+        ]
+      }
+    },
+    "645": {
+      "mode": "faction",
+      "group": 3,
+      "category": 8,
+      "original_fields": [
+        "Quay l¹i gÆp V©n BÊt Tµ",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 185,
+        "x": 1603,
+        "y": 3193,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Vân Bất Tà",
+        "name_gbk_hex": "d4c6b2bbd0b0",
+        "map_ids": [
+          185
+        ],
+        "raw_x": 51323,
+        "raw_y": 102202,
+        "x": 1603,
+        "y": 3193,
+        "template": 119,
+        "region": "\\maps\\江南区\\五毒教\\金蛇寨\\v_099\\100_region_s.dat",
+        "pack_id": "545d8764",
+        "crc32": "ff8b9625",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/Îå¶¾½Ì/½ðÉßÕ¯/npc/Â·ÈË_ÔÆ²»Ð°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/Îå¶¾½Ì/½ðÉßÕ¯/npc/Â·ÈË_ÔÆ²»Ð°.lua",
+        "sha256": "ADB0E4F20953D17A5F6D186197783F7C62B4E36C5F48D3CE5BD28B694E5A5A9B",
+        "task": 124,
+        "item": null,
+        "matching_lines": [
+          26,
+          43,
+          48,
+          93
+        ]
+      }
+    },
+    "644": {
+      "mode": "faction",
+      "group": 3,
+      "category": 8,
+      "original_fields": [
+        "GÆp §­êng D·",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 32,
+        "x": 1607,
+        "y": 3207,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Tuyệt Xuân Tẩu Đường Dã",
+        "name_gbk_hex": "bef8b4badbc5ccc6d2b0",
+        "map_ids": [
+          32
+        ],
+        "raw_x": 51432,
+        "raw_y": 102640,
+        "x": 1607,
+        "y": 3207,
+        "template": 107,
+        "region": "\\maps\\西南北区\\唐门\\医药房\\v_100\\100_region_s.dat",
+        "pack_id": "fa5a44a3",
+        "crc32": "7bf0ab54",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/Ò½Ò©·¿/npc/tmnpc10/tmnpc10.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/Ò½Ò©·¿/npc/tmnpc10/tmnpc10.lua",
+        "sha256": "5BEBCD3F5874A4DFBBA7090CD53881A087DF65C56F0ED04B91190E377524E337",
+        "task": 124,
+        "item": null,
+        "matching_lines": [
+          13,
+          80,
+          87
+        ]
+      }
+    },
+    "653": {
+      "mode": "faction",
+      "group": 3,
+      "category": 10,
+      "original_fields": [
+        "GÆp §Ö Tø Ngò §éc Gi¸o",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 183,
+        "x": 1512,
+        "y": 3715,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Đệ tử Ngũ Độc giáo",
+        "name_gbk_hex": "cee5b6bebdccb5dcd7d3",
+        "map_ids": [
+          183
+        ],
+        "raw_x": 48384,
+        "raw_y": 118903,
+        "x": 1512,
+        "y": 3715,
+        "template": 186,
+        "region": "\\maps\\江南区\\五毒教\\五毒\\v_116\\094_region_s.dat",
+        "pack_id": "b255b10",
+        "crc32": "1ef2b280",
+        "record_offset": 2148,
+        "script": "script/½­ÄÏÇø/Îå¶¾½Ì/Îå¶¾½Ì/npc/Â·ÈË_Îå¶¾µÜ×Ó1.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/Îå¶¾½Ì/Îå¶¾½Ì/npc/Â·ÈË_Îå¶¾µÜ×Ó1.lua",
+        "sha256": "A4B8CAB9AF442D6D2700D108290F1E81C6BF81AAF20430389382700F25648112",
+        "task": 37,
+        "item": null,
+        "matching_lines": [
+          5,
+          20,
+          21
+        ]
+      }
+    },
+    "654": {
+      "mode": "faction",
+      "group": 3,
+      "category": 10,
+      "original_fields": [
+        "GiÕt §éc m·ng",
+        "",
+        1,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 190,
+        "x": 1290,
+        "y": 3123,
+        "move_type": 1,
+        "fight_state": 1
+      },
+      "local_only": true,
+      "note": "Vào động theo NPC gốc trước; chỉ dịch chuyển nội bộ map.",
+      "placement": {
+        "name": "Độc mãng",
+        "name_gbk_hex": "b6bef2fe",
+        "map_ids": [
+          190
+        ],
+        "raw_x": 41280,
+        "raw_y": 99936,
+        "x": 1290,
+        "y": 3123,
+        "template": 22,
+        "region": "\\maps\\江南区\\五毒教\\入门迷宫\\v_097\\080_region_s.dat",
+        "pack_id": "54772c67",
+        "crc32": "7a93d82e",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_01¶¾Éß.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_01¶¾Éß.lua",
+        "sha256": "23F687883A1FA8AF1B12153D5F173CD08A049ACE57D3C44D833E11EC789BFECB",
+        "task": 37,
+        "item": null,
+        "matching_lines": [
+          5
+        ]
+      }
+    },
+    "655": {
+      "mode": "faction",
+      "group": 3,
+      "category": 10,
+      "original_fields": [
+        "GiÕt Bä c¹p chóa",
+        "",
+        1,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 190,
+        "x": 1599,
+        "y": 3187,
+        "move_type": 1,
+        "fight_state": 1
+      },
+      "local_only": true,
+      "note": "Vào động theo NPC gốc trước; chỉ dịch chuyển nội bộ map.",
+      "placement": {
+        "name": "Bò cạp chúa",
+        "name_gbk_hex": "b6bed0abcdf5",
+        "map_ids": [
+          190
+        ],
+        "raw_x": 51195,
+        "raw_y": 102009,
+        "x": 1599,
+        "y": 3187,
+        "template": 44,
+        "region": "\\maps\\江南区\\五毒教\\入门迷宫\\v_099\\099_region_s.dat",
+        "pack_id": "997b7436",
+        "crc32": "11524667",
+        "record_offset": 2295,
+        "script": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_02¶¾Ð«.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_02¶¾Ð«.lua",
+        "sha256": "CD697046E33E07A17964904619EB2BEA4307906917F9FC957A80037EA8430904",
+        "task": 37,
+        "item": null,
+        "matching_lines": [
+          5
+        ]
+      }
+    },
+    "656": {
+      "mode": "faction",
+      "group": 3,
+      "category": 10,
+      "original_fields": [
+        "GiÕt NhÖn ®éc",
+        "",
+        1,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 190,
+        "x": 1453,
+        "y": 2555,
+        "move_type": 1,
+        "fight_state": 1
+      },
+      "local_only": true,
+      "note": "Vào động theo NPC gốc trước; chỉ dịch chuyển nội bộ map.",
+      "placement": {
+        "name": "Nhện độc",
+        "name_gbk_hex": "b6bed6a9d6eb",
+        "map_ids": [
+          190
+        ],
+        "raw_x": 46521,
+        "raw_y": 81786,
+        "x": 1453,
+        "y": 2555,
+        "template": 45,
+        "region": "\\maps\\江南区\\五毒教\\入门迷宫\\v_079\\090_region_s.dat",
+        "pack_id": "5fc5e8e8",
+        "crc32": "6254dfcf",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_03Ö©Öë.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_03Ö©Öë.lua",
+        "sha256": "A9E86EDB03BBCB332A7208264C6EE359641AEDD7F24A7F41B3DAD82577BE7A5B",
+        "task": 37,
+        "item": null,
+        "matching_lines": [
+          5
+        ]
+      }
+    },
+    "657": {
+      "mode": "faction",
+      "group": 3,
+      "category": 10,
+      "original_fields": [
+        "GiÕt Cãc ®á",
+        "",
+        1,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 190,
+        "x": 2219,
+        "y": 2846,
+        "move_type": 1,
+        "fight_state": 1
+      },
+      "local_only": true,
+      "note": "Vào động theo NPC gốc trước; chỉ dịch chuyển nội bộ map.",
+      "placement": {
+        "name": "Cóc đỏ",
+        "name_gbk_hex": "d1aaf3b8f2dc",
+        "map_ids": [
+          190
+        ],
+        "raw_x": 71008,
+        "raw_y": 91072,
+        "x": 2219,
+        "y": 2846,
+        "template": 41,
+        "region": "\\maps\\江南区\\五毒教\\入门迷宫\\v_088\\138_region_s.dat",
+        "pack_id": "b304f39c",
+        "crc32": "d5e0471e",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_04ó¸òÜ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_04ó¸òÜ.lua",
+        "sha256": "9F5585CB02EC4DC6B144EFB6C40BB71F5735E9D7570A010E161A782A16296899",
+        "task": 37,
+        "item": null,
+        "matching_lines": [
+          5
+        ]
+      }
+    },
+    "658": {
+      "mode": "faction",
+      "group": 3,
+      "category": 10,
+      "original_fields": [
+        "GiÕt Th»n L»n",
+        "",
+        1,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 190,
+        "x": 1454,
+        "y": 2954,
+        "move_type": 1,
+        "fight_state": 1
+      },
+      "local_only": true,
+      "note": "Vào động theo NPC gốc trước; chỉ dịch chuyển nội bộ map.",
+      "placement": {
+        "name": "Thằn lằn",
+        "name_gbk_hex": "b6bef2e1f2e6",
+        "map_ids": [
+          190
+        ],
+        "raw_x": 46528,
+        "raw_y": 94528,
+        "x": 1454,
+        "y": 2954,
+        "template": 19,
+        "region": "\\maps\\江南区\\五毒教\\入门迷宫\\v_092\\090_region_s.dat",
+        "pack_id": "5a4df642",
+        "crc32": "1f1b4fd7",
+        "record_offset": 2173,
+        "script": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_05òÚò¼.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_05òÚò¼.lua",
+        "sha256": "9FAF08171E21CE53D6E83E33DA8EBD6064DD09537BE444D3EA28ACCD59937D66",
+        "task": 37,
+        "item": null,
+        "matching_lines": [
+          5
+        ]
+      }
+    },
+    "659": {
+      "mode": "faction",
+      "group": 3,
+      "category": 10,
+      "original_fields": [
+        "Giao cho §Ö Tø Ngò §éc Gi¸o ë cöa ®éng, hoµn thµnh nhiÖm vô",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 190,
+        "x": 1376,
+        "y": 3001,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": true,
+      "note": "Nộp đủ 5 vật phẩm tại đệ tử cửa động.",
+      "placement": {
+        "name": "Đệ tử Ngũ Độc giáo",
+        "name_gbk_hex": "cee5b6bebdccb5dcd7d3",
+        "map_ids": [
+          190
+        ],
+        "raw_x": 44038,
+        "raw_y": 96034,
+        "x": 1376,
+        "y": 3001,
+        "template": 186,
+        "region": "\\maps\\江南区\\五毒教\\入门迷宫\\v_093\\086_region_s.dat",
+        "pack_id": "42657b1d",
+        "crc32": "87b1b467",
+        "record_offset": 2201,
+        "script": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Â·ÈË_Îå¶¾µÜ×Ó2.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Â·ÈË_Îå¶¾µÜ×Ó2.lua",
+        "sha256": "DBD56898BAC116EC5EC357A3E0DD6CD9A69C0C868F7F85C7FB33399E0E87B844",
+        "task": 37,
+        "item": null,
+        "matching_lines": [
+          7,
+          28,
+          29
+        ]
+      }
+    },
+    "823": {
+      "mode": "faction",
+      "group": 5,
+      "category": 8,
+      "original_fields": [
+        "GÆp §oµn T­ Thµnh",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 162,
+        "x": 1530,
+        "y": 3156,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Làm theo hội thoại gốc; NPC có thể đưa vào bản đồ chiến đấu riêng.",
+      "placement": {
+        "name": "Đoàn Tư Thành",
+        "name_gbk_hex": "b6cecbbcb3c9",
+        "map_ids": [
+          162
+        ],
+        "raw_x": 48985,
+        "raw_y": 101011,
+        "x": 1530,
+        "y": 3156,
+        "template": 375,
+        "region": "\\maps\\西南南区\\大理\\大理府\\v_098\\095_region_s.dat",
+        "pack_id": "308ca07a",
+        "crc32": "45d8e2b0",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/npc/Â·ÈË_¶ÎË¼³É.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/npc/Â·ÈË_¶ÎË¼³É.lua",
+        "sha256": "08CBF0C5B437E48D779F6AB8AD58CE96724DAD928518A2536E65BC71BF7B09FF",
+        "task": 126,
+        "item": null,
+        "matching_lines": [
+          12,
+          25,
+          54,
+          68,
+          75
+        ]
+      }
+    },
+    "827": {
+      "mode": "faction",
+      "group": 5,
+      "category": 8,
+      "original_fields": [
+        "Quay l¹i gÆp §oµn T­ Thµnh",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 162,
+        "x": 1530,
+        "y": 3156,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Làm theo hội thoại gốc; NPC có thể đưa vào bản đồ chiến đấu riêng.",
+      "placement": {
+        "name": "Đoàn Tư Thành",
+        "name_gbk_hex": "b6cecbbcb3c9",
+        "map_ids": [
+          162
+        ],
+        "raw_x": 48985,
+        "raw_y": 101011,
+        "x": 1530,
+        "y": 3156,
+        "template": 375,
+        "region": "\\maps\\西南南区\\大理\\大理府\\v_098\\095_region_s.dat",
+        "pack_id": "308ca07a",
+        "crc32": "45d8e2b0",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/npc/Â·ÈË_¶ÎË¼³É.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/npc/Â·ÈË_¶ÎË¼³É.lua",
+        "sha256": "08CBF0C5B437E48D779F6AB8AD58CE96724DAD928518A2536E65BC71BF7B09FF",
+        "task": 126,
+        "item": null,
+        "matching_lines": [
+          12,
+          25,
+          54,
+          68,
+          75
+        ]
+      }
+    },
+    "829": {
+      "mode": "faction",
+      "group": 5,
+      "category": 8,
+      "original_fields": [
+        "Quay l¹i gÆp §oµn T­ Thµnh",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 162,
+        "x": 1530,
+        "y": 3156,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Làm theo hội thoại gốc; NPC có thể đưa vào bản đồ chiến đấu riêng.",
+      "placement": {
+        "name": "Đoàn Tư Thành",
+        "name_gbk_hex": "b6cecbbcb3c9",
+        "map_ids": [
+          162
+        ],
+        "raw_x": 48985,
+        "raw_y": 101011,
+        "x": 1530,
+        "y": 3156,
+        "template": 375,
+        "region": "\\maps\\西南南区\\大理\\大理府\\v_098\\095_region_s.dat",
+        "pack_id": "308ca07a",
+        "crc32": "45d8e2b0",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/npc/Â·ÈË_¶ÎË¼³É.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/npc/Â·ÈË_¶ÎË¼³É.lua",
+        "sha256": "08CBF0C5B437E48D779F6AB8AD58CE96724DAD928518A2536E65BC71BF7B09FF",
+        "task": 126,
+        "item": null,
+        "matching_lines": [
+          12,
+          25,
+          54,
+          68,
+          75
+        ]
+      }
+    },
+    "824": {
+      "mode": "faction",
+      "group": 5,
+      "category": 8,
+      "original_fields": [
+        "GÆp LÖ Thu Thñy",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 154,
+        "x": 346,
+        "y": 1346,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Chọn nhiệm vụ cấp 90 trong hội thoại.",
+      "placement": {
+        "name": "Hải Đường sứ giả Lệ Thu Thuỷ",
+        "name_gbk_hex": "a1b0baa3ccc4cab9d5dfa1b1dbaac7efcbae",
+        "map_ids": [
+          154
+        ],
+        "raw_x": 11082,
+        "raw_y": 43096,
+        "x": 346,
+        "y": 1346,
+        "template": 126,
+        "region": "\\maps\\西南南区\\翠烟门\\翠烟\\v_042\\021_region_s.dat",
+        "pack_id": "9f8fd04d",
+        "crc32": "538cf79a",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_ÛªÇïË®.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_ÛªÇïË®.lua",
+        "sha256": "76F6605C162460CF5BB14ACC812731B6945D35D266211BAA3537468B7497B242",
+        "task": 126,
+        "item": null,
+        "matching_lines": [
+          12,
+          18,
+          36,
+          42,
+          48
+        ]
+      }
+    },
+    "826": {
+      "mode": "faction",
+      "group": 5,
+      "category": 8,
+      "original_fields": [
+        "Quay l¹i gÆp LÖ Thu Thñy",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 154,
+        "x": 346,
+        "y": 1346,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Chọn nhiệm vụ cấp 90 trong hội thoại.",
+      "placement": {
+        "name": "Hải Đường sứ giả Lệ Thu Thuỷ",
+        "name_gbk_hex": "a1b0baa3ccc4cab9d5dfa1b1dbaac7efcbae",
+        "map_ids": [
+          154
+        ],
+        "raw_x": 11082,
+        "raw_y": 43096,
+        "x": 346,
+        "y": 1346,
+        "template": 126,
+        "region": "\\maps\\西南南区\\翠烟门\\翠烟\\v_042\\021_region_s.dat",
+        "pack_id": "9f8fd04d",
+        "crc32": "538cf79a",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_ÛªÇïË®.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_ÛªÇïË®.lua",
+        "sha256": "76F6605C162460CF5BB14ACC812731B6945D35D266211BAA3537468B7497B242",
+        "task": 126,
+        "item": null,
+        "matching_lines": [
+          12,
+          18,
+          36,
+          42,
+          48
+        ]
+      }
+    },
+    "828": {
+      "mode": "faction",
+      "group": 5,
+      "category": 8,
+      "original_fields": [
+        "Quay l¹i gÆp LÖ Thu Thñy",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 154,
+        "x": 346,
+        "y": 1346,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Chọn nhiệm vụ cấp 90 trong hội thoại.",
+      "placement": {
+        "name": "Hải Đường sứ giả Lệ Thu Thuỷ",
+        "name_gbk_hex": "a1b0baa3ccc4cab9d5dfa1b1dbaac7efcbae",
+        "map_ids": [
+          154
+        ],
+        "raw_x": 11082,
+        "raw_y": 43096,
+        "x": 346,
+        "y": 1346,
+        "template": 126,
+        "region": "\\maps\\西南南区\\翠烟门\\翠烟\\v_042\\021_region_s.dat",
+        "pack_id": "9f8fd04d",
+        "crc32": "538cf79a",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_ÛªÇïË®.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_ÛªÇïË®.lua",
+        "sha256": "76F6605C162460CF5BB14ACC812731B6945D35D266211BAA3537468B7497B242",
+        "task": 126,
+        "item": null,
+        "matching_lines": [
+          12,
+          18,
+          36,
+          42,
+          48
+        ]
+      }
+    },
+    "825": {
+      "mode": "faction",
+      "group": 5,
+      "category": 8,
+      "original_fields": [
+        "GÆp Ch­ëng m«n Do·n Hµm Yªn",
+        "",
+        0,
+        1,
+        161,
+        1591,
+        3203
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 161,
+        "x": 1587,
+        "y": 3200,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Doãn Hàm Yên",
+        "name_gbk_hex": "d2fcbaacd1cc",
+        "map_ids": [
+          161
+        ],
+        "raw_x": 50807,
+        "raw_y": 102412,
+        "x": 1587,
+        "y": 3200,
+        "template": 125,
+        "region": "\\maps\\西南南区\\翠烟门\\主房\\v_100\\099_region_s.dat",
+        "pack_id": "60f014b9",
+        "crc32": "7ec90f58",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/Ö÷·¿/npc/Â·ÈË_Òüº¬ÑÌ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/global/pgaming/npc/chuongmoncacphai/thuyyen.lua",
+        "sha256": "2983207B238833E634B52D28FCBCF6712E2B14AAA2AF8237807D75A185B783D0",
+        "task": 126,
+        "item": null,
+        "matching_lines": [
+          71,
+          245,
+          261,
+          264
+        ]
+      }
+    },
+    "830": {
+      "mode": "faction",
+      "group": 5,
+      "category": 8,
+      "original_fields": [
+        "Quay l¹i gÆp Ch­ëng m«n Do·n Hµm Yªn, hoµn thµnh nhiÖm vô",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 161,
+        "x": 1587,
+        "y": 3200,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Doãn Hàm Yên",
+        "name_gbk_hex": "d2fcbaacd1cc",
+        "map_ids": [
+          161
+        ],
+        "raw_x": 50807,
+        "raw_y": 102412,
+        "x": 1587,
+        "y": 3200,
+        "template": 125,
+        "region": "\\maps\\西南南区\\翠烟门\\主房\\v_100\\099_region_s.dat",
+        "pack_id": "60f014b9",
+        "crc32": "7ec90f58",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/Ö÷·¿/npc/Â·ÈË_Òüº¬ÑÌ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/global/pgaming/npc/chuongmoncacphai/thuyyen.lua",
+        "sha256": "2983207B238833E634B52D28FCBCF6712E2B14AAA2AF8237807D75A185B783D0",
+        "task": 126,
+        "item": null,
+        "matching_lines": [
+          71,
+          245,
+          261,
+          264
+        ]
+      }
+    },
+    "837": {
+      "mode": "faction",
+      "group": 5,
+      "category": 10,
+      "original_fields": [
+        "GÆp Thóy Yªn Hoa Sø",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 154,
+        "x": 203,
+        "y": 1714,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Thúy Yên Hoa Sứ",
+        "name_gbk_hex": "b4e4d1ccbba8cab9",
+        "map_ids": [
+          154
+        ],
+        "raw_x": 6512,
+        "raw_y": 54852,
+        "x": 203,
+        "y": 1714,
+        "template": 171,
+        "region": "\\maps\\西南南区\\翠烟门\\翠烟\\v_053\\012_region_s.dat",
+        "pack_id": "e8f65696",
+        "crc32": "62caa93b",
+        "record_offset": 2173,
+        "script": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_´äÑÌÃÅµÜ×Ó01.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_´äÑÌÃÅµÜ×Ó01.lua",
+        "sha256": "F2E32B66362EC8DEB75BDCE5D5EE612A871998E43D125280326B905F0B8C6498",
+        "task": 36,
+        "item": null,
+        "matching_lines": [
+          6,
+          22,
+          23
+        ]
+      }
+    },
+    "838": {
+      "mode": "faction",
+      "group": 5,
+      "category": 10,
+      "original_fields": [
+        "§¸nh X¸ LÞ Tinh",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 154,
+        "x": 200,
+        "y": 1655,
+        "move_type": 1,
+        "fight_state": 1
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Xá Lị tinh",
+        "name_gbk_hex": "e2a6e1fbbeab",
+        "map_ids": [
+          154
+        ],
+        "raw_x": 6400,
+        "raw_y": 52960,
+        "x": 200,
+        "y": 1655,
+        "template": 32,
+        "region": "\\maps\\西南南区\\翠烟门\\翠烟\\v_051\\012_region_s.dat",
+        "pack_id": "2d746f55",
+        "crc32": "710ba4af",
+        "record_offset": 2295,
+        "script": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Õ½¶·_cylen_´äÑÌÃÅµÜ×Ó.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Õ½¶·_cylen_´äÑÌÃÅµÜ×Ó.lua",
+        "sha256": "29A843A224DDB44CEF361E6E5C241CCA27ACAB996BAC602813B65916D10497B6",
+        "task": 36,
+        "item": null,
+        "matching_lines": [
+          5
+        ]
+      }
+    },
+    "839": {
+      "mode": "faction",
+      "group": 5,
+      "category": 10,
+      "original_fields": [
+        "GÆp Thóy Yªn Hoa Sø ë lèi ra, hoµn thµnh nhiÖm vô",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 154,
+        "x": 308,
+        "y": 1513,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Thúy Yên Hoa Sứ",
+        "name_gbk_hex": "b4e4d1ccbba8cab9",
+        "map_ids": [
+          154
+        ],
+        "raw_x": 9869,
+        "raw_y": 48432,
+        "x": 308,
+        "y": 1513,
+        "template": 171,
+        "region": "\\maps\\西南南区\\翠烟门\\翠烟\\v_047\\019_region_s.dat",
+        "pack_id": "6dab439b",
+        "crc32": "feb4a544",
+        "record_offset": 2295,
+        "script": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_´äÑÌÃÅµÜ×Ó02.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_´äÑÌÃÅµÜ×Ó02.lua",
+        "sha256": "C1F0B7E3311537477DB7E3CAD287B85D925DF591B942005B7725B0B988ADCF55",
+        "task": 36,
+        "item": null,
+        "matching_lines": [
+          8,
+          29,
+          30
+        ]
+      }
+    },
+    "1128": {
+      "mode": "faction",
+      "group": 8,
+      "category": 8,
+      "original_fields": [
+        "GÆp §¹o tr­ëng Lý Thiªn Môc",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 81,
+        "x": 1728,
+        "y": 3149,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Lý Thiên Mục",
+        "name_gbk_hex": "c0eeccecc4bf",
+        "map_ids": [
+          81
+        ],
+        "raw_x": 55316,
+        "raw_y": 100786,
+        "x": 1728,
+        "y": 3149,
+        "template": 78,
+        "region": "\\maps\\中原南区\\武当派\\武当派\\v_098\\108_region_s.dat",
+        "pack_id": "e23ef8f4",
+        "crc32": "cf2d8ab2",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/Â·ÈË_ÀîÌìÄ¿.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/Â·ÈË_ÀîÌìÄ¿.lua",
+        "sha256": "D4F45CD9E9D1799BA5F1A46A72412BCBD253EAE14D674EB1017EB2E5F9A0AFFD",
+        "task": 129,
+        "item": null,
+        "matching_lines": [
+          9,
+          28,
+          35,
+          41,
+          57,
+          59
+        ]
+      }
+    },
+    "1130": {
+      "mode": "faction",
+      "group": 8,
+      "category": 8,
+      "original_fields": [
+        "GÆp Lý Thiªn Môc lÇn 2",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 81,
+        "x": 1728,
+        "y": 3149,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Lý Thiên Mục",
+        "name_gbk_hex": "c0eeccecc4bf",
+        "map_ids": [
+          81
+        ],
+        "raw_x": 55316,
+        "raw_y": 100786,
+        "x": 1728,
+        "y": 3149,
+        "template": 78,
+        "region": "\\maps\\中原南区\\武当派\\武当派\\v_098\\108_region_s.dat",
+        "pack_id": "e23ef8f4",
+        "crc32": "cf2d8ab2",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/Â·ÈË_ÀîÌìÄ¿.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/Â·ÈË_ÀîÌìÄ¿.lua",
+        "sha256": "D4F45CD9E9D1799BA5F1A46A72412BCBD253EAE14D674EB1017EB2E5F9A0AFFD",
+        "task": 129,
+        "item": null,
+        "matching_lines": [
+          9,
+          28,
+          35,
+          41,
+          57,
+          59
+        ]
+      }
+    },
+    "1132": {
+      "mode": "faction",
+      "group": 8,
+      "category": 8,
+      "original_fields": [
+        "GÆp Lý Thiªn Môc lÇn 3",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 81,
+        "x": 1728,
+        "y": 3149,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Lý Thiên Mục",
+        "name_gbk_hex": "c0eeccecc4bf",
+        "map_ids": [
+          81
+        ],
+        "raw_x": 55316,
+        "raw_y": 100786,
+        "x": 1728,
+        "y": 3149,
+        "template": 78,
+        "region": "\\maps\\中原南区\\武当派\\武当派\\v_098\\108_region_s.dat",
+        "pack_id": "e23ef8f4",
+        "crc32": "cf2d8ab2",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/Â·ÈË_ÀîÌìÄ¿.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/Â·ÈË_ÀîÌìÄ¿.lua",
+        "sha256": "D4F45CD9E9D1799BA5F1A46A72412BCBD253EAE14D674EB1017EB2E5F9A0AFFD",
+        "task": 129,
+        "item": null,
+        "matching_lines": [
+          9,
+          28,
+          35,
+          41,
+          57,
+          59
+        ]
+      }
+    },
+    "1134": {
+      "mode": "faction",
+      "group": 8,
+      "category": 8,
+      "original_fields": [
+        "Quay vÒ gÆp Lý Thiªn Môc, hoµn thµnh nhiÖm vô",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 81,
+        "x": 1728,
+        "y": 3149,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Lý Thiên Mục",
+        "name_gbk_hex": "c0eeccecc4bf",
+        "map_ids": [
+          81
+        ],
+        "raw_x": 55316,
+        "raw_y": 100786,
+        "x": 1728,
+        "y": 3149,
+        "template": 78,
+        "region": "\\maps\\中原南区\\武当派\\武当派\\v_098\\108_region_s.dat",
+        "pack_id": "e23ef8f4",
+        "crc32": "cf2d8ab2",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/Â·ÈË_ÀîÌìÄ¿.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/Â·ÈË_ÀîÌìÄ¿.lua",
+        "sha256": "D4F45CD9E9D1799BA5F1A46A72412BCBD253EAE14D674EB1017EB2E5F9A0AFFD",
+        "task": 129,
+        "item": null,
+        "matching_lines": [
+          9,
+          28,
+          35,
+          41,
+          57,
+          59
+        ]
+      }
+    },
+    "1129": {
+      "mode": "faction",
+      "group": 8,
+      "category": 8,
+      "original_fields": [
+        "GÆp Chu V¨n TuyÒn",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 81,
+        "x": 1757,
+        "y": 3082,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Tên NPC theo bảng Việt hóa: Chu Vân Tuyền.",
+      "placement": {
+        "name": "Chu Vân Tuyền",
+        "name_gbk_hex": "d6dcd4c6c8aa",
+        "map_ids": [
+          81
+        ],
+        "raw_x": 56224,
+        "raw_y": 98636,
+        "x": 1757,
+        "y": 3082,
+        "template": 76,
+        "region": "\\maps\\中原南区\\武当派\\武当派\\v_096\\109_region_s.dat",
+        "pack_id": "93a25ba8",
+        "crc32": "dc6bc397",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc06/wdnpc06.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc06/wdnpc06.lua",
+        "sha256": "4AA8EEF14A30FCF6F2B053A54C6C6502C5ABD9919A4AB3D1C22992FDAA485869",
+        "task": 129,
+        "item": null,
+        "matching_lines": [
+          27,
+          87,
+          93
+        ]
+      }
+    },
+    "1131": {
+      "mode": "faction",
+      "group": 8,
+      "category": 8,
+      "original_fields": [
+        "GÆp Chu V¨n TuyÒn lÇn 2",
+        "",
+        1,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 81,
+        "x": 1757,
+        "y": 3082,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Tên NPC theo bảng Việt hóa: Chu Vân Tuyền.",
+      "placement": {
+        "name": "Chu Vân Tuyền",
+        "name_gbk_hex": "d6dcd4c6c8aa",
+        "map_ids": [
+          81
+        ],
+        "raw_x": 56224,
+        "raw_y": 98636,
+        "x": 1757,
+        "y": 3082,
+        "template": 76,
+        "region": "\\maps\\中原南区\\武当派\\武当派\\v_096\\109_region_s.dat",
+        "pack_id": "93a25ba8",
+        "crc32": "dc6bc397",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc06/wdnpc06.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc06/wdnpc06.lua",
+        "sha256": "4AA8EEF14A30FCF6F2B053A54C6C6502C5ABD9919A4AB3D1C22992FDAA485869",
+        "task": 129,
+        "item": null,
+        "matching_lines": [
+          27,
+          87,
+          93
+        ]
+      }
+    },
+    "1141": {
+      "mode": "faction",
+      "group": 8,
+      "category": 10,
+      "original_fields": [
+        "GÆp Thanh Phong",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 81,
+        "x": 1573,
+        "y": 3396,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Võ Đang thị đồng Thanh Phong",
+        "name_gbk_hex": "cee4b5b1cacccdafc7e5b7e7",
+        "map_ids": [
+          81
+        ],
+        "raw_x": 50350,
+        "raw_y": 108676,
+        "x": 1573,
+        "y": 3396,
+        "template": 80,
+        "region": "\\maps\\中原南区\\武当派\\武当派\\v_106\\098_region_s.dat",
+        "pack_id": "1b92c205",
+        "crc32": "e5000c7d",
+        "record_offset": 2212,
+        "script": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc01/wdnpc01.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc01/wdnpc01.lua",
+        "sha256": "2254E1727F4E116A858835CFDE7C3E2C2BC8C15A007EE96A864BDD6B131303BB",
+        "task": 31,
+        "item": null,
+        "matching_lines": [
+          12,
+          20,
+          21,
+          35,
+          46,
+          48
+        ]
+      }
+    },
+    "1143": {
+      "mode": "faction",
+      "group": 8,
+      "category": 10,
+      "original_fields": [
+        "Quay vÒ gÆp Thanh Phong, hoµn thµnh nhiÖm vô",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 81,
+        "x": 1573,
+        "y": 3396,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Võ Đang thị đồng Thanh Phong",
+        "name_gbk_hex": "cee4b5b1cacccdafc7e5b7e7",
+        "map_ids": [
+          81
+        ],
+        "raw_x": 50350,
+        "raw_y": 108676,
+        "x": 1573,
+        "y": 3396,
+        "template": 80,
+        "region": "\\maps\\中原南区\\武当派\\武当派\\v_106\\098_region_s.dat",
+        "pack_id": "1b92c205",
+        "crc32": "e5000c7d",
+        "record_offset": 2212,
+        "script": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc01/wdnpc01.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc01/wdnpc01.lua",
+        "sha256": "2254E1727F4E116A858835CFDE7C3E2C2BC8C15A007EE96A864BDD6B131303BB",
+        "task": 31,
+        "item": null,
+        "matching_lines": [
+          12,
+          20,
+          21,
+          35,
+          46,
+          48
+        ]
+      }
+    },
+    "1142": {
+      "mode": "faction",
+      "group": 8,
+      "category": 10,
+      "original_fields": [
+        "§¸nh Tr¨n lín",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 82,
+        "x": 1538,
+        "y": 3409,
+        "move_type": 1,
+        "fight_state": 1
+      },
+      "local_only": true,
+      "note": "Vào động theo đường gốc; chỉ dịch chuyển nội bộ map.",
+      "placement": {
+        "name": "Trăn lớn",
+        "name_gbk_hex": "b4f3b2ddf2fe",
+        "map_ids": [
+          82
+        ],
+        "raw_x": 49240,
+        "raw_y": 109094,
+        "x": 1538,
+        "y": 3409,
+        "template": 21,
+        "region": "\\maps\\中原南区\\武当派\\井底迷宫\\v_106\\096_region_s.dat",
+        "pack_id": "1402e0d2",
+        "crc32": "b1d15ea4",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/¾®µ×ÃÔ¹¬/npc/wdenemy01/wdenemy01.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/¾®µ×ÃÔ¹¬/npc/wdenemy01/wdenemy01.lua",
+        "sha256": "0CE9FC2CDF2618B4EE54F4DA90AF581287C3B0F728C2892977C4D338A4C1F589",
+        "task": 31,
+        "item": null,
+        "matching_lines": [
+          7
+        ]
+      }
+    },
+    "1207": {
+      "mode": "faction",
+      "group": 9,
+      "category": 8,
+      "original_fields": [
+        "GÆp Th¸n Tøc L·o Nh©n",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 131,
+        "x": 1528,
+        "y": 3225,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Thán Tức Lão Nhân",
+        "name_gbk_hex": "ccbecfa2c0cfc8cb",
+        "map_ids": [
+          131
+        ],
+        "raw_x": 48927,
+        "raw_y": 103219,
+        "x": 1528,
+        "y": 3225,
+        "template": 95,
+        "region": "\\maps\\西北北区\\昆仑派\\昆仑派\\v_100\\095_region_s.dat",
+        "pack_id": "f1786af1",
+        "crc32": "59172d51",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Ì¾Ï¢ÀÏÈË.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Ì¾Ï¢ÀÏÈË.lua",
+        "sha256": "BECED4D2B9880CB192C95CCC1F944530E1071A74CBB8D3296506B68E561C743F",
+        "task": 130,
+        "item": null,
+        "matching_lines": [
+          12,
+          69,
+          78,
+          97,
+          99
+        ]
+      }
+    },
+    "1209": {
+      "mode": "faction",
+      "group": 9,
+      "category": 8,
+      "original_fields": [
+        "Quay vÒ gÆp Th¸n Tøc L·o Nh©n",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 131,
+        "x": 1528,
+        "y": 3225,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Thán Tức Lão Nhân",
+        "name_gbk_hex": "ccbecfa2c0cfc8cb",
+        "map_ids": [
+          131
+        ],
+        "raw_x": 48927,
+        "raw_y": 103219,
+        "x": 1528,
+        "y": 3225,
+        "template": 95,
+        "region": "\\maps\\西北北区\\昆仑派\\昆仑派\\v_100\\095_region_s.dat",
+        "pack_id": "f1786af1",
+        "crc32": "59172d51",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Ì¾Ï¢ÀÏÈË.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Ì¾Ï¢ÀÏÈË.lua",
+        "sha256": "BECED4D2B9880CB192C95CCC1F944530E1071A74CBB8D3296506B68E561C743F",
+        "task": 130,
+        "item": null,
+        "matching_lines": [
+          12,
+          69,
+          78,
+          97,
+          99
+        ]
+      }
+    },
+    "1211": {
+      "mode": "faction",
+      "group": 9,
+      "category": 8,
+      "original_fields": [
+        "Quay vÒ gÆp Th¸n Tøc L·o Nh©n, hoµn thµnh nhiÖm vô",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 131,
+        "x": 1528,
+        "y": 3225,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Thán Tức Lão Nhân",
+        "name_gbk_hex": "ccbecfa2c0cfc8cb",
+        "map_ids": [
+          131
+        ],
+        "raw_x": 48927,
+        "raw_y": 103219,
+        "x": 1528,
+        "y": 3225,
+        "template": 95,
+        "region": "\\maps\\西北北区\\昆仑派\\昆仑派\\v_100\\095_region_s.dat",
+        "pack_id": "f1786af1",
+        "crc32": "59172d51",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Ì¾Ï¢ÀÏÈË.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Ì¾Ï¢ÀÏÈË.lua",
+        "sha256": "BECED4D2B9880CB192C95CCC1F944530E1071A74CBB8D3296506B68E561C743F",
+        "task": 130,
+        "item": null,
+        "matching_lines": [
+          12,
+          69,
+          78,
+          97,
+          99
+        ]
+      }
+    },
+    "1208": {
+      "mode": "faction",
+      "group": 9,
+      "category": 8,
+      "original_fields": [
+        "GÆp Ng­ Tè Ch©n vµ ThiÖu B¶o Nhi",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 131,
+        "x": 1494,
+        "y": 3280,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Gặp cả Ngư Tố Chân và Thiệu Ngọc Phi (NPC cạnh đó).",
+      "placement": {
+        "name": "Ngư Tố Chân",
+        "name_gbk_hex": "d3e3cbd8d5e6",
+        "map_ids": [
+          131
+        ],
+        "raw_x": 47819,
+        "raw_y": 104981,
+        "x": 1494,
+        "y": 3280,
+        "template": 574,
+        "region": "\\maps\\西北北区\\昆仑派\\昆仑派\\v_102\\093_region_s.dat",
+        "pack_id": "8bb123fa",
+        "crc32": "325e4eea",
+        "record_offset": 2406,
+        "script": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_ÓãËØÕæ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_ÓãËØÕæ.lua",
+        "sha256": "97C97D49A96853F4779878F1580B5D608BA4B8CD834C186D375274A3FC1BD5B4",
+        "task": 130,
+        "item": null,
+        "matching_lines": [
+          2,
+          17
+        ]
+      }
+    },
+    "1210": {
+      "mode": "faction",
+      "group": 9,
+      "category": 8,
+      "original_fields": [
+        "§¸nh b¹i Ng­ Tè Ch©n vµ ThiÖu B¶o Nhi",
+        "",
+        1,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 228,
+        "x": 1595,
+        "y": 3226,
+        "move_type": 1,
+        "fight_state": 1
+      },
+      "local_only": true,
+      "note": "Đánh cả Ngư Tố Chân và Thiệu Ngọc Phi. Vào bản đồ theo đường gốc.",
+      "placement": {
+        "name": "Ngư Tố Chân",
+        "name_gbk_hex": "d3e3cbd8d5e6",
+        "map_ids": [
+          228
+        ],
+        "raw_x": 51043,
+        "raw_y": 103254,
+        "x": 1595,
+        "y": 3226,
+        "template": 549,
+        "region": "\\maps\\西北北区\\昆仑派\\昆仑后山\\v_100\\099_region_s.dat",
+        "pack_id": "3db7e17c",
+        "crc32": "eb57e81f",
+        "record_offset": 2225,
+        "script": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØºóÉ½/npc/Õ½¶·_ÓãËØÕæ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØºóÉ½/npc/Õ½¶·_ÓãËØÕæ.lua",
+        "sha256": "E9FB01C9C8FD730876265B080692820C9C331F5C7C5890F9359F48403AC39CED",
+        "task": 130,
+        "item": null,
+        "matching_lines": [
+          2,
+          4,
+          7
+        ]
+      }
+    },
+    "1218": {
+      "mode": "faction",
+      "group": 9,
+      "category": 10,
+      "original_fields": [
+        "GÆp §ång TÞch Nhan",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 131,
+        "x": 1428,
+        "y": 3131,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Nhận nhiệm vụ ký danh; sau khi bắt Kim Tơ Hầu, quay lại NPC này để giao vật phẩm trước khi gặp Tuyền Cơ Tử.",
+      "placement": {
+        "name": "Đồng Tịch Nhan",
+        "name_gbk_hex": "cdafcfa6d1d5",
+        "map_ids": [
+          131
+        ],
+        "raw_x": 45717,
+        "raw_y": 100204,
+        "x": 1428,
+        "y": 3131,
+        "template": 96,
+        "region": "\\maps\\西北北区\\昆仑派\\昆仑派\\v_097\\089_region_s.dat",
+        "pack_id": "f2268cc3",
+        "crc32": "40c67a1b",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Í¯Ï¦ÑÕ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Í¯Ï¦ÑÕ.lua",
+        "sha256": "6F6F303D70F94EBC59F07A8F44485A11936B9BA4727E78EA85E7798DE40932EE",
+        "task": 31,
+        "item": null,
+        "matching_lines": [
+          6,
+          24,
+          25,
+          32,
+          33
+        ]
+      }
+    },
+    "1219": {
+      "mode": "faction",
+      "group": 9,
+      "category": 10,
+      "original_fields": [
+        "T×m Kim T¬ HÇu",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 136,
+        "x": 1736,
+        "y": 3214,
+        "move_type": 1,
+        "fight_state": 1
+      },
+      "local_only": true,
+      "note": "Phải nhặt Sơn Lý Hồng (117) trước. Khi có Kim Tơ Hầu (8), quay về Đồng Tịch Nhan giao vật phẩm.",
+      "placement": {
+        "name": "Kim Tơ Hầu Vương",
+        "name_gbk_hex": "bdf0cbbfbaefcdf5",
+        "map_ids": [
+          136
+        ],
+        "raw_x": 55575,
+        "raw_y": 102853,
+        "x": 1736,
+        "y": 3214,
+        "template": 38,
+        "region": "\\maps\\西北北区\\昆仑派\\快活林迷宫\\v_100\\108_region_s.dat",
+        "pack_id": "b829e0c4",
+        "crc32": "ae07fe8",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/npc/Õ½¶·_klen_½ðË¿ºïÍõ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/npc/Õ½¶·_klen_½ðË¿ºïÍõ.lua",
+        "sha256": "63B8A5EC9E79E418279F98A66F516467AA58AE77F8D19C2EB7AE5B8A23ADC9FB",
+        "task": 31,
+        "item": 8,
+        "matching_lines": [
+          5,
+          7,
+          9
+        ]
+      }
+    },
+    "1221": {
+      "mode": "faction",
+      "group": 9,
+      "category": 10,
+      "original_fields": [
+        "GÆp TuyÒn C¬ Tö, hoµn thµnh nhiÖm vô",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 138,
+        "x": 1595,
+        "y": 3195,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Chỉ gặp Chưởng môn sau khi đã giao Kim Tơ Hầu cho Đồng Tịch Nhan (task 31 byte 2 = 20).",
+      "placement": {
+        "name": "Tuyền Cơ Tử",
+        "name_gbk_hex": "e8afe7e1d7d3",
+        "map_ids": [
+          138
+        ],
+        "raw_x": 51041,
+        "raw_y": 102246,
+        "x": 1595,
+        "y": 3195,
+        "template": 92,
+        "region": "\\maps\\西北北区\\昆仑派\\正殿\\v_099\\099_region_s.dat",
+        "pack_id": "98d6ff5d",
+        "crc32": "ecf3b327",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/À¥ÂØÅÉ/Õýµî/npc/Â·ÈË_è¯çá×Ó.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/global/pgaming/npc/chuongmoncacphai/conlon.lua",
+        "sha256": "98FB08C04A89191C1AAEBDD23C6B0EE5671270D55C5AD24A9F94463F7B82E351",
+        "task": 31,
+        "item": null,
+        "matching_lines": [
+          74,
+          172,
+          173
+        ]
+      }
+    },
+    "1220": {
+      "mode": "faction",
+      "group": 9,
+      "category": 10,
+      "original_fields": [
+        "T×m mét chïm qu¶ S¬n Lý Hång",
+        "",
+        0,
+        1
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 136,
+        "x": 1605,
+        "y": 3172,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": true,
+      "note": "Nhặt Sơn Lý Hồng (117) trước khi đánh Kim Tơ Hầu. Vào động theo đường nhiệm vụ gốc.",
+      "placement": {
+        "name": "¼ñÊ°_klen_É½Àïºì.lua",
+        "map_ids": [
+          136
+        ],
+        "raw_x": 51382,
+        "raw_y": 101532,
+        "x": 1605,
+        "y": 3172,
+        "template": 282,
+        "region": "\\maps\\西北北区\\昆仑派\\快活林迷宫\\v_099\\100_region_s.dat",
+        "pack_id": "2fbfebd8",
+        "crc32": "4b65b0f1",
+        "record_offset": 2185,
+        "script": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/obj/¼ñÊ°_klen_É½Àïºì.lua",
+        "script_exists": true,
+        "record_kind": "object"
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/obj/¼ñÊ°_klen_É½Àïºì.lua",
+        "sha256": "0C120A27F252F259843BAE270EEB78510B41D1DE90328DC70CD62DFE5E9FA77C",
+        "task": null,
+        "item": 117,
+        "matching_lines": [
+          6
+        ]
+      }
+    },
+    "145": {
+      "mode": "village",
+      "group": 5,
+      "category": 2,
+      "original_fields": [
+        "GÆp T« §¹i Ma",
+        0,
+        1,
+        101,
+        1616,
+        3120
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 101,
+        "x": 1600,
+        "y": 3146,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Điểm NPC theo map placement và script task 71.",
+      "placement": {
+        "name": "Tô đại ma",
+        "name_gbk_hex": "cbd5b4f3c2e8",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 51221,
+        "raw_y": 100672,
+        "x": 1600,
+        "y": 3146,
+        "template": 385,
+        "region": "\\maps\\中原南区\\稻香村\\v_098\\100_region_s.dat",
+        "pack_id": "31462247",
+        "crc32": "1655e239",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+        "sha256": "AD44F600A9FFCE6E7315AD0DEDFD72A26B3AF0873426E317510E22CE8B901879",
+        "task": 71,
+        "item": null,
+        "matching_lines": [
+          9,
+          17,
+          29,
+          45
+        ]
+      }
+    },
+    "147": {
+      "mode": "village",
+      "group": 5,
+      "category": 2,
+      "original_fields": [
+        "Quay vÒ b¸o l¹i cho T« §¹i Ma. Hoµn thµnh nhiÖm vô.",
+        0,
+        1,
+        101,
+        1616,
+        3120
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 101,
+        "x": 1600,
+        "y": 3146,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Điểm NPC theo map placement và script task 71.",
+      "placement": {
+        "name": "Tô đại ma",
+        "name_gbk_hex": "cbd5b4f3c2e8",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 51221,
+        "raw_y": 100672,
+        "x": 1600,
+        "y": 3146,
+        "template": 385,
+        "region": "\\maps\\中原南区\\稻香村\\v_098\\100_region_s.dat",
+        "pack_id": "31462247",
+        "crc32": "1655e239",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+        "sha256": "AD44F600A9FFCE6E7315AD0DEDFD72A26B3AF0873426E317510E22CE8B901879",
+        "task": 71,
+        "item": null,
+        "matching_lines": [
+          9,
+          17,
+          29,
+          45
+        ]
+      }
+    },
+    "50": {
+      "mode": "village",
+      "group": 1,
+      "category": 3,
+      "original_fields": [
+        "Quay l¹i gÆp Cæ L·o, hoµn thµnh nhiÖm vô",
+        0,
+        1,
+        53,
+        1636,
+        3216
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 53,
+        "x": 1631,
+        "y": 3242,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Mang Tử Yên Ngọc Bội (182) về Cổ Lão Thái.",
+      "placement": {
+        "name": "Cổ Lão Thái",
+        "name_gbk_hex": "b9c5c0cfccab",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 52202,
+        "raw_y": 103766,
+        "x": 1631,
+        "y": 3242,
+        "template": 247,
+        "region": "\\maps\\两湖区\\巴陵县\\v_101\\101_region_s.dat",
+        "pack_id": "56dc926d",
+        "crc32": "f19cedb9",
+        "record_offset": 2223,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË2¹ÅÀÏÌ«¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË2¹ÅÀÏÌ«¶Ô»°.lua",
+        "sha256": "D075045D85B59794A8056574CC0FA96D07813187DA51D46D43D99F617F90B70F",
+        "task": 47,
+        "item": null,
+        "matching_lines": [
+          7,
+          15,
+          34
+        ]
+      }
+    },
+    "59": {
+      "mode": "village",
+      "group": 2,
+      "category": 1,
+      "original_fields": [
+        "GÆp phô th©n TiÓu Hæ",
+        0,
+        1,
+        20,
+        3416,
+        6208
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 20,
+        "x": 3413,
+        "y": 6220,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Task 44: 0 chưa nhận; 10 tìm Võ sư; 20 báo tin; 100 hoàn thành.",
+      "placement": {
+        "name": "Phụ Thân Hổ Tử",
+        "name_gbk_hex": "bba2d7d3b5f9",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 109218,
+        "raw_y": 199058,
+        "x": 3413,
+        "y": 6220,
+        "template": 372,
+        "region": "\\maps\\西南北区\\江津村\\v_194\\213_region_s.dat",
+        "pack_id": "9716cfd7",
+        "crc32": "b241b2f3",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË5»¢×Óµù¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË5»¢×Óµù¶Ô»°.lua",
+        "sha256": "D2256F6A98E90BCFB3AF408C851DC62E519B13C8C273B9BB71713EA5606D4EA5",
+        "task": 44,
+        "item": null,
+        "matching_lines": [
+          11,
+          18,
+          38
+        ]
+      }
+    },
+    "61": {
+      "mode": "village",
+      "group": 2,
+      "category": 1,
+      "original_fields": [
+        "GÆp l¹i phô th©n TiÓu Hæ. Hoµn thµnh nhiÖm vô",
+        0,
+        1,
+        20,
+        3416,
+        6208
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 20,
+        "x": 3413,
+        "y": 6220,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Task 44: 0 chưa nhận; 10 tìm Võ sư; 20 báo tin; 100 hoàn thành.",
+      "placement": {
+        "name": "Phụ Thân Hổ Tử",
+        "name_gbk_hex": "bba2d7d3b5f9",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 109218,
+        "raw_y": 199058,
+        "x": 3413,
+        "y": 6220,
+        "template": 372,
+        "region": "\\maps\\西南北区\\江津村\\v_194\\213_region_s.dat",
+        "pack_id": "9716cfd7",
+        "crc32": "b241b2f3",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË5»¢×Óµù¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË5»¢×Óµù¶Ô»°.lua",
+        "sha256": "D2256F6A98E90BCFB3AF408C851DC62E519B13C8C273B9BB71713EA5606D4EA5",
+        "task": 44,
+        "item": null,
+        "matching_lines": [
+          11,
+          18,
+          38
+        ]
+      }
+    },
+    "67": {
+      "mode": "village",
+      "group": 2,
+      "category": 2,
+      "original_fields": [
+        "§Õn D­îc ®iÕm",
+        0,
+        1,
+        20,
+        3472,
+        6160
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 20,
+        "x": 3469,
+        "y": 6164,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Ông chủ dược điếm",
+        "name_gbk_hex": "d2a9b5eac0cfb0e5",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 111038,
+        "raw_y": 197266,
+        "x": 3469,
+        "y": 6164,
+        "template": 203,
+        "region": "\\maps\\西南北区\\江津村\\v_192\\216_region_s.dat",
+        "pack_id": "fc48ad79",
+        "crc32": "83280141",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/Ö°ÄÜnpc/Î÷ÄÏ±±Çø--½­½ò´å-Ò©µêÀÏ°å¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/global/pgaming/npc/hieuthuoc/thon/giangtanthon.lua",
+        "sha256": "4AB55685A07CB6AA2D81D6B2D792003CA518CF31CF215A86B51C7D8544A61944",
+        "task": 49,
+        "item": null,
+        "matching_lines": [
+          17
+        ]
+      }
+    },
+    "128": {
+      "mode": "village",
+      "group": 4,
+      "category": 3,
+      "original_fields": [
+        "§i t×m ng­êi ¨n mµy",
+        0,
+        1,
+        100,
+        1648,
+        3152
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 100,
+        "x": 1648,
+        "y": 3163,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Người ăn mày: task 68; giao đậu hũ (187) để nhận nhẫn.",
+      "placement": {
+        "name": "¡n mày Chu Tiên Trấn",
+        "name_gbk_hex": "d6eccfc9d5f2c6f2d8a4",
+        "map_ids": [
+          100
+        ],
+        "raw_x": 52743,
+        "raw_y": 101226,
+        "x": 1648,
+        "y": 3163,
+        "template": 321,
+        "region": "\\maps\\中原北区\\朱仙镇\\v_098\\103_region_s.dat",
+        "pack_id": "175d2bac",
+        "crc32": "e6c45762",
+        "record_offset": 2220,
+        "script": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÆòØ¤¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÆòØ¤¶Ô»°.lua",
+        "sha256": "36A53EE2BCFE5759822B99B92497D769DC6F050BEAC010BEDBD944C66122D08B",
+        "task": 68,
+        "item": null,
+        "matching_lines": [
+          5,
+          8,
+          13,
+          20
+        ]
+      }
+    },
+    "130": {
+      "mode": "village",
+      "group": 4,
+      "category": 3,
+      "original_fields": [
+        "Mang ®Ëu hò vÒ cho tªn ¨n mµy, ®æi lÊy chiÕc NhÉn.",
+        0,
+        1,
+        100,
+        1648,
+        3152
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 100,
+        "x": 1648,
+        "y": 3163,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Người ăn mày: task 68; giao đậu hũ (187) để nhận nhẫn.",
+      "placement": {
+        "name": "¡n mày Chu Tiên Trấn",
+        "name_gbk_hex": "d6eccfc9d5f2c6f2d8a4",
+        "map_ids": [
+          100
+        ],
+        "raw_x": 52743,
+        "raw_y": 101226,
+        "x": 1648,
+        "y": 3163,
+        "template": 321,
+        "region": "\\maps\\中原北区\\朱仙镇\\v_098\\103_region_s.dat",
+        "pack_id": "175d2bac",
+        "crc32": "e6c45762",
+        "record_offset": 2220,
+        "script": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÆòØ¤¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÆòØ¤¶Ô»°.lua",
+        "sha256": "36A53EE2BCFE5759822B99B92497D769DC6F050BEAC010BEDBD944C66122D08B",
+        "task": 68,
+        "item": null,
+        "matching_lines": [
+          5,
+          8,
+          13,
+          20
+        ]
+      }
+    },
+    "153": {
+      "mode": "village",
+      "group": 5,
+      "category": 3,
+      "original_fields": [
+        "GÆp ¤ng chñ d­îc ®iÕm",
+        0,
+        1,
+        101,
+        1672,
+        3184
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 101,
+        "x": 1679,
+        "y": 3196,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Chủ dược điếm Đạo Hương Thôn",
+        "name_gbk_hex": "b5becfe3b4e5d2a9b5eac0cfb0e5",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 53735,
+        "raw_y": 102287,
+        "x": 1679,
+        "y": 3196,
+        "template": 203,
+        "region": "\\maps\\中原南区\\稻香村\\v_099\\104_region_s.dat",
+        "pack_id": "659a5208",
+        "crc32": "1329028a",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ò©µêÀÏ°å¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/global/pgaming/npc/hieuthuoc/thon/daohuongthon.lua",
+        "sha256": "B5484081BA79AC50D6274D5902B634AF92115903383CD2F2A14102A85DE1EAB4",
+        "task": 66,
+        "item": null,
+        "matching_lines": [
+          18,
+          29,
+          60,
+          70,
+          77
+        ]
+      }
+    },
+    "156": {
+      "mode": "village",
+      "group": 5,
+      "category": 3,
+      "original_fields": [
+        "Trë l¹i d­îc ®iÕm giao cho «ng chñ.",
+        0,
+        1,
+        101,
+        1672,
+        3184
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 101,
+        "x": 1679,
+        "y": 3196,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Chủ dược điếm Đạo Hương Thôn",
+        "name_gbk_hex": "b5becfe3b4e5d2a9b5eac0cfb0e5",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 53735,
+        "raw_y": 102287,
+        "x": 1679,
+        "y": 3196,
+        "template": 203,
+        "region": "\\maps\\中原南区\\稻香村\\v_099\\104_region_s.dat",
+        "pack_id": "659a5208",
+        "crc32": "1329028a",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ò©µêÀÏ°å¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/global/pgaming/npc/hieuthuoc/thon/daohuongthon.lua",
+        "sha256": "B5484081BA79AC50D6274D5902B634AF92115903383CD2F2A14102A85DE1EAB4",
+        "task": 66,
+        "item": null,
+        "matching_lines": [
+          18,
+          29,
+          60,
+          70,
+          77
+        ]
+      }
+    },
+    "166": {
+      "mode": "village",
+      "group": 6,
+      "category": 1,
+      "original_fields": [
+        "B¹n ®i ®Õn Long M«n Kh¸ch c¬",
+        0,
+        1,
+        121,
+        1976,
+        4544
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 121,
+        "x": 1975,
+        "y": 4537,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Gặp bà chủ Long Môn khách điếm, nhiệm vụ task 25.",
+      "placement": {
+        "name": "Bà chủ",
+        "name_gbk_hex": "c0cfb0e5c4ef",
+        "map_ids": [
+          121
+        ],
+        "raw_x": 63212,
+        "raw_y": 145207,
+        "x": 1975,
+        "y": 4537,
+        "template": 356,
+        "region": "\\maps\\西北北区\\龙门镇\\v_141\\123_region_s.dat",
+        "pack_id": "5a334361",
+        "crc32": "2cda0c63",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Ö°ÄÜ_¿ÍÕ»ÀÏ°åÄï.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Ö°ÄÜ_¿ÍÕ»ÀÏ°åÄï.lua",
+        "sha256": "10D268B3F178B65D45340066514218681EADF161B5B0E4C63C162D4B9AFB6C73",
+        "task": 25,
+        "item": null,
+        "matching_lines": [
+          7,
+          43
+        ]
+      }
+    },
+    "172": {
+      "mode": "village",
+      "group": 6,
+      "category": 2,
+      "original_fields": [
+        "§Õn gÆp mét ng­êi ¨n mµy",
+        0,
+        1,
+        121,
+        1872,
+        4496
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 121,
+        "x": 1872,
+        "y": 4495,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Task 26: 0 chưa nhận; 3 chuyển tin; 6 quay về; 10 hoàn thành.",
+      "placement": {
+        "name": "¡n mày",
+        "name_gbk_hex": "c6f2d8a4",
+        "map_ids": [
+          121
+        ],
+        "raw_x": 59933,
+        "raw_y": 143857,
+        "x": 1872,
+        "y": 4495,
+        "template": 321,
+        "region": "\\maps\\西北北区\\龙门镇\\v_140\\117_region_s.dat",
+        "pack_id": "a778bf74",
+        "crc32": "3ee1a1e",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÆòØ¤.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÆòØ¤.lua",
+        "sha256": "B369C1C9B6DDCEC58AC517EAF0805858ECE8A0A0560BE4D10A4540F352CF1A2A",
+        "task": 26,
+        "item": null,
+        "matching_lines": [
+          7,
+          29,
+          40
+        ]
+      }
+    },
+    "174": {
+      "mode": "village",
+      "group": 6,
+      "category": 2,
+      "original_fields": [
+        "GÆp l¹i tªn ¨n mµy b¸o tin. Hoµn thµnh nhiÖm vô",
+        0,
+        1,
+        121,
+        1872,
+        4496
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 121,
+        "x": 1872,
+        "y": 4495,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Task 26: 0 chưa nhận; 3 chuyển tin; 6 quay về; 10 hoàn thành.",
+      "placement": {
+        "name": "¡n mày",
+        "name_gbk_hex": "c6f2d8a4",
+        "map_ids": [
+          121
+        ],
+        "raw_x": 59933,
+        "raw_y": 143857,
+        "x": 1872,
+        "y": 4495,
+        "template": 321,
+        "region": "\\maps\\西北北区\\龙门镇\\v_140\\117_region_s.dat",
+        "pack_id": "a778bf74",
+        "crc32": "3ee1a1e",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÆòØ¤.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÆòØ¤.lua",
+        "sha256": "B369C1C9B6DDCEC58AC517EAF0805858ECE8A0A0560BE4D10A4540F352CF1A2A",
+        "task": 26,
+        "item": null,
+        "matching_lines": [
+          7,
+          29,
+          40
+        ]
+      }
+    },
+    "173": {
+      "mode": "village",
+      "group": 6,
+      "category": 2,
+      "original_fields": [
+        "§i t×m TriÖu My Nhi",
+        0,
+        1,
+        121,
+        1992,
+        4486
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 121,
+        "x": 1993,
+        "y": 4477,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Tên NPC trong bảng Việt hóa là Triệu Mi Nhi.",
+      "placement": {
+        "name": "Triệu Mi Nhi",
+        "name_gbk_hex": "d5d4c3bcb6f9",
+        "map_ids": [
+          121
+        ],
+        "raw_x": 63793,
+        "raw_y": 143293,
+        "x": 1993,
+        "y": 4477,
+        "template": 344,
+        "region": "\\maps\\西北北区\\龙门镇\\v_139\\124_region_s.dat",
+        "pack_id": "d8aca9b8",
+        "crc32": "354d032c",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÕÔÃ¼¶ù.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÕÔÃ¼¶ù.lua",
+        "sha256": "08B9163B3E7FD73BBFE09CC4F5AB1037C8675F5CD175DC6A36A88DA953C9DC46",
+        "task": 26,
+        "item": null,
+        "matching_lines": [
+          5,
+          15
+        ]
+      }
+    },
+    "214": {
+      "mode": "village",
+      "group": 8,
+      "category": 1,
+      "original_fields": [
+        "§Õn tiÖm t¹p hãa",
+        0,
+        1,
+        174,
+        1580,
+        3216
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 174,
+        "x": 1566,
+        "y": 3201,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Chủ tiệm tạp hóa",
+        "name_gbk_hex": "d4d3bbf5b5eac0cfb0e5",
+        "map_ids": [
+          174
+        ],
+        "raw_x": 50124,
+        "raw_y": 102456,
+        "x": 1566,
+        "y": 3201,
+        "template": 216,
+        "region": "\\maps\\江南区\\龙泉\\v_100\\097_region_s.dat",
+        "pack_id": "d7cf9160",
+        "crc32": "47eb92cb",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/ÁúÈª´å/npc/Ö°ÄÜ_ÔÓ»õµêÀÏ°å.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/global/pgaming/npc/taphoa/thon/longtuyenthon.lua",
+        "sha256": "4A6DC10279427AA66AE579201F084943E9533C74EAF942959F8A1D7749CECCD4",
+        "task": 18,
+        "item": null,
+        "matching_lines": [
+          19,
+          49,
+          57
+        ]
+      }
+    },
+    "216": {
+      "mode": "village",
+      "group": 8,
+      "category": 1,
+      "original_fields": [
+        "B¸o tin vui cho «ng chñ. Hoµn thµnh nhiÖm vô.",
+        0,
+        1,
+        174,
+        1580,
+        3216
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 174,
+        "x": 1566,
+        "y": 3201,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Chủ tiệm tạp hóa",
+        "name_gbk_hex": "d4d3bbf5b5eac0cfb0e5",
+        "map_ids": [
+          174
+        ],
+        "raw_x": 50124,
+        "raw_y": 102456,
+        "x": 1566,
+        "y": 3201,
+        "template": 216,
+        "region": "\\maps\\江南区\\龙泉\\v_100\\097_region_s.dat",
+        "pack_id": "d7cf9160",
+        "crc32": "47eb92cb",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/ÁúÈª´å/npc/Ö°ÄÜ_ÔÓ»õµêÀÏ°å.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/global/pgaming/npc/taphoa/thon/longtuyenthon.lua",
+        "sha256": "4A6DC10279427AA66AE579201F084943E9533C74EAF942959F8A1D7749CECCD4",
+        "task": 18,
+        "item": null,
+        "matching_lines": [
+          19,
+          49,
+          57
+        ]
+      }
+    },
+    "229": {
+      "mode": "village",
+      "group": 8,
+      "category": 3,
+      "original_fields": [
+        "§i ®Õn TiÖm t¹p hãa",
+        0,
+        1,
+        174,
+        1580,
+        3216
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 174,
+        "x": 1566,
+        "y": 3201,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "",
+      "placement": {
+        "name": "Chủ tiệm tạp hóa",
+        "name_gbk_hex": "d4d3bbf5b5eac0cfb0e5",
+        "map_ids": [
+          174
+        ],
+        "raw_x": 50124,
+        "raw_y": 102456,
+        "x": 1566,
+        "y": 3201,
+        "template": 216,
+        "region": "\\maps\\江南区\\龙泉\\v_100\\097_region_s.dat",
+        "pack_id": "d7cf9160",
+        "crc32": "47eb92cb",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/ÁúÈª´å/npc/Ö°ÄÜ_ÔÓ»õµêÀÏ°å.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/global/pgaming/npc/taphoa/thon/longtuyenthon.lua",
+        "sha256": "4A6DC10279427AA66AE579201F084943E9533C74EAF942959F8A1D7749CECCD4",
+        "task": 20,
+        "item": null,
+        "matching_lines": [
+          24
+        ]
+      }
+    },
+    "228": {
+      "mode": "village",
+      "group": 8,
+      "category": 3,
+      "original_fields": [
+        "GÆp mét ng­êi tªn Chung Ly",
+        0,
+        1,
+        174,
+        1640,
+        3216
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 174,
+        "x": 1644,
+        "y": 3229,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Guide ghi Chung Ly; tên hiển thị trong localization là Chung Cầm. Task 20, cần vật phẩm 231 và 232.",
+      "placement": {
+        "name": "Chung Cầm",
+        "name_gbk_hex": "d6d3c0eb",
+        "map_ids": [
+          174
+        ],
+        "raw_x": 52608,
+        "raw_y": 103331,
+        "x": 1644,
+        "y": 3229,
+        "template": 326,
+        "region": "\\maps\\江南区\\龙泉\\v_100\\102_region_s.dat",
+        "pack_id": "27304e56",
+        "crc32": "bbfaca2d",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÖÓÀë.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÖÓÀë.lua",
+        "sha256": "EB62D5E0A67D48A2E993C1ED9334CC05E659EC1D026AC3CB60F139BD0330B6BF",
+        "task": 20,
+        "item": null,
+        "matching_lines": [
+          8,
+          13,
+          44
+        ]
+      }
+    },
+    "231": {
+      "mode": "village",
+      "group": 8,
+      "category": 3,
+      "original_fields": [
+        "Mang d­îc liÖu vÒ cho Chung Ly. Hoµn thµnh nhiÖm vô.",
+        0,
+        1,
+        174,
+        1640,
+        3216
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 174,
+        "x": 1644,
+        "y": 3229,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Guide ghi Chung Ly; tên hiển thị trong localization là Chung Cầm. Task 20, cần vật phẩm 231 và 232.",
+      "placement": {
+        "name": "Chung Cầm",
+        "name_gbk_hex": "d6d3c0eb",
+        "map_ids": [
+          174
+        ],
+        "raw_x": 52608,
+        "raw_y": 103331,
+        "x": 1644,
+        "y": 3229,
+        "template": 326,
+        "region": "\\maps\\江南区\\龙泉\\v_100\\102_region_s.dat",
+        "pack_id": "27304e56",
+        "crc32": "bbfaca2d",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÖÓÀë.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÖÓÀë.lua",
+        "sha256": "EB62D5E0A67D48A2E993C1ED9334CC05E659EC1D026AC3CB60F139BD0330B6BF",
+        "task": 20,
+        "item": null,
+        "matching_lines": [
+          8,
+          13,
+          44
+        ]
+      }
+    },
+    "49": {
+      "mode": "village",
+      "group": 1,
+      "category": 3,
+      "original_fields": [
+        "§i §éng §×nh Hé t×m ngäc béi.",
+        0,
+        1,
+        53,
+        1800,
+        3008
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 53,
+        "x": 1803,
+        "y": 3023,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Điểm đặt vật phẩm nhiệm vụ theo map pack; nhặt qua đối tượng gốc.",
+      "placement": {
+        "name": "ÓñÅå.lua",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 57712,
+        "raw_y": 96746,
+        "x": 1803,
+        "y": 3023,
+        "template": 303,
+        "region": "\\maps\\两湖区\\巴陵县\\v_094\\112_region_s.dat",
+        "pack_id": "b46ba5af",
+        "crc32": "2ccc4c2e",
+        "record_offset": 2246,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/obj/ÓñÅå.lua",
+        "script_exists": true,
+        "record_kind": "object"
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/obj/ÓñÅå.lua",
+        "sha256": "E565F13F798FD243F70173AD8C056256C1003C750E0AE40363FA99B673E58DF5",
+        "task": null,
+        "item": 182,
+        "matching_lines": [
+          12
+        ]
+      }
+    },
+    "76": {
+      "mode": "village",
+      "group": 2,
+      "category": 3,
+      "original_fields": [
+        "T×m ch¹c ba",
+        1,
+        1,
+        20,
+        3464,
+        6245
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 20,
+        "x": 3464,
+        "y": 6241,
+        "move_type": 1,
+        "fight_state": 1
+      },
+      "local_only": false,
+      "note": "Điểm đặt vật phẩm nhiệm vụ theo map pack; nhặt qua đối tượng gốc.",
+      "placement": {
+        "name": "Ê÷è¾.lua",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 110861,
+        "raw_y": 199716,
+        "x": 3464,
+        "y": 6241,
+        "template": 302,
+        "region": "\\maps\\西南北区\\江津村\\v_195\\216_region_s.dat",
+        "pack_id": "d1e3d17f",
+        "crc32": "6c1817d3",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/µØÍ¼Obj/Ê÷è¾.lua",
+        "script_exists": true,
+        "record_kind": "object"
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/µØÍ¼Obj/Ê÷è¾.lua",
+        "sha256": "738971D84AE6A6E77F142B2B41EA60A81AD36E68363AB3E5F05488D00BF9DCCC",
+        "task": null,
+        "item": 177,
+        "matching_lines": [
+          12
+        ]
+      }
+    },
+    "77": {
+      "mode": "village",
+      "group": 2,
+      "category": 3,
+      "original_fields": [
+        "T×m da tr©u",
+        1,
+        1,
+        20,
+        3725,
+        6342
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 20,
+        "x": 3728,
+        "y": 6346,
+        "move_type": 1,
+        "fight_state": 1
+      },
+      "local_only": false,
+      "note": "Điểm đặt vật phẩm nhiệm vụ theo map pack; nhặt qua đối tượng gốc.",
+      "placement": {
+        "name": "Å£Æ¤.lua",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 119319,
+        "raw_y": 203077,
+        "x": 3728,
+        "y": 6346,
+        "template": 301,
+        "region": "\\maps\\西南北区\\江津村\\v_198\\233_region_s.dat",
+        "pack_id": "54bba14c",
+        "crc32": "fc1015be",
+        "record_offset": 2185,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/µØÍ¼Obj/Å£Æ¤.lua",
+        "script_exists": true,
+        "record_kind": "object"
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/µØÍ¼Obj/Å£Æ¤.lua",
+        "sha256": "7C84D741EE6A43FAAEF8BE06834C8DE1E283146F93E7E651A88CEBF177DA8D5A",
+        "task": null,
+        "item": 178,
+        "matching_lines": [
+          12
+        ]
+      }
+    },
+    "230": {
+      "mode": "village",
+      "group": 8,
+      "category": 3,
+      "original_fields": [
+        "T×m B¹ch TuyÕt B¸ch Hîp",
+        0,
+        1,
+        174,
+        1526,
+        3222
+      ],
+      "status": "repaired",
+      "fields": {
+        "map_id": 174,
+        "x": 1540,
+        "y": 3244,
+        "move_type": 1,
+        "fight_state": 0
+      },
+      "local_only": false,
+      "note": "Điểm đặt vật phẩm nhiệm vụ theo map pack; nhặt qua đối tượng gốc.",
+      "placement": {
+        "name": "¼ñÊ°_°×Ñ©°ÙºÏ.lua",
+        "map_ids": [
+          174
+        ],
+        "raw_x": 49289,
+        "raw_y": 103835,
+        "x": 1540,
+        "y": 3244,
+        "template": 331,
+        "region": "\\maps\\江南区\\龙泉\\v_101\\096_region_s.dat",
+        "pack_id": "3e0cd9d1",
+        "crc32": "30abe79f",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/ÁúÈª´å/obj/¼ñÊ°_°×Ñ©°ÙºÏ.lua",
+        "script_exists": true,
+        "record_kind": "object"
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/ÁúÈª´å/obj/¼ñÊ°_°×Ñ©°ÙºÏ.lua",
+        "sha256": "7D54D6E8DA22F91A7AC8610A8FC39F970C9DDB6C70D2BE4FF53868CF4E546EBD",
+        "task": null,
+        "item": 232,
+        "matching_lines": [
+          6
+        ]
+      }
+    },
+    "1133": {
+      "mode": "faction",
+      "group": 8,
+      "category": 8,
+      "original_fields": [
+        "Vµo Thiªn T©m §éng tõ Phôc Ng­u S¬n T©y",
+        "",
+        0,
+        1
+      ],
+      "status": "manual",
+      "note": "Đi bộ qua cửa Thiên Tâm Động từ Phục Ngưu Sơn Tây; cửa kiểm tra task 129. Không dịch chuyển thẳng vào bản đồ nhiệm vụ.",
+      "evidence": [
+        {
+          "path": "script/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/trap/·üÅ£É½Î÷1toÌìÐÄ¶´1.lua",
+          "sha256": "B031FC211E28E8208C1D83E96F2667CD0DE2D7E09CA1BD856AD713E99D288EC3",
+          "task": null,
+          "item": null,
+          "matching_lines": []
+        },
+        {
+          "path": "script/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/trap/·üÅ£É½Î÷2toÌìÐÄ¶´2.lua",
+          "sha256": "E210A1588549A1E29008EB73EEEF924AA5C59E20AB5BFB9787C931EE0AE5A8C0",
+          "task": null,
+          "item": null,
+          "matching_lines": []
+        },
+        {
+          "path": "script/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/trap/·üÅ£É½Î÷3toÌìÐÄ¶´3.lua",
+          "sha256": "8C855AC7D28B3BC2C2BD42EC4D0E3CF020E59ED3EBD2AAB12C3FE6E3C061350F",
+          "task": null,
+          "item": null,
+          "matching_lines": []
+        }
+      ]
+    }
+  },
+  "village_audit": [
+    {
+      "line": 33,
+      "map_id": 53,
+      "guide_xy": [
+        1632,
+        3216
+      ],
+      "label": "Gặp Tiểu Ngư tiếp nhận nhiệm vụ.",
+      "status": "near",
+      "distance": 7.62,
+      "placement": {
+        "name": "Tiểu Ngư",
+        "name_gbk_hex": "d0a1d3e6",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 52464,
+        "raw_y": 102834,
+        "x": 1639,
+        "y": 3213,
+        "template": 362,
+        "region": "\\maps\\两湖区\\巴陵县\\v_100\\102_region_s.dat",
+        "pack_id": "8b0b9d75",
+        "crc32": "b64194bc",
+        "record_offset": 2220,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË4Ð¡Óæ¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË4Ð¡Óæ¶Ô»°.lua",
+        "sha256": "3704A92D7143D79B37CF746A1F2509E12AB99A9814F998C5415CDE49D0B1C100",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 34,
+      "map_id": 53,
+      "guide_xy": [
+        1600,
+        3200
+      ],
+      "label": "Tìm Ngô Thần y.",
+      "status": "near",
+      "distance": 9.22,
+      "placement": {
+        "name": "Ngô Thần Y",
+        "name_gbk_hex": "cee2c9f1d2bd",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 51150,
+        "raw_y": 102713,
+        "x": 1598,
+        "y": 3209,
+        "template": 389,
+        "region": "\\maps\\两湖区\\巴陵县\\v_100\\099_region_s.dat",
+        "pack_id": "ca8b0dd5",
+        "crc32": "64b419c9",
+        "record_offset": 2112,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Ò©µêÀÏ°å¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Ò©µêÀÏ°å¶Ô»°.lua",
+        "sha256": "7ED19B6AA6EEA7FF7BCE595D270F5BC142098FC0D002B66424F31B84FA81004D",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 35,
+      "map_id": 53,
+      "guide_xy": [
+        1608,
+        3212
+      ],
+      "label": "Đuổi theo Thiên Vương Tướng lĩnh",
+      "status": "near",
+      "distance": 16.12,
+      "placement": {
+        "name": "Thiên Vương Tướng Lĩnh",
+        "name_gbk_hex": "cceccdf5bdabc1ec",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 51528,
+        "raw_y": 102294,
+        "x": 1610,
+        "y": 3196,
+        "template": 184,
+        "region": "\\maps\\两湖区\\巴陵县\\v_099\\100_region_s.dat",
+        "pack_id": "e9395d5e",
+        "crc32": "e1b727ac",
+        "record_offset": 2334,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_ÌìÍõ°ïÖÚ¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_ÌìÍõ°ïÖÚ¶Ô»°.lua",
+        "sha256": "E8A9E935EBDD62C3234BDB13BA9314AC25A9F5AF0A9A399A54825EE5C8ECEC6E",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 36,
+      "map_id": 53,
+      "guide_xy": [
+        1632,
+        3216
+      ],
+      "label": "Mang thuốc về cho Tiểu Ngư. Hoàn thành nhiệm vụ.",
+      "status": "near",
+      "distance": 7.62,
+      "placement": {
+        "name": "Tiểu Ngư",
+        "name_gbk_hex": "d0a1d3e6",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 52464,
+        "raw_y": 102834,
+        "x": 1639,
+        "y": 3213,
+        "template": 362,
+        "region": "\\maps\\两湖区\\巴陵县\\v_100\\102_region_s.dat",
+        "pack_id": "8b0b9d75",
+        "crc32": "b64194bc",
+        "record_offset": 2220,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË4Ð¡Óæ¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË4Ð¡Óæ¶Ô»°.lua",
+        "sha256": "3704A92D7143D79B37CF746A1F2509E12AB99A9814F998C5415CDE49D0B1C100",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 41,
+      "map_id": 53,
+      "guide_xy": [
+        1616,
+        3248
+      ],
+      "label": "Tìm gặp A Phương.",
+      "status": "near",
+      "distance": 6.71,
+      "placement": {
+        "name": "A Phương",
+        "name_gbk_hex": "b0a2b7bc",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 51831,
+        "raw_y": 104136,
+        "x": 1619,
+        "y": 3254,
+        "template": 347,
+        "region": "\\maps\\两湖区\\巴陵县\\v_101\\101_region_s.dat",
+        "pack_id": "56dc926d",
+        "crc32": "f19cedb9",
+        "record_offset": 2112,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË9°¢·¼¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË9°¢·¼¶Ô»°.lua",
+        "sha256": "05CA159098053B2B657653692957D70F15B69163D8650C784D52C2823890A9B9",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 42,
+      "map_id": 53,
+      "guide_xy": [
+        1504,
+        3168
+      ],
+      "label": "Tìm Thẩm Cửu mua một đôi bông tai.",
+      "status": "near",
+      "distance": 6.32,
+      "placement": {
+        "name": "Thẩm Cửu",
+        "name_gbk_hex": "c9f2bec5",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 48204,
+        "raw_y": 101573,
+        "x": 1506,
+        "y": 3174,
+        "template": 323,
+        "region": "\\maps\\两湖区\\巴陵县\\v_099\\094_region_s.dat",
+        "pack_id": "e3ea4c6f",
+        "crc32": "c85f0bf",
+        "record_offset": 2112,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË10ÉÌÈË¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË10ÉÌÈË¶Ô»°.lua",
+        "sha256": "0172C0A9A6B8B1055D1971EAB18544C531A4EFC82653FD57D4ABA9ED8B2FADF4",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 43,
+      "map_id": 53,
+      "guide_xy": [
+        1616,
+        3248
+      ],
+      "label": "Về chỗ A Phương. Hoàn thành nhiệm vụ",
+      "status": "near",
+      "distance": 6.71,
+      "placement": {
+        "name": "A Phương",
+        "name_gbk_hex": "b0a2b7bc",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 51831,
+        "raw_y": 104136,
+        "x": 1619,
+        "y": 3254,
+        "template": 347,
+        "region": "\\maps\\两湖区\\巴陵县\\v_101\\101_region_s.dat",
+        "pack_id": "56dc926d",
+        "crc32": "f19cedb9",
+        "record_offset": 2112,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË9°¢·¼¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË9°¢·¼¶Ô»°.lua",
+        "sha256": "05CA159098053B2B657653692957D70F15B69163D8650C784D52C2823890A9B9",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 48,
+      "map_id": 53,
+      "guide_xy": [
+        1636,
+        3216
+      ],
+      "label": "Gặp Cổ Lão Thái.",
+      "status": "near",
+      "distance": 26.48,
+      "placement": {
+        "name": "Cổ Lão Thái",
+        "name_gbk_hex": "b9c5c0cfccab",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 52202,
+        "raw_y": 103766,
+        "x": 1631,
+        "y": 3242,
+        "template": 247,
+        "region": "\\maps\\两湖区\\巴陵县\\v_101\\101_region_s.dat",
+        "pack_id": "56dc926d",
+        "crc32": "f19cedb9",
+        "record_offset": 2223,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË2¹ÅÀÏÌ«¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË2¹ÅÀÏÌ«¶Ô»°.lua",
+        "sha256": "D075045D85B59794A8056574CC0FA96D07813187DA51D46D43D99F617F90B70F",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 49,
+      "map_id": 53,
+      "guide_xy": [
+        1800,
+        3008
+      ],
+      "label": "Đi Động Đình Hộ tìm ngọc bội.",
+      "status": "corrected",
+      "correction": {
+        "map_id": 53,
+        "x": 1803,
+        "y": 3023,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 50,
+      "map_id": 53,
+      "guide_xy": [
+        1636,
+        3216
+      ],
+      "label": "Quay lại gặp Cổ Lão, hoàn thành nhiệm vụ",
+      "status": "corrected",
+      "correction": {
+        "map_id": 53,
+        "x": 1631,
+        "y": 3242,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 51,
+      "map_id": 53,
+      "guide_xy": [
+        1792,
+        3088
+      ],
+      "label": "Bán bức tranh cho du khách",
+      "status": "near",
+      "distance": 6.0,
+      "placement": {
+        "name": "Du Khách",
+        "name_gbk_hex": "d3cebfcd",
+        "map_ids": [
+          53
+        ],
+        "raw_x": 57550,
+        "raw_y": 98829,
+        "x": 1798,
+        "y": 3088,
+        "template": 359,
+        "region": "\\maps\\两湖区\\巴陵县\\v_096\\112_region_s.dat",
+        "pack_id": "4f79f5b0",
+        "crc32": "6d7563a2",
+        "record_offset": 2112,
+        "script": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË5ÓÎ¿Í¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË5ÓÎ¿Í¶Ô»°.lua",
+        "sha256": "C7137250D0DCC93075592918727FAF5D4FD29201B75D99D7AD01C9AEF8DC7C73",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 59,
+      "map_id": 20,
+      "guide_xy": [
+        3416,
+        6208
+      ],
+      "label": "Gặp phụ thân Tiểu Hổ",
+      "status": "corrected",
+      "correction": {
+        "map_id": 20,
+        "x": 3413,
+        "y": 6220,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 60,
+      "map_id": 20,
+      "guide_xy": [
+        3632,
+        6256
+      ],
+      "label": "Tìm Võ sư",
+      "status": "near",
+      "distance": 7.81,
+      "placement": {
+        "name": "Võ Sư",
+        "name_gbk_hex": "cee4caa6",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 116392,
+        "raw_y": 200413,
+        "x": 3637,
+        "y": 6262,
+        "template": 311,
+        "region": "\\maps\\西南北区\\江津村\\v_195\\227_region_s.dat",
+        "pack_id": "3d50d21b",
+        "crc32": "84e63b9a",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/Ö°ÄÜnpc/½­½ò´åÎäÊ¦.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Ö°ÄÜnpc/½­½ò´åÎäÊ¦.lua",
+        "sha256": "694CB143178837A5D9C597000A5E5EBC4FC4E718366040FD42CB055D4B3A49BA",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 61,
+      "map_id": 20,
+      "guide_xy": [
+        3416,
+        6208
+      ],
+      "label": "Gặp lại phụ thân Tiểu Hổ. Hoàn thành nhiệm vụ",
+      "status": "corrected",
+      "correction": {
+        "map_id": 20,
+        "x": 3413,
+        "y": 6220,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 66,
+      "map_id": 20,
+      "guide_xy": [
+        3504,
+        6224
+      ],
+      "label": "Gặp Ngô Lão gia",
+      "status": "near",
+      "distance": 10.0,
+      "placement": {
+        "name": "Ngô Lão gia",
+        "name_gbk_hex": "cee2c0cfb5f9",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 112342,
+        "raw_y": 198924,
+        "x": 3510,
+        "y": 6216,
+        "template": 312,
+        "region": "\\maps\\西南北区\\江津村\\v_194\\219_region_s.dat",
+        "pack_id": "71fc073b",
+        "crc32": "1b7e0d6b",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË1ÎâÀÏµù¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË1ÎâÀÏµù¶Ô»°.lua",
+        "sha256": "E46CFE7CEE5023E646F5228872EFA52BF56892DA534561E43023BBED468AE2C9",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 67,
+      "map_id": 20,
+      "guide_xy": [
+        3472,
+        6160
+      ],
+      "label": "Đến Dược điếm",
+      "status": "corrected",
+      "correction": {
+        "map_id": 20,
+        "x": 3469,
+        "y": 6164,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 68,
+      "map_id": 20,
+      "guide_xy": [
+        3504,
+        6224
+      ],
+      "label": "Gặp lại Ngô Lão gia",
+      "status": "near",
+      "distance": 10.0,
+      "placement": {
+        "name": "Ngô Lão gia",
+        "name_gbk_hex": "cee2c0cfb5f9",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 112342,
+        "raw_y": 198924,
+        "x": 3510,
+        "y": 6216,
+        "template": 312,
+        "region": "\\maps\\西南北区\\江津村\\v_194\\219_region_s.dat",
+        "pack_id": "71fc073b",
+        "crc32": "1b7e0d6b",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË1ÎâÀÏµù¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË1ÎâÀÏµù¶Ô»°.lua",
+        "sha256": "E46CFE7CEE5023E646F5228872EFA52BF56892DA534561E43023BBED468AE2C9",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 69,
+      "map_id": 20,
+      "guide_xy": [
+        3488,
+        6144
+      ],
+      "label": "Gặp Ngô Hồng Mai",
+      "status": "near",
+      "distance": 7.81,
+      "placement": {
+        "name": "Ngô Hồng Mai",
+        "name_gbk_hex": "cee2baecc3b7",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 111456,
+        "raw_y": 196825,
+        "x": 3483,
+        "y": 6150,
+        "template": 342,
+        "region": "\\maps\\西南北区\\江津村\\v_192\\217_region_s.dat",
+        "pack_id": "b54f15e8",
+        "crc32": "bc9fe9fc",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË8ÎâºìÃ·¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË8ÎâºìÃ·¶Ô»°.lua",
+        "sha256": "E7FEBD3B6BA1C6DFEE7D4A66E1E8C59E6589CBB8BAE28770FC56DF19CD0E61DB",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 74,
+      "map_id": 20,
+      "guide_xy": [
+        3570,
+        6195
+      ],
+      "label": "Đến gặp Hổ Tử",
+      "status": "near",
+      "distance": 4.24,
+      "placement": {
+        "name": "Hổ Tử",
+        "name_gbk_hex": "bba2d7d3",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 114360,
+        "raw_y": 198159,
+        "x": 3573,
+        "y": 6192,
+        "template": 360,
+        "region": "\\maps\\西南北区\\江津村\\v_193\\223_region_s.dat",
+        "pack_id": "75f0263",
+        "crc32": "8257b8d6",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË3»¢×Ó¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË3»¢×Ó¶Ô»°.lua",
+        "sha256": "02DBE88E1F7ED7F89C713F8B486F9694E57A8193B6CD317B1C1CD350EE9DB618",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 75,
+      "map_id": 20,
+      "guide_xy": [
+        3435,
+        6221
+      ],
+      "label": "Đến Thợ rèn",
+      "status": "near",
+      "distance": 4.12,
+      "placement": {
+        "name": "Thợ rèn",
+        "name_gbk_hex": "ccfabdb3",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 110057,
+        "raw_y": 199063,
+        "x": 3439,
+        "y": 6220,
+        "template": 199,
+        "region": "\\maps\\西南北区\\江津村\\v_194\\214_region_s.dat",
+        "pack_id": "9f1c54ec",
+        "crc32": "b9cf46ce",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/Ö°ÄÜnpc/Î÷ÄÏ±±Çø--½­½ò´å-Ìú½³¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Ö°ÄÜnpc/Î÷ÄÏ±±Çø--½­½ò´å-Ìú½³¶Ô»°.lua",
+        "sha256": "81BCDEF7EB31C2D5776B8F435A76688F442DAB887125A33CB8118833B22DEAD7",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 76,
+      "map_id": 20,
+      "guide_xy": [
+        3464,
+        6245
+      ],
+      "label": "Tìm chạc ba",
+      "status": "corrected",
+      "correction": {
+        "map_id": 20,
+        "x": 3464,
+        "y": 6241,
+        "move_type": 1,
+        "fight_state": 1
+      }
+    },
+    {
+      "line": 77,
+      "map_id": 20,
+      "guide_xy": [
+        3725,
+        6342
+      ],
+      "label": "Tìm da trâu",
+      "status": "corrected",
+      "correction": {
+        "map_id": 20,
+        "x": 3728,
+        "y": 6346,
+        "move_type": 1,
+        "fight_state": 1
+      }
+    },
+    {
+      "line": 78,
+      "map_id": 20,
+      "guide_xy": [
+        3435,
+        6221
+      ],
+      "label": "Mang về Thợ rèn",
+      "status": "near",
+      "distance": 4.12,
+      "placement": {
+        "name": "Thợ rèn",
+        "name_gbk_hex": "ccfabdb3",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 110057,
+        "raw_y": 199063,
+        "x": 3439,
+        "y": 6220,
+        "template": 199,
+        "region": "\\maps\\西南北区\\江津村\\v_194\\214_region_s.dat",
+        "pack_id": "9f1c54ec",
+        "crc32": "b9cf46ce",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/Ö°ÄÜnpc/Î÷ÄÏ±±Çø--½­½ò´å-Ìú½³¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Ö°ÄÜnpc/Î÷ÄÏ±±Çø--½­½ò´å-Ìú½³¶Ô»°.lua",
+        "sha256": "81BCDEF7EB31C2D5776B8F435A76688F442DAB887125A33CB8118833B22DEAD7",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 79,
+      "map_id": 20,
+      "guide_xy": [
+        3570,
+        6195
+      ],
+      "label": "Mang ná về Hổ Tử. Hoàn thành nhiệm vụ",
+      "status": "near",
+      "distance": 4.24,
+      "placement": {
+        "name": "Hổ Tử",
+        "name_gbk_hex": "bba2d7d3",
+        "map_ids": [
+          20
+        ],
+        "raw_x": 114360,
+        "raw_y": 198159,
+        "x": 3573,
+        "y": 6192,
+        "template": 360,
+        "region": "\\maps\\西南北区\\江津村\\v_193\\223_region_s.dat",
+        "pack_id": "75f0263",
+        "crc32": "8257b8d6",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË3»¢×Ó¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË3»¢×Ó¶Ô»°.lua",
+        "sha256": "02DBE88E1F7ED7F89C713F8B486F9694E57A8193B6CD317B1C1CD350EE9DB618",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 87,
+      "map_id": 99,
+      "guide_xy": [
+        1689,
+        3201
+      ],
+      "label": "Đến chỗ Lỗ Gia",
+      "status": "near",
+      "distance": 5.66,
+      "placement": {
+        "name": "Lỗ Gia",
+        "name_gbk_hex": "c2b3d2af",
+        "map_ids": [
+          99
+        ],
+        "raw_x": 54199,
+        "raw_y": 102583,
+        "x": 1693,
+        "y": 3205,
+        "template": 313,
+        "region": "\\maps\\西北南区\\永乐镇\\v_100\\105_region_s.dat",
+        "pack_id": "e964ea55",
+        "crc32": "1bd617f7",
+        "record_offset": 2112,
+        "script": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Â³Ò¯¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Â³Ò¯¶Ô»°.lua",
+        "sha256": "050AFAB15CF92D17D8947859C06EC02F0043CCBF60E769441B4F9E380DF0B3A1",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 88,
+      "map_id": 99,
+      "guide_xy": [
+        1664,
+        3312
+      ],
+      "label": "Đi về phía Nam tìm Cát Gia",
+      "status": "near",
+      "distance": 16.03,
+      "placement": {
+        "name": "Cát Gia",
+        "name_gbk_hex": "b8f0d2af",
+        "map_ids": [
+          99
+        ],
+        "raw_x": 53223,
+        "raw_y": 106511,
+        "x": 1663,
+        "y": 3328,
+        "template": 315,
+        "region": "\\maps\\西北南区\\永乐镇\\v_104\\103_region_s.dat",
+        "pack_id": "6610007d",
+        "crc32": "e8e4b2d",
+        "record_offset": 2112,
+        "script": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_¸ðÒ¯¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_¸ðÒ¯¶Ô»°.lua",
+        "sha256": "BC8FBD6C407185F65FF08A240470A936213F2BFBCF9F4912BE38B94C3CC17301",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 89,
+      "map_id": 99,
+      "guide_xy": [
+        1689,
+        3201
+      ],
+      "label": "Quay lại gặp Lỗ Gia",
+      "status": "near",
+      "distance": 5.66,
+      "placement": {
+        "name": "Lỗ Gia",
+        "name_gbk_hex": "c2b3d2af",
+        "map_ids": [
+          99
+        ],
+        "raw_x": 54199,
+        "raw_y": 102583,
+        "x": 1693,
+        "y": 3205,
+        "template": 313,
+        "region": "\\maps\\西北南区\\永乐镇\\v_100\\105_region_s.dat",
+        "pack_id": "e964ea55",
+        "crc32": "1bd617f7",
+        "record_offset": 2112,
+        "script": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Â³Ò¯¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Â³Ò¯¶Ô»°.lua",
+        "sha256": "050AFAB15CF92D17D8947859C06EC02F0043CCBF60E769441B4F9E380DF0B3A1",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 90,
+      "map_id": 99,
+      "guide_xy": [
+        1664,
+        3312
+      ],
+      "label": "Mang quyển sách “Di Kiên Chí” của Lỗ Gia đến cho Cát Gia",
+      "status": "near",
+      "distance": 16.03,
+      "placement": {
+        "name": "Cát Gia",
+        "name_gbk_hex": "b8f0d2af",
+        "map_ids": [
+          99
+        ],
+        "raw_x": 53223,
+        "raw_y": 106511,
+        "x": 1663,
+        "y": 3328,
+        "template": 315,
+        "region": "\\maps\\西北南区\\永乐镇\\v_104\\103_region_s.dat",
+        "pack_id": "6610007d",
+        "crc32": "e8e4b2d",
+        "record_offset": 2112,
+        "script": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_¸ðÒ¯¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_¸ðÒ¯¶Ô»°.lua",
+        "sha256": "BC8FBD6C407185F65FF08A240470A936213F2BFBCF9F4912BE38B94C3CC17301",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 91,
+      "map_id": 99,
+      "guide_xy": [
+        1689,
+        3201
+      ],
+      "label": "Mang quyển sách “Kê Thần Lục“ của Cát Gia về cho Lỗ Gia. Hoàn thành nhiệm vụ.",
+      "status": "near",
+      "distance": 5.66,
+      "placement": {
+        "name": "Lỗ Gia",
+        "name_gbk_hex": "c2b3d2af",
+        "map_ids": [
+          99
+        ],
+        "raw_x": 54199,
+        "raw_y": 102583,
+        "x": 1693,
+        "y": 3205,
+        "template": 313,
+        "region": "\\maps\\西北南区\\永乐镇\\v_100\\105_region_s.dat",
+        "pack_id": "e964ea55",
+        "crc32": "1bd617f7",
+        "record_offset": 2112,
+        "script": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Â³Ò¯¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Â³Ò¯¶Ô»°.lua",
+        "sha256": "050AFAB15CF92D17D8947859C06EC02F0043CCBF60E769441B4F9E380DF0B3A1",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 96,
+      "map_id": 99,
+      "guide_xy": [
+        1602,
+        3248
+      ],
+      "label": "Gặp Ngưu Tẩu",
+      "status": "near",
+      "distance": 12.08,
+      "placement": {
+        "name": "Ngưu Tẩu",
+        "name_gbk_hex": "c5a3c5a3c2e8",
+        "map_ids": [
+          99
+        ],
+        "raw_x": 51625,
+        "raw_y": 103805,
+        "x": 1613,
+        "y": 3243,
+        "template": 381,
+        "region": "\\maps\\西北南区\\永乐镇\\v_101\\100_region_s.dat",
+        "pack_id": "ff8e36a4",
+        "crc32": "46785ef8",
+        "record_offset": 2112,
+        "script": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Å£Å£Âè¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Å£Å£Âè¶Ô»°.lua",
+        "sha256": "8AEA1D0CC68AD60E7ACB8291EFDF52A3CE59708CBC4F246978EF1FAAD01106F7",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 97,
+      "map_id": 99,
+      "guide_xy": [
+        1648,
+        3136
+      ],
+      "label": "Tìm Ngưu Ngưu. Khuyên hoặc mắng. Hoàn thành nhiệm vụ",
+      "status": "near",
+      "distance": 5.83,
+      "placement": {
+        "name": "Ngưu Ngưu",
+        "name_gbk_hex": "c5a3c5a3",
+        "map_ids": [
+          99
+        ],
+        "raw_x": 52838,
+        "raw_y": 100208,
+        "x": 1651,
+        "y": 3131,
+        "template": 360,
+        "region": "\\maps\\西北南区\\永乐镇\\v_097\\103_region_s.dat",
+        "pack_id": "1a6ba0b",
+        "crc32": "bf264802",
+        "record_offset": 2112,
+        "script": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Å£Å£¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Å£Å£¶Ô»°.lua",
+        "sha256": "1F5C4A39AD31ADED5C59A9ECAAB2AC641EB67B6FC5214F1C9E1FE8D420A3E7D2",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 102,
+      "map_id": 99,
+      "guide_xy": [
+        1560,
+        3248
+      ],
+      "label": "Gặp Lý Dự nhận nhiệm vụ",
+      "status": "near",
+      "distance": 14.87,
+      "placement": {
+        "name": "Lý Dự",
+        "name_gbk_hex": "c0eed4a5",
+        "map_ids": [
+          99
+        ],
+        "raw_x": 50095,
+        "raw_y": 104386,
+        "x": 1565,
+        "y": 3262,
+        "template": 331,
+        "region": "\\maps\\西北南区\\永乐镇\\v_101\\097_region_s.dat",
+        "pack_id": "1d57193d",
+        "crc32": "d9d1c4b2",
+        "record_offset": 2112,
+        "script": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_ÀîÔ¥¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_ÀîÔ¥¶Ô»°.lua",
+        "sha256": "B403D4F25E8DF3918442EE187851FEDC6197DB5FC5078325A7CCC42D3A961DFE",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 103,
+      "map_id": 99,
+      "guide_xy": [
+        1680,
+        3280
+      ],
+      "label": "Gặp Xuân Hương",
+      "status": "near",
+      "distance": 9.43,
+      "placement": {
+        "name": "Xuân Hương",
+        "name_gbk_hex": "b4bacfe3",
+        "map_ids": [
+          99
+        ],
+        "raw_x": 53947,
+        "raw_y": 105227,
+        "x": 1685,
+        "y": 3288,
+        "template": 339,
+        "region": "\\maps\\西北南区\\永乐镇\\v_102\\105_region_s.dat",
+        "pack_id": "6eb4792b",
+        "crc32": "7907cfb1",
+        "record_offset": 2140,
+        "script": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_´ºÏã¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_´ºÏã¶Ô»°.lua",
+        "sha256": "10C901B7E4F4336C395975DFE210C1A7B05CBBBAEFACF64B17575C1744FB0424",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 104,
+      "map_id": 99,
+      "guide_xy": [
+        1560,
+        3248
+      ],
+      "label": "Trở lại gặp Lý Dự.",
+      "status": "near",
+      "distance": 14.87,
+      "placement": {
+        "name": "Lý Dự",
+        "name_gbk_hex": "c0eed4a5",
+        "map_ids": [
+          99
+        ],
+        "raw_x": 50095,
+        "raw_y": 104386,
+        "x": 1565,
+        "y": 3262,
+        "template": 331,
+        "region": "\\maps\\西北南区\\永乐镇\\v_101\\097_region_s.dat",
+        "pack_id": "1d57193d",
+        "crc32": "d9d1c4b2",
+        "record_offset": 2112,
+        "script": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_ÀîÔ¥¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_ÀîÔ¥¶Ô»°.lua",
+        "sha256": "B403D4F25E8DF3918442EE187851FEDC6197DB5FC5078325A7CCC42D3A961DFE",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 105,
+      "map_id": 99,
+      "guide_xy": [
+        1680,
+        3280
+      ],
+      "label": "Lại đi đến chỗ Xuân Hương 1",
+      "status": "near",
+      "distance": 9.43,
+      "placement": {
+        "name": "Xuân Hương",
+        "name_gbk_hex": "b4bacfe3",
+        "map_ids": [
+          99
+        ],
+        "raw_x": 53947,
+        "raw_y": 105227,
+        "x": 1685,
+        "y": 3288,
+        "template": 339,
+        "region": "\\maps\\西北南区\\永乐镇\\v_102\\105_region_s.dat",
+        "pack_id": "6eb4792b",
+        "crc32": "7907cfb1",
+        "record_offset": 2140,
+        "script": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_´ºÏã¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_´ºÏã¶Ô»°.lua",
+        "sha256": "10C901B7E4F4336C395975DFE210C1A7B05CBBBAEFACF64B17575C1744FB0424",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 113,
+      "map_id": 100,
+      "guide_xy": [
+        1728,
+        3152
+      ],
+      "label": "Gặp Chu Tẩu đối thoại",
+      "status": "near",
+      "distance": 2.24,
+      "placement": {
+        "name": "Chu Tẩu",
+        "name_gbk_hex": "d6ecc9a9",
+        "map_ids": [
+          100
+        ],
+        "raw_x": 55355,
+        "raw_y": 100946,
+        "x": 1729,
+        "y": 3154,
+        "template": 381,
+        "region": "\\maps\\中原北区\\朱仙镇\\v_098\\108_region_s.dat",
+        "pack_id": "dd39830b",
+        "crc32": "b945e7a4",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÖìÉ©¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÖìÉ©¶Ô»°.lua",
+        "sha256": "738D68B14E2ACBAF1EE00BB342BEFC42AC29F4A3425FE54520CE50AC60F7C5D6",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 114,
+      "map_id": 100,
+      "guide_xy": [
+        1680,
+        3232
+      ],
+      "label": "Đến Tửu điếm, gặp lão Chu khuyên lão về nhà. Hoàn thành nhiệm vụ.",
+      "status": "near",
+      "distance": 4.0,
+      "placement": {
+        "name": "Lão Chu",
+        "name_gbk_hex": "c0cfd6ec",
+        "map_ids": [
+          100
+        ],
+        "raw_x": 53778,
+        "raw_y": 103576,
+        "x": 1680,
+        "y": 3236,
+        "template": 379,
+        "region": "\\maps\\中原北区\\朱仙镇\\v_101\\105_region_s.dat",
+        "pack_id": "727be0f4",
+        "crc32": "2627c11d",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÀÏÖì¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÀÏÖì¶Ô»°.lua",
+        "sha256": "7E92F1EF6B19EF00C22C7C48C271E1542980B9DDAA521C00DAF03BA5C4579A5D",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 119,
+      "map_id": 100,
+      "guide_xy": [
+        1728,
+        3152
+      ],
+      "label": "Gặp Doanh Doanh",
+      "status": "near",
+      "distance": 12.81,
+      "placement": {
+        "name": "Doanh Doanh",
+        "name_gbk_hex": "d3afd3af",
+        "map_ids": [
+          100
+        ],
+        "raw_x": 55566,
+        "raw_y": 101185,
+        "x": 1736,
+        "y": 3162,
+        "template": 342,
+        "region": "\\maps\\中原北区\\朱仙镇\\v_098\\108_region_s.dat",
+        "pack_id": "dd39830b",
+        "crc32": "b945e7a4",
+        "record_offset": 2220,
+        "script": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ó¯Ó¯¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ó¯Ó¯¶Ô»°.lua",
+        "sha256": "4623DE042ED1FF69F61B740599B067EA3FB7BBEE84E903319891B20A840C213E",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 120,
+      "map_id": 100,
+      "guide_xy": [
+        1688,
+        3184
+      ],
+      "label": "Gặp Trương Đại Nguyên",
+      "status": "near",
+      "distance": 10.05,
+      "placement": {
+        "name": "Trương Đại Nguyên",
+        "name_gbk_hex": "d5c5b4f3d4aa",
+        "map_ids": [
+          100
+        ],
+        "raw_x": 54064,
+        "raw_y": 102222,
+        "x": 1689,
+        "y": 3194,
+        "template": 329,
+        "region": "\\maps\\中原北区\\朱仙镇\\v_099\\105_region_s.dat",
+        "pack_id": "7954137a",
+        "crc32": "3611031e",
+        "record_offset": 2224,
+        "script": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÕÅ´óÔª¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÕÅ´óÔª¶Ô»°.lua",
+        "sha256": "FB831968FC545D553CF9A0E5FACDB7D3D34BCE7A37D1322CDFC2883E145699C4",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 121,
+      "map_id": 100,
+      "guide_xy": [
+        1736,
+        3152
+      ],
+      "label": "Quay lại gặp Doanh Doanh, thông báo lại với cô ấy. Hoàn thành nhiệm vụ.",
+      "status": "near",
+      "distance": 10.0,
+      "placement": {
+        "name": "Doanh Doanh",
+        "name_gbk_hex": "d3afd3af",
+        "map_ids": [
+          100
+        ],
+        "raw_x": 55566,
+        "raw_y": 101185,
+        "x": 1736,
+        "y": 3162,
+        "template": 342,
+        "region": "\\maps\\中原北区\\朱仙镇\\v_098\\108_region_s.dat",
+        "pack_id": "dd39830b",
+        "crc32": "b945e7a4",
+        "record_offset": 2220,
+        "script": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ó¯Ó¯¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ó¯Ó¯¶Ô»°.lua",
+        "sha256": "4623DE042ED1FF69F61B740599B067EA3FB7BBEE84E903319891B20A840C213E",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 126,
+      "map_id": 100,
+      "guide_xy": [
+        1712,
+        3136
+      ],
+      "label": "Gặp Song Song",
+      "status": "near",
+      "distance": 5.1,
+      "placement": {
+        "name": "Song Song",
+        "name_gbk_hex": "cbabcbab",
+        "map_ids": [
+          100
+        ],
+        "raw_x": 54974,
+        "raw_y": 100396,
+        "x": 1717,
+        "y": 3137,
+        "template": 354,
+        "region": "\\maps\\中原北区\\朱仙镇\\v_098\\107_region_s.dat",
+        "pack_id": "d578249d",
+        "crc32": "df2e1cf8",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ë«Ë«¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ë«Ë«¶Ô»°.lua",
+        "sha256": "2EFB9E42CFF3363967B756B355CDBE5A5655DE5354526438F2C887EABE244867",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 127,
+      "map_id": 100,
+      "guide_xy": [
+        1648,
+        3216
+      ],
+      "label": "Đi hỏi Tiểu Hùng",
+      "status": "near",
+      "distance": 14.32,
+      "placement": {
+        "name": "Tiểu Hùng",
+        "name_gbk_hex": "d0a1d0dc",
+        "map_ids": [
+          100
+        ],
+        "raw_x": 52851,
+        "raw_y": 103368,
+        "x": 1651,
+        "y": 3230,
+        "template": 361,
+        "region": "\\maps\\中原北区\\朱仙镇\\v_100\\103_region_s.dat",
+        "pack_id": "d9564316",
+        "crc32": "2c30131f",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ð¡ÐÜ¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ð¡ÐÜ¶Ô»°.lua",
+        "sha256": "1FE467E88FDB3B91EC0EFBD1C0BDD3347A8DA382E41486D51420BB9308D59335",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 128,
+      "map_id": 100,
+      "guide_xy": [
+        1648,
+        3152
+      ],
+      "label": "Đi tìm người ăn mày",
+      "status": "corrected",
+      "correction": {
+        "map_id": 100,
+        "x": 1648,
+        "y": 3163,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 129,
+      "map_id": 100,
+      "guide_xy": [
+        1688,
+        3216
+      ],
+      "label": "Đến Tửu điếm (chỗ lão Chu) gặp Ông chủ tửu điếm mua hàng",
+      "status": "near",
+      "distance": 9.49,
+      "placement": {
+        "name": "Ông chủ tửu điếm",
+        "name_gbk_hex": "bec6b5eac0cfb0e5",
+        "map_ids": [
+          100
+        ],
+        "raw_x": 54136,
+        "raw_y": 103209,
+        "x": 1691,
+        "y": 3225,
+        "template": 212,
+        "region": "\\maps\\中原北区\\朱仙镇\\v_100\\105_region_s.dat",
+        "pack_id": "d7e8c1c5",
+        "crc32": "dac72d9a",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_¾ÆµêÀÏ°å¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_¾ÆµêÀÏ°å¶Ô»°.lua",
+        "sha256": "9AD61E09723F8DA947EB1E143A87900AAC914EDA17CC564E97746793DB3EFEC5",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 130,
+      "map_id": 100,
+      "guide_xy": [
+        1648,
+        3152
+      ],
+      "label": "Mang đậu hũ về cho tên ăn mày, đổi lấy chiếc Nhẫn.",
+      "status": "corrected",
+      "correction": {
+        "map_id": 100,
+        "x": 1648,
+        "y": 3163,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 131,
+      "map_id": 100,
+      "guide_xy": [
+        1712,
+        3136
+      ],
+      "label": "Mang chiếc Nhẫn về cho Song Song. Hoàn thành nhiệm vụ",
+      "status": "near",
+      "distance": 5.1,
+      "placement": {
+        "name": "Song Song",
+        "name_gbk_hex": "cbabcbab",
+        "map_ids": [
+          100
+        ],
+        "raw_x": 54974,
+        "raw_y": 100396,
+        "x": 1717,
+        "y": 3137,
+        "template": 354,
+        "region": "\\maps\\中原北区\\朱仙镇\\v_098\\107_region_s.dat",
+        "pack_id": "d578249d",
+        "crc32": "df2e1cf8",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ë«Ë«¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ë«Ë«¶Ô»°.lua",
+        "sha256": "2EFB9E42CFF3363967B756B355CDBE5A5655DE5354526438F2C887EABE244867",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 139,
+      "map_id": 101,
+      "guide_xy": [
+        1704,
+        3248
+      ],
+      "label": "Đi gặp Hoa Hoa",
+      "status": "near",
+      "distance": 3.16,
+      "placement": {
+        "name": "Hoa Hoa",
+        "name_gbk_hex": "bba8bba8",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 54650,
+        "raw_y": 103986,
+        "x": 1707,
+        "y": 3249,
+        "template": 348,
+        "region": "\\maps\\中原南区\\稻香村\\v_101\\106_region_s.dat",
+        "pack_id": "a22e06db",
+        "crc32": "4edb4b5e",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_»¨»¨¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_»¨»¨¶Ô»°.lua",
+        "sha256": "270FF641DD1905348B2EC4CE07BAEB44AA1A48BBDED38464A31C3F0763B7BE28",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 140,
+      "map_id": 101,
+      "guide_xy": [
+        1552,
+        3216
+      ],
+      "label": "Tìm thấy Tiểu Long, khuyên nó về nhà. Hoàn thành nhiệm vụ",
+      "status": "near",
+      "distance": 16.64,
+      "placement": {
+        "name": "Tiểu Long",
+        "name_gbk_hex": "d0a1c1fa",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 49980,
+        "raw_y": 103387,
+        "x": 1561,
+        "y": 3230,
+        "template": 360,
+        "region": "\\maps\\中原南区\\稻香村\\v_100\\097_region_s.dat",
+        "pack_id": "a07ae10",
+        "crc32": "5e3ecda",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ð¡Áú¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ð¡Áú¶Ô»°.lua",
+        "sha256": "8B4E0F6582ADF7F53EC02A0239BF07B38EBE5BBF70113D77CC2B916E881C8770",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 145,
+      "map_id": 101,
+      "guide_xy": [
+        1616,
+        3120
+      ],
+      "label": "Gặp Tô Đại Ma",
+      "status": "corrected",
+      "distance": 30.53,
+      "placement": {
+        "name": "Tô đại ma",
+        "name_gbk_hex": "cbd5b4f3c2e8",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 51221,
+        "raw_y": 100672,
+        "x": 1600,
+        "y": 3146,
+        "template": 385,
+        "region": "\\maps\\中原南区\\稻香村\\v_098\\100_region_s.dat",
+        "pack_id": "31462247",
+        "crc32": "1655e239",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+        "sha256": "AD44F600A9FFCE6E7315AD0DEDFD72A26B3AF0873426E317510E22CE8B901879",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      },
+      "correction": {
+        "map_id": 101,
+        "x": 1600,
+        "y": 3146,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 146,
+      "map_id": 101,
+      "guide_xy": [
+        1720,
+        3136
+      ],
+      "label": "Đi tìm Tô Trung",
+      "status": "near",
+      "distance": 4.47,
+      "placement": {
+        "name": "Tô Trung",
+        "name_gbk_hex": "cbd5d6d2",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 55183,
+        "raw_y": 100442,
+        "x": 1724,
+        "y": 3138,
+        "template": 323,
+        "region": "\\maps\\中原南区\\稻香村\\v_098\\107_region_s.dat",
+        "pack_id": "1ebbc3d5",
+        "crc32": "c19a2970",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕÖÒ¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕÖÒ¶Ô»°.lua",
+        "sha256": "D13D5A7DE3F90285EFB643C3762C3E26E76425D012CC5FA945B129B74B2A779B",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 147,
+      "map_id": 101,
+      "guide_xy": [
+        1616,
+        3120
+      ],
+      "label": "Quay về báo lại cho Tô Đại Ma. Hoàn thành nhiệm vụ.",
+      "status": "corrected",
+      "distance": 30.53,
+      "placement": {
+        "name": "Tô đại ma",
+        "name_gbk_hex": "cbd5b4f3c2e8",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 51221,
+        "raw_y": 100672,
+        "x": 1600,
+        "y": 3146,
+        "template": 385,
+        "region": "\\maps\\中原南区\\稻香村\\v_098\\100_region_s.dat",
+        "pack_id": "31462247",
+        "crc32": "1655e239",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+        "sha256": "AD44F600A9FFCE6E7315AD0DEDFD72A26B3AF0873426E317510E22CE8B901879",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      },
+      "correction": {
+        "map_id": 101,
+        "x": 1600,
+        "y": 3146,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 152,
+      "map_id": 101,
+      "guide_xy": [
+        1648,
+        3312
+      ],
+      "label": "Đối thoại với Tiểu Lan",
+      "status": "near",
+      "distance": 7.81,
+      "placement": {
+        "name": "Tiểu Lan",
+        "name_gbk_hex": "d0a1c0bc",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 52933,
+        "raw_y": 105838,
+        "x": 1654,
+        "y": 3307,
+        "template": 350,
+        "region": "\\maps\\中原南区\\稻香村\\v_103\\103_region_s.dat",
+        "pack_id": "6e1de57a",
+        "crc32": "1131e70f",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ð¡À¼¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ð¡À¼¶Ô»°.lua",
+        "sha256": "0C381E05E8D7CF92667456B9A508204392A219BAB1A4CF74B5C403A7C1B0E08F",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 153,
+      "map_id": 101,
+      "guide_xy": [
+        1672,
+        3184
+      ],
+      "label": "Gặp Ông chủ dược điếm",
+      "status": "corrected",
+      "correction": {
+        "map_id": 101,
+        "x": 1679,
+        "y": 3196,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 154,
+      "map_id": 101,
+      "guide_xy": [
+        1688,
+        3296
+      ],
+      "label": "Đi tìm một người thợ săn",
+      "status": "near",
+      "distance": 8.06,
+      "placement": {
+        "name": "Thợ săn",
+        "name_gbk_hex": "c1d4c8cb",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 53888,
+        "raw_y": 105276,
+        "x": 1684,
+        "y": 3289,
+        "template": 319,
+        "region": "\\maps\\中原南区\\稻香村\\v_102\\105_region_s.dat",
+        "pack_id": "e9845632",
+        "crc32": "4efaf3ab",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ÁÔÈË¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ÁÔÈË¶Ô»°.lua",
+        "sha256": "DA86055CAB82211E1ADA4442FFB4C683F41609EA62A9DDE5B43961D07DFDA0A3",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 155,
+      "map_id": 101,
+      "guide_xy": [
+        1640,
+        3200
+      ],
+      "label": "Đi tìm Hành Cước Thương Nhân",
+      "status": "near",
+      "distance": 1.0,
+      "placement": {
+        "name": "Hành Cước thương nhân",
+        "name_gbk_hex": "d0d0bdc5c9ccc8cb",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 52511,
+        "raw_y": 102433,
+        "x": 1640,
+        "y": 3201,
+        "template": 333,
+        "region": "\\maps\\中原南区\\稻香村\\v_100\\102_region_s.dat",
+        "pack_id": "809ff285",
+        "crc32": "e9b01937",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ÐÐ½ÅÉÌÈË¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ÐÐ½ÅÉÌÈË¶Ô»°.lua",
+        "sha256": "3EDD419F2E0D27B2CC0E44EE232050E4A37F9BE5017A2482C38BBE9E36AC1060",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 156,
+      "map_id": 101,
+      "guide_xy": [
+        1672,
+        3184
+      ],
+      "label": "Trở lại dược điếm giao cho ông chủ.",
+      "status": "corrected",
+      "correction": {
+        "map_id": 101,
+        "x": 1679,
+        "y": 3196,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 157,
+      "map_id": 101,
+      "guide_xy": [
+        1648,
+        3312
+      ],
+      "label": "Mang thuốc về cho Tiểu Lan. Hoàn thành nhiệm vụ.",
+      "status": "near",
+      "distance": 7.81,
+      "placement": {
+        "name": "Tiểu Lan",
+        "name_gbk_hex": "d0a1c0bc",
+        "map_ids": [
+          101
+        ],
+        "raw_x": 52933,
+        "raw_y": 105838,
+        "x": 1654,
+        "y": 3307,
+        "template": 350,
+        "region": "\\maps\\中原南区\\稻香村\\v_103\\103_region_s.dat",
+        "pack_id": "6e1de57a",
+        "crc32": "1131e70f",
+        "record_offset": 2112,
+        "script": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ð¡À¼¶Ô»°.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ð¡À¼¶Ô»°.lua",
+        "sha256": "0C381E05E8D7CF92667456B9A508204392A219BAB1A4CF74B5C403A7C1B0E08F",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 165,
+      "map_id": 121,
+      "guide_xy": [
+        1928,
+        4526
+      ],
+      "label": "Gặp Thượng Quan Thu",
+      "status": "near",
+      "distance": 10.44,
+      "placement": {
+        "name": "Thượng Quan Thu",
+        "name_gbk_hex": "c9cfb9d9c7ef",
+        "map_ids": [
+          121
+        ],
+        "raw_x": 61600,
+        "raw_y": 144530,
+        "x": 1925,
+        "y": 4516,
+        "template": 327,
+        "region": "\\maps\\西北北区\\龙门镇\\v_141\\120_region_s.dat",
+        "pack_id": "d33db5c4",
+        "crc32": "46f4fe1e",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÉÏ¹ÙÇï.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÉÏ¹ÙÇï.lua",
+        "sha256": "85BE7EE3CB39A2DA03CDC8BBED0076D986FC39C04622D1C015BC6A4D11F18051",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 166,
+      "map_id": 121,
+      "guide_xy": [
+        1976,
+        4544
+      ],
+      "label": "Bạn đi đến “Long Môn Khách cơ”",
+      "status": "corrected",
+      "correction": {
+        "map_id": 121,
+        "x": 1975,
+        "y": 4537,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 167,
+      "map_id": 121,
+      "guide_xy": [
+        1928,
+        4516
+      ],
+      "label": "Quay lại gặp Thượng Quan Thu báo tin. Hoàn thành nhiệm vụ",
+      "status": "near",
+      "distance": 3.0,
+      "placement": {
+        "name": "Thượng Quan Thu",
+        "name_gbk_hex": "c9cfb9d9c7ef",
+        "map_ids": [
+          121
+        ],
+        "raw_x": 61600,
+        "raw_y": 144530,
+        "x": 1925,
+        "y": 4516,
+        "template": 327,
+        "region": "\\maps\\西北北区\\龙门镇\\v_141\\120_region_s.dat",
+        "pack_id": "d33db5c4",
+        "crc32": "46f4fe1e",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÉÏ¹ÙÇï.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÉÏ¹ÙÇï.lua",
+        "sha256": "85BE7EE3CB39A2DA03CDC8BBED0076D986FC39C04622D1C015BC6A4D11F18051",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 172,
+      "map_id": 121,
+      "guide_xy": [
+        1872,
+        4496
+      ],
+      "label": "Đến gặp một người ăn mày",
+      "status": "corrected",
+      "correction": {
+        "map_id": 121,
+        "x": 1872,
+        "y": 4495,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 173,
+      "map_id": 121,
+      "guide_xy": [
+        1992,
+        4486
+      ],
+      "label": "Đi tìm Triệu My Nhi",
+      "status": "corrected",
+      "correction": {
+        "map_id": 121,
+        "x": 1993,
+        "y": 4477,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 174,
+      "map_id": 121,
+      "guide_xy": [
+        1872,
+        4496
+      ],
+      "label": "Gặp lại tên ăn mày báo tin. Hoàn thành nhiệm vụ",
+      "status": "corrected",
+      "correction": {
+        "map_id": 121,
+        "x": 1872,
+        "y": 4495,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 179,
+      "map_id": 121,
+      "guide_xy": [
+        1976,
+        4544
+      ],
+      "label": "Gặp bà chủ Long môn khách cơ",
+      "status": "near",
+      "distance": 7.07,
+      "placement": {
+        "name": "Bà chủ",
+        "name_gbk_hex": "c0cfb0e5c4ef",
+        "map_ids": [
+          121
+        ],
+        "raw_x": 63212,
+        "raw_y": 145207,
+        "x": 1975,
+        "y": 4537,
+        "template": 356,
+        "region": "\\maps\\西北北区\\龙门镇\\v_141\\123_region_s.dat",
+        "pack_id": "5a334361",
+        "crc32": "2cda0c63",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Ö°ÄÜ_¿ÍÕ»ÀÏ°åÄï.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Ö°ÄÜ_¿ÍÕ»ÀÏ°åÄï.lua",
+        "sha256": "10D268B3F178B65D45340066514218681EADF161B5B0E4C63C162D4B9AFB6C73",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 180,
+      "map_id": 121,
+      "guide_xy": [
+        1792,
+        4192
+      ],
+      "label": "Heo rừng 1",
+      "status": "near",
+      "distance": 26.93,
+      "placement": {
+        "name": "Heo rừng",
+        "name_gbk_hex": "d2b0d6ed",
+        "map_ids": [
+          121
+        ],
+        "raw_x": 57038,
+        "raw_y": 133367,
+        "x": 1782,
+        "y": 4167,
+        "template": 11,
+        "region": "\\maps\\西北北区\\龙门镇\\v_130\\111_region_s.dat",
+        "pack_id": "fa34b9aa",
+        "crc32": "76e9dfd8",
+        "record_offset": 2234,
+        "script": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Õ½¶·_Ò°Öí.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Õ½¶·_Ò°Öí.lua",
+        "sha256": "90263390D0C6DD84E8294D7B636146BC9F819957EEB1F2F801A8C0F9111C93C8",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 181,
+      "map_id": 121,
+      "guide_xy": [
+        2208,
+        4192
+      ],
+      "label": "Heo rừng 2",
+      "status": "near",
+      "distance": 20.81,
+      "placement": {
+        "name": "Heo rừng",
+        "name_gbk_hex": "d2b0d6ed",
+        "map_ids": [
+          121
+        ],
+        "raw_x": 70139,
+        "raw_y": 133775,
+        "x": 2191,
+        "y": 4180,
+        "template": 11,
+        "region": "\\maps\\西北北区\\龙门镇\\v_130\\136_region_s.dat",
+        "pack_id": "253d9d05",
+        "crc32": "bfacb40",
+        "record_offset": 2234,
+        "script": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Õ½¶·_Ò°Öí.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Õ½¶·_Ò°Öí.lua",
+        "sha256": "90263390D0C6DD84E8294D7B636146BC9F819957EEB1F2F801A8C0F9111C93C8",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 182,
+      "map_id": 121,
+      "guide_xy": [
+        2248,
+        4656
+      ],
+      "label": "Heo rừng 3",
+      "status": "near",
+      "distance": 14.76,
+      "placement": {
+        "name": "Heo rừng",
+        "name_gbk_hex": "d2b0d6ed",
+        "map_ids": [
+          121
+        ],
+        "raw_x": 72169,
+        "raw_y": 149432,
+        "x": 2255,
+        "y": 4669,
+        "template": 11,
+        "region": "\\maps\\西北北区\\龙门镇\\v_145\\140_region_s.dat",
+        "pack_id": "3846592e",
+        "crc32": "106a456b",
+        "record_offset": 2417,
+        "script": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Õ½¶·_Ò°Öí.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Õ½¶·_Ò°Öí.lua",
+        "sha256": "90263390D0C6DD84E8294D7B636146BC9F819957EEB1F2F801A8C0F9111C93C8",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 183,
+      "map_id": 121,
+      "guide_xy": [
+        1976,
+        4544
+      ],
+      "label": "Mang thịt về cho bà chủ. Hoàn thành nhiệm vụ.",
+      "status": "near",
+      "distance": 7.07,
+      "placement": {
+        "name": "Bà chủ",
+        "name_gbk_hex": "c0cfb0e5c4ef",
+        "map_ids": [
+          121
+        ],
+        "raw_x": 63212,
+        "raw_y": 145207,
+        "x": 1975,
+        "y": 4537,
+        "template": 356,
+        "region": "\\maps\\西北北区\\龙门镇\\v_141\\123_region_s.dat",
+        "pack_id": "5a334361",
+        "crc32": "2cda0c63",
+        "record_offset": 2112,
+        "script": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Ö°ÄÜ_¿ÍÕ»ÀÏ°åÄï.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Ö°ÄÜ_¿ÍÕ»ÀÏ°åÄï.lua",
+        "sha256": "10D268B3F178B65D45340066514218681EADF161B5B0E4C63C162D4B9AFB6C73",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 191,
+      "map_id": 153,
+      "guide_xy": [
+        1656,
+        3232
+      ],
+      "label": "Gặp Liễu Diệp Nhi",
+      "status": "near",
+      "distance": 11.0,
+      "placement": {
+        "name": "Liễu Diệp Nhi",
+        "name_gbk_hex": "c1f8d2b6b6f9",
+        "map_ids": [
+          153
+        ],
+        "raw_x": 53021,
+        "raw_y": 103089,
+        "x": 1656,
+        "y": 3221,
+        "template": 363,
+        "region": "\\maps\\西南南区\\石鼓镇\\v_100\\103_region_s.dat",
+        "pack_id": "9d4b66dc",
+        "crc32": "61c93688",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_ÁøÒ¶¶ù.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_ÁøÒ¶¶ù.lua",
+        "sha256": "D795D9444280E300FEDAB53AC2DC3086AD9CE82129A05A6C63378D87A16CC194",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 192,
+      "map_id": 153,
+      "guide_xy": [
+        1656,
+        3248
+      ],
+      "label": "Đi tìm Võ sư đưa cơm. Hoàn thành nhiệm vụ",
+      "status": "near",
+      "distance": 9.85,
+      "placement": {
+        "name": "Võ Sư",
+        "name_gbk_hex": "cee4caa6",
+        "map_ids": [
+          153
+        ],
+        "raw_x": 53146,
+        "raw_y": 104225,
+        "x": 1660,
+        "y": 3257,
+        "template": 379,
+        "region": "\\maps\\西南南区\\石鼓镇\\v_101\\103_region_s.dat",
+        "pack_id": "111828b2",
+        "crc32": "ac9602b0",
+        "record_offset": 2214,
+        "script": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Ö°ÄÜ_ÎäÊ¦.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Ö°ÄÜ_ÎäÊ¦.lua",
+        "sha256": "B44AB710F34D9E3DA5667263A147C2E9A37393CC8FB89CFF0A220330FB988638",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 197,
+      "map_id": 153,
+      "guide_xy": [
+        1664,
+        3232
+      ],
+      "label": "Gặp A Toàn và A Mã",
+      "status": "near",
+      "distance": 7.28,
+      "placement": {
+        "name": "A Toàn",
+        "name_gbk_hex": "b0a2c8ab",
+        "map_ids": [
+          153
+        ],
+        "raw_x": 53483,
+        "raw_y": 103505,
+        "x": 1671,
+        "y": 3234,
+        "template": 332,
+        "region": "\\maps\\西南南区\\石鼓镇\\v_101\\104_region_s.dat",
+        "pack_id": "be450127",
+        "crc32": "1a122116",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Âê&°¢È«.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Âê&°¢È«.lua",
+        "sha256": "321757A84BEBF2683AEBCC219EA5840FB13DDC8FAD1D90F22003886D89B96204",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 198,
+      "map_id": 153,
+      "guide_xy": [
+        1608,
+        3216
+      ],
+      "label": "Gặp Thẩm gia",
+      "status": "near",
+      "distance": 14.14,
+      "placement": {
+        "name": "Thẩm Gia",
+        "name_gbk_hex": "c9f2d2af",
+        "map_ids": [
+          153
+        ],
+        "raw_x": 51531,
+        "raw_y": 102476,
+        "x": 1610,
+        "y": 3202,
+        "template": 324,
+        "region": "\\maps\\西南南区\\石鼓镇\\v_100\\100_region_s.dat",
+        "pack_id": "30bc9335",
+        "crc32": "248aa7df",
+        "record_offset": 2218,
+        "script": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_ÉòÒ¯.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_ÉòÒ¯.lua",
+        "sha256": "FB14A19333B079488E0549CFC1B497F37176DF70DCD07A6DBDE1ED5EF0BEAF43",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 199,
+      "map_id": 153,
+      "guide_xy": [
+        1664,
+        3232
+      ],
+      "label": "Báo tin cho A Toàn và A Mã trả nợ. Hoàn thành nhiệm vụ",
+      "status": "near",
+      "distance": 7.28,
+      "placement": {
+        "name": "A Toàn",
+        "name_gbk_hex": "b0a2c8ab",
+        "map_ids": [
+          153
+        ],
+        "raw_x": 53483,
+        "raw_y": 103505,
+        "x": 1671,
+        "y": 3234,
+        "template": 332,
+        "region": "\\maps\\西南南区\\石鼓镇\\v_101\\104_region_s.dat",
+        "pack_id": "be450127",
+        "crc32": "1a122116",
+        "record_offset": 2112,
+        "script": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Âê&°¢È«.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Âê&°¢È«.lua",
+        "sha256": "321757A84BEBF2683AEBCC219EA5840FB13DDC8FAD1D90F22003886D89B96204",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 204,
+      "map_id": 153,
+      "guide_xy": [
+        1640,
+        3200
+      ],
+      "label": "Gặp A Kinh",
+      "status": "near",
+      "distance": 12.81,
+      "placement": {
+        "name": "A Kinh",
+        "name_gbk_hex": "b0a2c7ed",
+        "map_ids": [
+          153
+        ],
+        "raw_x": 52823,
+        "raw_y": 102145,
+        "x": 1650,
+        "y": 3192,
+        "template": 357,
+        "region": "\\maps\\西南南区\\石鼓镇\\v_099\\103_region_s.dat",
+        "pack_id": "7778e5f6",
+        "crc32": "f6348358",
+        "record_offset": 2156,
+        "script": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Çí.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Çí.lua",
+        "sha256": "BC6959042F488F080A3193F1A66C87FEA22CC8613820A46A60E460F051ABDC58",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 205,
+      "map_id": 153,
+      "guide_xy": [
+        1704,
+        3216
+      ],
+      "label": "Phát hiện ra một con Linh miêu",
+      "status": "near",
+      "distance": 18.79,
+      "placement": {
+        "name": "Linh Miêu",
+        "name_gbk_hex": "c1e9c3a8",
+        "map_ids": [
+          153
+        ],
+        "raw_x": 55072,
+        "raw_y": 103168,
+        "x": 1721,
+        "y": 3224,
+        "template": 34,
+        "region": "\\maps\\西南南区\\石鼓镇\\v_100\\107_region_s.dat",
+        "pack_id": "d7316ad",
+        "crc32": "58d18717",
+        "record_offset": 2173,
+        "script": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Õ½¶·_ÁéÃ¨.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Õ½¶·_ÁéÃ¨.lua",
+        "sha256": "A55EA80F26FE3466AB0DA57C8EA53954D8FA026F9773A05357B65D4087AE3AD6",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 206,
+      "map_id": 153,
+      "guide_xy": [
+        1640,
+        3200
+      ],
+      "label": "Mang nhẫn về cho A Kinh. Hoàn thành nhiệm vụ",
+      "status": "near",
+      "distance": 12.81,
+      "placement": {
+        "name": "A Kinh",
+        "name_gbk_hex": "b0a2c7ed",
+        "map_ids": [
+          153
+        ],
+        "raw_x": 52823,
+        "raw_y": 102145,
+        "x": 1650,
+        "y": 3192,
+        "template": 357,
+        "region": "\\maps\\西南南区\\石鼓镇\\v_099\\103_region_s.dat",
+        "pack_id": "7778e5f6",
+        "crc32": "f6348358",
+        "record_offset": 2156,
+        "script": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Çí.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Çí.lua",
+        "sha256": "BC6959042F488F080A3193F1A66C87FEA22CC8613820A46A60E460F051ABDC58",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 214,
+      "map_id": 174,
+      "guide_xy": [
+        1580,
+        3216
+      ],
+      "label": "Đến tiệm tạp hóa",
+      "status": "corrected",
+      "correction": {
+        "map_id": 174,
+        "x": 1566,
+        "y": 3201,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 215,
+      "map_id": 174,
+      "guide_xy": [
+        1624,
+        3280
+      ],
+      "label": "Gặp Khổng Hiểu",
+      "status": "near",
+      "distance": 13.42,
+      "placement": {
+        "name": "Khổng Hiểu",
+        "name_gbk_hex": "bfd7cffe",
+        "map_ids": [
+          174
+        ],
+        "raw_x": 52177,
+        "raw_y": 105345,
+        "x": 1630,
+        "y": 3292,
+        "template": 361,
+        "region": "\\maps\\江南区\\龙泉\\v_102\\101_region_s.dat",
+        "pack_id": "9fb60534",
+        "crc32": "382d5b98",
+        "record_offset": 2214,
+        "script": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_¿×Ïþ.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_¿×Ïþ.lua",
+        "sha256": "30F5DCBEBCEDCBBB452DFCB41F197B593AA50FED49F87B3D82E06F6DB5137540",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 216,
+      "map_id": 174,
+      "guide_xy": [
+        1580,
+        3216
+      ],
+      "label": "Báo tin vui cho ông chủ. Hoàn thành nhiệm vụ.",
+      "status": "corrected",
+      "correction": {
+        "map_id": 174,
+        "x": 1566,
+        "y": 3201,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 221,
+      "map_id": 174,
+      "guide_xy": [
+        1660,
+        3256
+      ],
+      "label": "Gặp Bành Phóng",
+      "status": "near",
+      "distance": 7.07,
+      "placement": {
+        "name": "Bành Phóng",
+        "name_gbk_hex": "c5edb7c5",
+        "map_ids": [
+          174
+        ],
+        "raw_x": 53291,
+        "raw_y": 104062,
+        "x": 1665,
+        "y": 3251,
+        "template": 309,
+        "region": "\\maps\\江南区\\龙泉\\v_101\\104_region_s.dat",
+        "pack_id": "c53cc8de",
+        "crc32": "f96a84ae",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_Åí·Å.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_Åí·Å.lua",
+        "sha256": "CBD7E0BE74D88F69D414EB27899C74BC4B5E34889C07EBC5B19B0EE58E29F97F",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 222,
+      "map_id": 174,
+      "guide_xy": [
+        1584,
+        3248
+      ],
+      "label": "Mang cây đao đến chỗ Thợ rèn sau đó đi dạo",
+      "status": "near",
+      "distance": 22.2,
+      "placement": {
+        "name": "Thợ rèn",
+        "name_gbk_hex": "ccfabdb3",
+        "map_ids": [
+          174
+        ],
+        "raw_x": 51403,
+        "raw_y": 104040,
+        "x": 1606,
+        "y": 3251,
+        "template": 387,
+        "region": "\\maps\\江南区\\龙泉\\v_101\\100_region_s.dat",
+        "pack_id": "4a3257cc",
+        "crc32": "829aa71e",
+        "record_offset": 2173,
+        "script": "script/½­ÄÏÇø/ÁúÈª´å/npc/Ö°ÄÜ_Ìú½³.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Ö°ÄÜ_Ìú½³.lua",
+        "sha256": "2B8664A19028E049CD183C7D7A94B3AD91C8B7F4FFFE06984434AFFA61D10CAB",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 223,
+      "map_id": 174,
+      "guide_xy": [
+        1660,
+        3256
+      ],
+      "label": "Mang đao về cho Bành Phóng",
+      "status": "near",
+      "distance": 7.07,
+      "placement": {
+        "name": "Bành Phóng",
+        "name_gbk_hex": "c5edb7c5",
+        "map_ids": [
+          174
+        ],
+        "raw_x": 53291,
+        "raw_y": 104062,
+        "x": 1665,
+        "y": 3251,
+        "template": 309,
+        "region": "\\maps\\江南区\\龙泉\\v_101\\104_region_s.dat",
+        "pack_id": "c53cc8de",
+        "crc32": "f96a84ae",
+        "record_offset": 2112,
+        "script": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_Åí·Å.lua",
+        "script_exists": true
+      },
+      "script_proof": {
+        "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_Åí·Å.lua",
+        "sha256": "CBD7E0BE74D88F69D414EB27899C74BC4B5E34889C07EBC5B19B0EE58E29F97F",
+        "task": null,
+        "item": null,
+        "matching_lines": []
+      }
+    },
+    {
+      "line": 228,
+      "map_id": 174,
+      "guide_xy": [
+        1640,
+        3216
+      ],
+      "label": "Gặp một người tên Chung Ly",
+      "status": "corrected",
+      "correction": {
+        "map_id": 174,
+        "x": 1644,
+        "y": 3229,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 229,
+      "map_id": 174,
+      "guide_xy": [
+        1580,
+        3216
+      ],
+      "label": "Đi đến Tiệm tạp hóa",
+      "status": "corrected",
+      "correction": {
+        "map_id": 174,
+        "x": 1566,
+        "y": 3201,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 230,
+      "map_id": 174,
+      "guide_xy": [
+        1526,
+        3222
+      ],
+      "label": "Tìm Bạch Tuyết Bách Hợp",
+      "status": "corrected",
+      "correction": {
+        "map_id": 174,
+        "x": 1540,
+        "y": 3244,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    },
+    {
+      "line": 231,
+      "map_id": 174,
+      "guide_xy": [
+        1640,
+        3216
+      ],
+      "label": "Mang dược liệu về cho Chung Ly. Hoàn thành nhiệm vụ.",
+      "status": "corrected",
+      "correction": {
+        "map_id": 174,
+        "x": 1644,
+        "y": 3229,
+        "move_type": 1,
+        "fight_state": 0
+      }
+    }
+  ],
+  "limits": "Static PAK placements and script conditions; no assertion of runtime spawn or walkability."
+}

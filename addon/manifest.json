@@ -1,0 +1,2482 @@
+{
+  "schema": "jxqa.addon-manifest.v1",
+  "project": "JxQA — JX Quest Assistant",
+  "version": "0.1.0-alpha.9",
+  "target": "JxV5.2 Lua 4-oriented source baseline; Lua 5.1 simulated APIs tested; native engine UAT pending",
+  "entrypoint": "server1/script/addons/jxqa/jxqa_item.lua",
+  "install_root": "server1/",
+  "item_registration_included": false,
+  "registration": {
+    "candidate_tuple": [
+      6,
+      1,
+      4964
+    ],
+    "installer": "tools/install_sandbox.py",
+    "scope": "sandbox only; patch server and client tables after preflight"
+  },
+  "task_state_mutation": false,
+  "source_reference": {
+    "file": "server1/script/global/mel/item/lenhbainhiemvu.lua",
+    "sha256": "63FF1592A67A3237C978B2A0001AFF56DAEB8447930408EE1824F642A240636D"
+  },
+  "target_files": [
+    {
+      "path": "lang/vn/replacename_npc.txt",
+      "sha256": "2B3C2DC7FF1880F65CA3A79DBB4BFE5C0A63584D404BADAAF9DD502EDB251DD9"
+    },
+    {
+      "path": "package.ini",
+      "sha256": "E784CECA55031A7A6A1047ED28561753A9913C9AB354EA1CEED25113284B9696"
+    },
+    {
+      "path": "pak/jingjichang.mps",
+      "sha256": "C2EC65AC4754BFC40126DDB2D5759769262C8F2DFF01F23CED4D522ED12F1B1B"
+    },
+    {
+      "path": "pak/maps.pak",
+      "sha256": "CC20687FDCC0C0D566C804CCB14C3FEEB98479246CE21B0C87C77E063B150DBF"
+    },
+    {
+      "path": "pak/qianchonglou.mps",
+      "sha256": "F9E6359AA46EC2A9C84A9CD52505A7A106D5821F4BEFD0DF7643C238E719A20F"
+    },
+    {
+      "path": "pak/yanwuchang.mps",
+      "sha256": "3008BE451982F239295B082853757588C803BC2E413450848C6FB5278F98C4CE"
+    },
+    {
+      "path": "script/event/springfestival08/allbrother/findnpctask.lua",
+      "sha256": "DE55AEF9511B902B468392DB1C6283A0A5B47707382684DBBE2CE4606888028F"
+    },
+    {
+      "path": "script/event/springfestival08/allbrother/head.lua",
+      "sha256": "58D2A292B13E8806D1E0827282F3467C26C11A8D3443B1FD5F3D92A7F294DAAD"
+    },
+    {
+      "path": "script/global/autoexec.lua",
+      "sha256": "124F7E60897EC987525B16EA69032569D71FDE5E567155E28D9DDFACD360712B"
+    },
+    {
+      "path": "script/global/c_gpt/events/allbrother_2008/core.lua",
+      "sha256": "AF3BBBC97431AC1E881275CB32BA940DF503A21CDEFB1964A78E66DBB9B64922"
+    },
+    {
+      "path": "script/global/c_gpt/events/manager.lua",
+      "sha256": "42600142649244E916DE29A2EF9B0F8D8E9840863746688FFF0958A8EB7DBA24"
+    },
+    {
+      "path": "script/global/forbidmap.lua",
+      "sha256": "B3DB498169B132E7BB30485201F1E12904B3C9BD4E80A2218B5C5291D2CEEF89"
+    },
+    {
+      "path": "script/global/general/lenhbaitanthu.lua",
+      "sha256": "30B0DC4B7A22E0FC3B66145F7A63B5277C6BC03777CCB0E13F92EB8B1795A688"
+    },
+    {
+      "path": "script/global/gm/gm_script.lua",
+      "sha256": "E6143EE3038F5F376B171B88FD288BCE1F4B014BB63EC84EA19AEC5A6A5322CB"
+    },
+    {
+      "path": "script/global/mel/item/lenhbainhiemvu.lua",
+      "sha256": "63FF1592A67A3237C978B2A0001AFF56DAEB8447930408EE1824F642A240636D"
+    },
+    {
+      "path": "script/global/mel/item/thanhanhphu.lua",
+      "sha256": "766102B7BF529C19E4371723BD0261901FB090082A528D42B156BEDB15233AD1"
+    },
+    {
+      "path": "script/global/pgaming/configserver/configall.lua",
+      "sha256": "97A0D8B4FACBBF11F58C1176D030235101D19434D7876594AF7EED34BB140CEA"
+    },
+    {
+      "path": "script/global/pgaming/npc/chuongmoncacphai/caibang.lua",
+      "sha256": "43EB12572CFF579BA2368B929CF836BAA4F8F6A171C58C5F8B60031521605121"
+    },
+    {
+      "path": "script/global/pgaming/npc/chuongmoncacphai/conlon.lua",
+      "sha256": "98FB08C04A89191C1AAEBDD23C6B0EE5671270D55C5AD24A9F94463F7B82E351"
+    },
+    {
+      "path": "script/global/pgaming/npc/chuongmoncacphai/duongmon.lua",
+      "sha256": "C6DC8774644D496D04C5A1C65FEBE1F8C49E1845BF98C7C5E4C3159E0AE05520"
+    },
+    {
+      "path": "script/global/pgaming/npc/chuongmoncacphai/ngamy.lua",
+      "sha256": "6CAED12B39F4F21018B530B19D0654D17DFEC22EA75393368B34C104ECB747FF"
+    },
+    {
+      "path": "script/global/pgaming/npc/chuongmoncacphai/ngudoc.lua",
+      "sha256": "0B7A145687CA5CE1AAFB05633B420CFB92E0276F46F37A18B989B046AF886970"
+    },
+    {
+      "path": "script/global/pgaming/npc/chuongmoncacphai/thiennhan.lua",
+      "sha256": "67B76B90948BA5977F068440B0F2DF8AB6B598226CE61C72AEC0021AC1B5267C"
+    },
+    {
+      "path": "script/global/pgaming/npc/chuongmoncacphai/thienvuong.lua",
+      "sha256": "AF37D0A081F43E3A3B9CF180237D645F8A3F4E1CD53B31EF88695DA3762F46C6"
+    },
+    {
+      "path": "script/global/pgaming/npc/chuongmoncacphai/thieulam.lua",
+      "sha256": "62EB62FB630C37BB7014C47ED7439559A3D16716703A729CF0CFB94961BDAC2C"
+    },
+    {
+      "path": "script/global/pgaming/npc/chuongmoncacphai/thuyyen.lua",
+      "sha256": "2983207B238833E634B52D28FCBCF6712E2B14AAA2AF8237807D75A185B783D0"
+    },
+    {
+      "path": "script/global/pgaming/npc/chuongmoncacphai/vodang.lua",
+      "sha256": "04AE34563841E1AA938E75AF983F2E2F61B69B8C07C817097DBCF21073403032"
+    },
+    {
+      "path": "script/global/pgaming/npc/hieuthuoc/thanhthi/duongchau.lua",
+      "sha256": "01B6A98997D0F9CBDD0962D409BA8172C7C973F8F6F82E14BED975BB7554E7D9"
+    },
+    {
+      "path": "script/global/pgaming/npc/hieuthuoc/thanhthi/tuongduong.lua",
+      "sha256": "9EA368ED1B0F0BDD87C61EFE7AFFC8CA9F9041090735477F0C66CDC2B6C02171"
+    },
+    {
+      "path": "script/global/pgaming/npc/hieuthuoc/thon/balanghuyen.lua",
+      "sha256": "3FDCCB9D4979B0450D73C6F695D9D40ACC9E9E055089E52B34CB1A883AEB96B0"
+    },
+    {
+      "path": "script/global/pgaming/npc/hieuthuoc/thon/daohuongthon.lua",
+      "sha256": "B5484081BA79AC50D6274D5902B634AF92115903383CD2F2A14102A85DE1EAB4"
+    },
+    {
+      "path": "script/global/pgaming/npc/hieuthuoc/thon/giangtanthon.lua",
+      "sha256": "4AB55685A07CB6AA2D81D6B2D792003CA518CF31CF215A86B51C7D8544A61944"
+    },
+    {
+      "path": "script/global/pgaming/npc/hieuthuoc/thon/longtuyenthon.lua",
+      "sha256": "D9E0D7A65DBC63101F342A82689DE2BAE31468003BB748FB174500721A6340A1"
+    },
+    {
+      "path": "script/global/pgaming/npc/taphoa/thanhthi/thanhdo.lua",
+      "sha256": "1898172388FEC79D160BF6B9F54F3D02A553A886C16BAB2BAEC173C0B253DE2C"
+    },
+    {
+      "path": "script/global/pgaming/npc/taphoa/thanhthi/tuongduong.lua",
+      "sha256": "B81446618DA8057FC967CF8A9C98F9610634E1FB2DF818B0D05D9DD34DA9344A"
+    },
+    {
+      "path": "script/global/pgaming/npc/taphoa/thon/balanghuyen.lua",
+      "sha256": "82E0888B051A94E0740AC9E935D1FF7A793886AF6118F5C97B32D12B3CD10971"
+    },
+    {
+      "path": "script/global/pgaming/npc/taphoa/thon/longtuyenthon.lua",
+      "sha256": "4A6DC10279427AA66AE579201F084943E9533C74EAF942959F8A1D7749CECCD4"
+    },
+    {
+      "path": "script/global/pgaming/npc/thoren/thanhthi/bienkinh.lua",
+      "sha256": "592BDC82B4CEA1D74838C654FA71DEDCED9DAAB1C23BE78F514AD87163B50DF8"
+    },
+    {
+      "path": "script/global/pgaming/npc/thoren/thanhthi/thanhdo.lua",
+      "sha256": "39DD6834FAC8696613CEC28546BB4BAD3F81B32DAB0D2B8FC9B89A34C808DA16"
+    },
+    {
+      "path": "script/global/pgaming/npc/thoren/thanhthi/tuongduong.lua",
+      "sha256": "895177EF3F9E0314BEF7BD83185621E0246AB674C2E69A293B3BE162F4B87189"
+    },
+    {
+      "path": "script/global/pgaming/npc/thoren/thon/giangtanthon.lua",
+      "sha256": "3B40E31959DF72BA134875537AD19452A7A11C122282C4AA4D2C2A7FC44AB36E"
+    },
+    {
+      "path": "script/global/pgaming/npc/thoren/thon/longtuyenthon.lua",
+      "sha256": "577D0D1DFD3D146F5C2700131507B94631B889A9BBEB122582D5C8575B2F0E90"
+    },
+    {
+      "path": "script/global/repute_head.lua",
+      "sha256": "D31D7B31125D12572ADEF90CB80B2E2B9897279AB92A5EC9133AFF158DE9BAB7"
+    },
+    {
+      "path": "script/global/station.lua",
+      "sha256": "66AE191812D8FDBCBC642393095C1BC821618A53EDFDC7B80FF2B82F8584F2F1"
+    },
+    {
+      "path": "script/global/timerhead.lua",
+      "sha256": "8A074205B7A573610B134A650F5791484215664B8A1017CEEE91A8437D6F721F"
+    },
+    {
+      "path": "script/item/letter.lua",
+      "sha256": "F3477CF736B9AED7100D5DEE47F13E741010E0B72013D6EBF9B48FE70ACBB7B0"
+    },
+    {
+      "path": "script/item/letter1.lua",
+      "sha256": "89789C2F05C8D290643DF6031A5B18A68695256BA044CCA2F9A15721AA5AE767"
+    },
+    {
+      "path": "script/item/letter2.lua",
+      "sha256": "BF1AA87DE21A771E0B87A879E6084CD29DF6FDB31E6C06BC9B5F8C32A868AC60"
+    },
+    {
+      "path": "script/item/pack.lua",
+      "sha256": "05DB199566D78130D1644885200E9834216371A38AE27DCD8AC5B4129909C7AA"
+    },
+    {
+      "path": "script/task/newtask/branch/xiepai/passerby_tuobahuaichuan.lua",
+      "sha256": "686552647734EB77E252DE170AE6958217D2BD0C23F2591A524AF674610F311A"
+    },
+    {
+      "path": "script/task/newtask/branch/zhengpai/branch_aoyunzong.lua",
+      "sha256": "1AE0E1FD15586DBCBDEF52CFD0125DD5C5CF507F9233201F90249C75836943CE"
+    },
+    {
+      "path": "script/task/newtask/branch/zhongli/branch_liunanyun.lua",
+      "sha256": "23CA8B1510098D1C1D535532F89A810ECA5F24A5D873D79295D17E7D914967A8"
+    },
+    {
+      "path": "script/task/newtask/education/dragonfive.lua",
+      "sha256": "5ABF554B8F1CEDA37C109009C448A59DC0115114B487ACEE062C66010FEE38BD"
+    },
+    {
+      "path": "script/task/newtask/map_index.lua",
+      "sha256": "93959E2979916701F5DB83BC314FEBA53C2B8F8F712016C9595BE0D9A05D2112"
+    },
+    {
+      "path": "script/task/newtask/master/newtaskprize.lua",
+      "sha256": "675634FC31EDB232D7E8B81655F463FF5D61A42D2B367BA12B0891B3CBB19D91"
+    },
+    {
+      "path": "script/task/newtask/newtask_head.lua",
+      "sha256": "DFBE04461B0EB099A4B303FA6DD1190AD768C9DD45F48FD40ABCE854EE0C58CB"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁÙ°²/ÁÙ°²/npc/Â·ÈË_Ð¡Ì«¼à.lua",
+      "sha256": "FBA712E0DCA952A3F1BF01F6DBFD36F2049667578EF5CF5C9B26CDC49467E19C"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁÙ°²/ÁÙ°²/npc/Â·ÈË_ÕÅ¿£.lua",
+      "sha256": "08DE8952BAADA32C976130D6B74E2848C54171160E7BA8DAA17E408648CB93A4"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁÙ°²/ÁÙ°²/npc/Â·ÈË_ÕÅÐ¡Èª.lua",
+      "sha256": "62A1F02F52FA68CEF05D86D2490D8B5D4CD43E68491B6E4E1CFDE5DF5863B833"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁÙ°²/ÁÙ°²/npc/Ö°ÄÜ_»Ê¹¬ÎÀ±ø.lua",
+      "sha256": "BAA3F85895C90043A4E08CDE9CD087AE7A78CBA11701DB670859C3490210F8A7"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁÙ°²/Óù»¨Ô°/npc/Â·ÈË_²Ü¹«¹«.lua",
+      "sha256": "46D4D04A3E3625515507922C827B6FD36D569820CE93D00BD4B822666F88D4CD"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁÙ°²/Óù»¨Ô°/trap/Óù»¨Ô°toÓù»¨Ô°É½¶´.lua",
+      "sha256": "0D1ABAD73C6D779153D13238D8FE34C227444254E8B52FE942CB44A224BD5D0B"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁÙ°²/Óù»¨Ô°É½¶´/npc/Â·ÈË_²Ü¹«¹«.lua",
+      "sha256": "3312D823149D5315CB49BA5B752198B814978E8DE774E035D3A1F4E1D9B2EEAE"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁÙ°²/Óù»¨Ô°É½¶´/npc/Õ½¶·_»Ê¹¬ÎÀÊ¿.lua",
+      "sha256": "0A1A3280EDAD8E358B92A6B7E849949BA5EEC7D87FD436EACA076E7698D105EC"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_¿×Ïþ.lua",
+      "sha256": "30F5DCBEBCEDCBBB452DFCB41F197B593AA50FED49F87B3D82E06F6DB5137540"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_Åí·Å.lua",
+      "sha256": "CBD7E0BE74D88F69D414EB27899C74BC4B5E34889C07EBC5B19B0EE58E29F97F"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÆÝÔÊÕæ.lua",
+      "sha256": "C2572270DF7E5815A17003E09B65F7CAACBD8AE0B389E3F73EFDF71B6A7D8CE3"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÖÓÀë.lua",
+      "sha256": "EB62D5E0A67D48A2E993C1ED9334CC05E659EC1D026AC3CB60F139BD0330B6BF"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/ÐÞµ¶ÈÎÎñ¼ÇÊ±Æ÷.lua",
+      "sha256": "832ABB230B36314FC4A6BFC15E6868C0797A19980A840D75CD25D25F53009303"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Ö°ÄÜ_Ìú½³.lua",
+      "sha256": "2B8664A19028E049CD183C7D7A94B3AD91C8B7F4FFFE06984434AFFA61D10CAB"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Ö°ÄÜ_Ò©µêÀÏ°å.lua",
+      "sha256": "1586C7D1AAA807924D3A0D1A48F93D3847AAFBFA314CD5E4950233E27E8DEF56"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Ö°ÄÜ_ÔÓ»õµêÀÏ°å.lua",
+      "sha256": "E7C9FA346A42B53FD7F961EE8B6B12DAA661CAC81A53861222AB6F8AEB13069E"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÁúÈª´å/obj/¼ñÊ°_°×Ñ©°ÙºÏ.lua",
+      "sha256": "7D54D6E8DA22F91A7AC8610A8FC39F970C9DDB6C70D2BE4FF53868CF4E546EBD"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÂÞÏöÉ½/Áú¹¬¶´ÃÔ¹¬/npc/Õ½¶·_gbl40_½ð¹úØÝ¿Í.lua",
+      "sha256": "E896332B07DD225A43B48948F9A3B762EEAE343CD27E2A646D13BAF80D972340"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÂÞÏöÉ½/ÂÞÏöÉ½/npc/Õ½¶·_wul20_ÂÞÏüÆß¹í.lua",
+      "sha256": "91B992DBE95F1400E87F683047982BCFBBA40E1DB30506C043CB8D9C2D82A495"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÂÞÏöÉ½/ÄõÁú¶´ÃÔ¹¬/npc/Õ½¶·_wul50_Ç¿µÁ.lua",
+      "sha256": "A90AF51C135B6E02DB96344C0E008B6B757383392CBD09ACBD281138994BC42F"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÎäÒÄÉ½/ÎäÒÄÉ½/npc/Õ½¶·_wul30_ÅÑÔô.lua",
+      "sha256": "E593E0BB4DBD2997B1BBC488190F3D429830061682F42D30D5E29F6DB28B116A"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÎäÒÄÉ½/ÎäÒÄÉ½/npc/Õ½¶·_wul30_ÅÑÔôÍ·Ä¿.lua",
+      "sha256": "AC41240DDA6D79281B2A753B6DF1CF677EB7905DD880252C5CF0C50E801F3856"
+    },
+    {
+      "path": "script/½­ÄÏÇø/ÎäÒÄÉ½/Óñ»ª¶´ÃÔ¹¬/npc/Õ½¶·_wul50_Á÷¿Ü.lua",
+      "sha256": "ECD395C6D23796F155C71C6D06CE65D9A2B5079D9967AE9E36EDE81B0EC8FAB1"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/³àÐ«Õ¯/npc/Â·ÈË_ÍÀÒì.lua",
+      "sha256": "17B6DE778D89137F08B88FD254113FC9263A480D55FF3CDBEF945F1783EA5F49"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/½ðÉßÕ¯/npc/Â·ÈË_ÔÆ²»Ð°.lua",
+      "sha256": "ADB0E4F20953D17A5F6D186197783F7C62B4E36C5F48D3CE5BD28B694E5A5A9B"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/Ä«ÖëÕ¯/npc/Â·ÈË_É£Öé.lua",
+      "sha256": "5E9FC1BA1B393078BB81BBDB7E35108626544992125599E1F4816EAC252D9C10"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÇàòÚÕ¯/npc/Â·ÈË_ÌÀåö.lua",
+      "sha256": "BF789CD38159D2E5F01958957F8C54DA40C383A02A78E1B8D9572653B0AA5834"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Â·ÈË_Îå¶¾µÜ×Ó2.lua",
+      "sha256": "DBD56898BAC116EC5EC357A3E0DD6CD9A69C0C868F7F85C7FB33399E0E87B844"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_01¶¾Éß.lua",
+      "sha256": "23F687883A1FA8AF1B12153D5F173CD08A049ACE57D3C44D833E11EC789BFECB"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_02¶¾Ð«.lua",
+      "sha256": "CD697046E33E07A17964904619EB2BEA4307906917F9FC957A80037EA8430904"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_03Ö©Öë.lua",
+      "sha256": "A9E86EDB03BBCB332A7208264C6EE359641AEDD7F24A7F41B3DAD82577BE7A5B"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_04ó¸òÜ.lua",
+      "sha256": "9F5585CB02EC4DC6B144EFB6C40BB71F5735E9D7570A010E161A782A16296899"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_05òÚò¼.lua",
+      "sha256": "9FAF08171E21CE53D6E83E33DA8EBD6064DD09537BE444D3EA28ACCD59937D66"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/Îå¶¾½Ì/npc/Â·ÈË_Îå¶¾µÜ×Ó1.lua",
+      "sha256": "A4B8CAB9AF442D6D2700D108290F1E81C6BF81AAF20430389382700F25648112"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/Îå¶¾½Ì/npc/Õ½¶·_wul40_ÑÛ¾µÍõòþÉß.lua",
+      "sha256": "A74D433F117BAAF2E7BFCA36062841A1591FC5A2188E1C5169CB33EEA150457D"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/Òøó¸Õ¯/npc/Â·ÈË_°×Ó¨Ó¨.lua",
+      "sha256": "F882CE58991E3C129E5BE59B9381D24E27350EC683504EE8E7274F7F85777649"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/Õ½¶·½ðÉßÕ¯/npc/Õ½¶·_ÔÆ²»Ð°.lua",
+      "sha256": "218F6B5C865F4DCD1B41350049001EFBE221CB1C39BD219CE120241281BA5351"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Îå¶¾½Ì/×ÜÕ¯/npc/Â·ÈË_½ÌÖ÷ºÚÃæÀÉ¾ý.lua",
+      "sha256": "C9CF96FDE6B0B0E53161E0747203AC4C21DEA3E5F06D9E34F16F560047248F5C"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Ñãµ´É½/Ñãµ´É½/npc/Õ½¶·_wul10_Ö©Öë.lua",
+      "sha256": "E1F64075C0FC9340928CFD96A3BF55D108AA0855092BB6228E288F71A89A86BE"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Ñãµ´É½/Ñò½Ç¶´ÃÔ¹¬/npc/Õ½¶·_wul60_Ñãµ´ÅÉ1´úµÜ×Ó.lua",
+      "sha256": "964A1B013BD711F11B5E3A900DBDFEF4DABD430A0E27A135D0CBE699044C47BA"
+    },
+    {
+      "path": "script/½­ÄÏÇø/Ñãµ´É½/Ñò½Ç¶´ÃÔ¹¬/npc/Õ½¶·_wul60_Ñãµ´ÅÉÕÆÃÅ.lua",
+      "sha256": "F17F0AC619D3E4A98067F90ABF43FE04BFA996A34B45F44704FF1CFED8A5FC78"
+    },
+    {
+      "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/tw_ontime.lua",
+      "sha256": "2EC232874252E63B1A2E8B1A3AC723E7D0351C695F25E069918731B0B7BC863E"
+    },
+    {
+      "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_¾ÆµêÀÏ°å¶Ô»°.lua",
+      "sha256": "0F4B80285FE7AD2CF510079A4192395090CD779D6C74DCCC5F8612098CCD1D9B"
+    },
+    {
+      "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË10ÉÌÈË¶Ô»°.lua",
+      "sha256": "0172C0A9A6B8B1055D1971EAB18544C531A4EFC82653FD57D4ABA9ED8B2FADF4"
+    },
+    {
+      "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË2¹ÅÀÏÌ«¶Ô»°.lua",
+      "sha256": "D075045D85B59794A8056574CC0FA96D07813187DA51D46D43D99F617F90B70F"
+    },
+    {
+      "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË4Ð¡Óæ¶Ô»°.lua",
+      "sha256": "3704A92D7143D79B37CF746A1F2509E12AB99A9814F998C5415CDE49D0B1C100"
+    },
+    {
+      "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË5ÓÎ¿Í¶Ô»°.lua",
+      "sha256": "C7137250D0DCC93075592918727FAF5D4FD29201B75D99D7AD01C9AEF8DC7C73"
+    },
+    {
+      "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË9°¢·¼¶Ô»°.lua",
+      "sha256": "05CA159098053B2B657653692957D70F15B69163D8650C784D52C2823890A9B9"
+    },
+    {
+      "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_ÌìÍõ°ïÖÚ¶Ô»°.lua",
+      "sha256": "E8A9E935EBDD62C3234BDB13BA9314AC25A9F5AF0A9A399A54825EE5C8ECEC6E"
+    },
+    {
+      "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Ò©µêÀÏ°å¶Ô»°.lua",
+      "sha256": "7ED19B6AA6EEA7FF7BCE595D270F5BC142098FC0D002B66424F31B84FA81004D"
+    },
+    {
+      "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_ÔÓ»õµêÀÏ°å¶Ô»°.lua",
+      "sha256": "0929863F09A928C8E42F0F8BEB57AA69F21C015BD3F6652019CE421E62A6A7C4"
+    },
+    {
+      "path": "script/Á½ºþÇø/°ÍÁêÏØ/obj/ÓñÅå.lua",
+      "sha256": "E565F13F798FD243F70173AD8C056256C1003C750E0AE40363FA99B673E58DF5"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÉñÅ©¼Ü/Ñà×Ó¶´ÃÔ¹¬/npc/twenemy03/twenemy03.lua",
+      "sha256": "B441B9827442A58D59060FA48D63DF137A92F96415647C875B1EA6EDC02DFBAD"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/¶´Í¥ºþµ×É½¶´2/npc/twenemy05/twenemy05.lua",
+      "sha256": "D4D4E5E00B23D613F6D63D2DA8EBD48D18E127574A67911ECCF3051C76212AC9"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/Ç°µî/npc/twnpc02/twnpc02.lua",
+      "sha256": "AA1FAB539BE975D0CEB6C46FADE802FEFEB7E39D0854F17732D316C0EAA609A2"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÇÞ¹¬/npc/twnpc10/twnpc10.lua",
+      "sha256": "35003C9FC30A1B5BAA61D03BA5DE96A4BA68716C4E4E356BCCC690DCDC0C0205"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÇàÂÝµº/npc/twenemy06_1/twenemy06_1.lua",
+      "sha256": "34A310651E5EC4337546EB099D7398DBE98651EBDD4B7EC341B14727029B1682"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÇàÂÝµº/obj/twobj01.lua",
+      "sha256": "13061970503496D6BB1C693D09E988A5969A72F845674DE1F236D8099E14571B"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÇàÂÝµºÉ½¶´/npc/twenemy06_2/twenemy06_2.lua",
+      "sha256": "147EAFED65FF9BCB9427FF68D2F3D5B03B50E65B014B1B82393D9A735F6E8F6E"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc01/twnpc01.lua",
+      "sha256": "0F1E721489D2332959175C42760E4CE5C69B047A7201CCF4A30CEFAA19984963"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc03/twnpc03.lua",
+      "sha256": "FD05B3E2128CA459B31197757AFF63C6A5916308318B7B5266799437E8C10C84"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc04/twnpc04.lua",
+      "sha256": "4DDE091AB9DE22F087B49981364B622977906D34B0D85966D7680E01EF038F45"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc06/twnpc06.lua",
+      "sha256": "EDBD6A98A79FCD965168B22D72BADE23CFC67D61732BC070EE26D77E5F2ED4CA"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc07/twnpc07.lua",
+      "sha256": "490006BC9F94BA6908927AFA52A863019725EA1B352DC8F50BBC85115D1F40A4"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc08/twnpc08.lua",
+      "sha256": "CA0430459CC9CB71A2C6CC25E45AA9ECFEF74459FF98EEDF9F338AF72D28548D"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc09/twnpc09.lua",
+      "sha256": "07617B72EB29C8B9D24F2F086B9B7A7CDFA4C2DFDDCA7F6CF1FAD62867D3A752"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/ÌìÍõ°ï_ÂëÍ·°ïÖÚ¶Ô»°.lua",
+      "sha256": "FC82C3C6520800383CECE8A5B15A8B09542081A0F1BD93528DC00669DA0D23CB"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ´óµî/npc/twnpc05/twnpc05.lua",
+      "sha256": "465131FA726E97E3CFF6ACA1085A03DEBF31BC1E737815863B1DD13F6F3F4B17"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõµºÉ½¶´/npc/twenemy01/twenemy01.lua",
+      "sha256": "DBB1046E593A52BD5E63069086EA6FE032F32A710375A13BC563BB9AE23CAF41"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÎäÁêÉ½/°×Ë®¶´ÃÔ¹¬/npc/twenemy02_1/twenemy02_1.lua",
+      "sha256": "8D29E9CFA802052AF75621AB5DD32C84172832DA933C2B26962FE297AE308D18"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÎäÁêÉ½/°×Ë®¶´ÃÔ¹¬/npc/twenemy02_2/twenemy02_2.lua",
+      "sha256": "BC5F57F769048EC616A8F0E962363DDD7ADD4DEC4E3C6FBDC1A097BC561D3F1A"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÎäÁêÉ½/°×Ë®¶´ÃÔ¹¬/npc/twenemy02_3/twenemy02_3.lua",
+      "sha256": "E4E8D09A399E2BD99FA7E7C47A5E2EBD22F9EA51A4D59CEFC8892E271500CBDE"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÎäÁêÉ½/·üÁ÷¶´ÃÔ¹¬/npc/twenemy04/twenemy04.lua",
+      "sha256": "581AA7E2E574CFB02FD8EBCEF11AE92E23F47EFF9609970398CF1437C764CB6D"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj02.lua",
+      "sha256": "2ADB4400E7CC78815AAAAB2AAC9F368CB20165EE2A5C574567514C90B0490D45"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj03.lua",
+      "sha256": "428D0A487CA3ECC6F4CA4FB7873AAEF606018870216D4F86FB3B4C6E26A76659"
+    },
+    {
+      "path": "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj04.lua",
+      "sha256": "1FFE9AD1C4214BFB2D0C025B069B9D0842FDF6F984EE4D3E439CF0D8DBDEF751"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/»ÆºÓÔ´Í·/»ÆºÓÔ´Í·/npc/Â·ÈË_kll60_ÀÏÕß.lua",
+      "sha256": "147F3EF176BA528B27BAAC28F74B6DCEB31DDBDE25A23A7C5949358DAB6BA51C"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´¶þ²ã/npc/Õ½¶·_kll60_Î÷ÄÏÉ½ÔôÊ×Áì.lua",
+      "sha256": "8545FC0BADBA5FBC666602C0A354B0FA040D9556092F75FB5C3FC7381BE69558"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´¶þ²ã/trap/ÁôÏÉ¶´¶þ²ã4toÁôÏÉ¶´Èý²ã1.lua",
+      "sha256": "2DF29D5EEF3FB9686ADD55CD65A34F6C2A580E42284535B204231354829AACF4"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´Áù²ã/obj/¼ñÊ°_kll60_±¦Ïä.lua",
+      "sha256": "5F8E8519AD42878087A6AAAAEE4F722EA606273CCA2E6C822B059D68D6DCC2FE"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´Èý²ã/npc/Õ½¶·_kll60_½­ÄÏÉ½ÔôÊ×Áì.lua",
+      "sha256": "B25C5AE551FB22F04CF1FE88E853B8D6DB0CC052FAA165D6C73BA33965EB1B1D"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´Èý²ã/trap/ÁôÏÉ¶´Èý²ã3toÁôÏÉ¶´ËÄ²ã1.lua",
+      "sha256": "09BCDB3F3CB00EB9AA1FB1F7CC7988A892D488A53783202B60FEA05ADBAD4D2C"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´ËÄ²ã/npc/Õ½¶·_kll60_Î÷±±É½ÔôÊ×Áì.lua",
+      "sha256": "F3C3EC2CE2B78C7FBF37EEA5D168E442E262B73C67A9F42A441995DFA588EE6F"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´ËÄ²ã/trap/ÁôÏÉ¶´ËÄ²ã4toÁôÏÉ¶´Îå²ã1.lua",
+      "sha256": "BDBACA5BA10DAAF7D03728511A72C2DEA24DCD360D26885E0C6470F666593A79"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´Îå²ã/npc/Õ½¶·_kll60_É½ÔôÊ×Áì.lua",
+      "sha256": "49F9067F75D84B8966DB8D7F1B1CCC84D7369F43E58545931BFFE2827EEEF244"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´Îå²ã/trap/ÁôÏÉ¶´Îå²ã3toÁôÏÉ¶´Áù²ã.lua",
+      "sha256": "55ACE84CC9007386C155F0750DDA7210557979A488400C202E8AE9095310E373"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´Ò»²ã/npc/Õ½¶·_kll60_ÖÐÔ­É½ÔôÊ×Áì.lua",
+      "sha256": "8476084A58420D6DCDE7020F231AE10137CCDFFE9A0F0CBB121A53127096C290"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´Ò»²ã/trap/ÁôÏÉ¶´Ò»²ã4toÁôÏÉ¶´¶þ²ã1.lua",
+      "sha256": "406B310949DFF680F85886935B3EC1AB0128ACFB168EE18361362C00145241E6"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/±ùÑ¨É½¶´/npc/Õ½¶·_kll50_±ùÑ¨¹ÖÈË.lua",
+      "sha256": "621050F5EF73140CC39D7862C0EF2C3428487B1EDB0F22D8234DA5CDD8E3F0DF"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/±ùÑ¨É½¶´/npc/Õ½¶·_kll50_´óÑ©¹Ö01.lua",
+      "sha256": "F08DD28CA315624F669C83001D0EA49FD23EE420ED3D428160366EFC53F2E455"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/±ùÑ¨É½¶´/npc/Õ½¶·_kll50_´óÑ©¹Ö02.lua",
+      "sha256": "E7867EFE8BDC1632DD455924DA1B9E466D1E9121C0302F94E7F67D3A9D60517A"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/±ùÑ¨É½¶´/npc/Õ½¶·_kll50_´óÑ©¹Ö03.lua",
+      "sha256": "8EAB30FB46E0224FC9DCAB628E5E3EA3EA3ACDB7D8AAB8554517B01247089138"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/±ùÑ¨É½¶´/npc/Õ½¶·_kll50_´óÑ©¹Ö04.lua",
+      "sha256": "05B6CE937EB7936813861096E2564C0006EBBC48D723D20B7E9F326D3344CFDA"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/±ùÑ¨É½¶´/npc/Õ½¶·_kll50_´óÑ©¹Ö05.lua",
+      "sha256": "89BA0B9FE95509714EA9F59BBF343E9A4F9DE4D5F536105A5D4DE6B3F9E164A0"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¼ûÐÔ·åÉ½¶´/npc/Õ½¶·_kll40_É½ÔôÊ×Áì.lua",
+      "sha256": "FFCECE6F6671E47D58C960C85C0EDF35FD4FA0A6FCAE1387A38BB2F0D917079D"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¼ûÐÔ·åÉ½¶´/npc/Õ½¶·_kll40_É½ÔôÐ¡Í·Ä¿.lua",
+      "sha256": "7961A8341D4C45ED668CDBBD5F4B6FEFB3AEECF1F8C4AED4324C27F155AFFBDE"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¼ûÐÔ·åÉ½¶´/obj/¼ñÊ°_kll40_±¦Ïä.lua",
+      "sha256": "6013478F79DC351D8B18B783E6C2E3F8F4039A0952FD708CCEF5C025284F29C6"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/npc/Õ½¶·_klen_½ðË¿ºïÍõ.lua",
+      "sha256": "63B8A5EC9E79E418279F98A66F516467AA58AE77F8D19C2EB7AE5B8A23ADC9FB"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/obj/¼ñÊ°_klen_É½Àïºì.lua",
+      "sha256": "0C120A27F252F259843BAE270EEB78510B41D1DE90328DC70CD62DFE5E9FA77C"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØºóÉ½/npc/Õ½¶·_ÉÛÓñ·É.lua",
+      "sha256": "9A257E30D0B69F6805B4BF8666FB99ED463D54A507C08E8B44C1B0CD1A345983"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØºóÉ½/npc/Õ½¶·_ÓãËØÕæ.lua",
+      "sha256": "E9FB01C9C8FD730876265B080692820C9C331F5C7C5890F9359F48403AC39CED"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_ÇðÓ¢.lua",
+      "sha256": "DB3CB4D96CB953C3CABFE73362FB5EE2C6AD0346C41F71EF699167450C273041"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Ì¾Ï¢ÀÏÈË.lua",
+      "sha256": "BECED4D2B9880CB192C95CCC1F944530E1071A74CBB8D3296506B68E561C743F"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Í¯Ï¦ÑÕ.lua",
+      "sha256": "6F6F303D70F94EBC59F07A8F44485A11936B9BA4727E78EA85E7798DE40932EE"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Ð¡º®.lua",
+      "sha256": "763CF87C6CD84AC521111FB0D43DCAC49ED42836D459FCB2B178A41CB939E51C"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_ÓãËØÕæ.lua",
+      "sha256": "97C97D49A96853F4779878F1580B5D608BA4B8CD834C186D375274A3FC1BD5B4"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_ÖìÈ±.lua",
+      "sha256": "1618486BBCBCCF26320F2FF509BCB9B2E06E207948BA70F67F7F989AB1D3C5B4"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/ÌìÎ¢µî/npc/Â·ÈË_Óñºâ×Ó.lua",
+      "sha256": "78FADDB5866B5EF24151CB02C83B13D19022A2438467392456F5D8750B1B71E1"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/Õýµî/npc/Â·ÈË_è¯çá×Ó.lua",
+      "sha256": "CCD1DFB63D8BC37F0BACBB9982F5CE23353E034125BEA6B84C45D82EF48FA073"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/×ÏÎ¢µî/npc/Â·ÈË_ÇàÁ«×Ó.lua",
+      "sha256": "289F332D569D68CC73C46A43B31A0396D066591931721C5B7E7DCDB089DEFB9C"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÆòØ¤.lua",
+      "sha256": "B369C1C9B6DDCEC58AC517EAF0805858ECE8A0A0560BE4D10A4540F352CF1A2A"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÉÏ¹ÙÇï.lua",
+      "sha256": "85BE7EE3CB39A2DA03CDC8BBED0076D986FC39C04622D1C015BC6A4D11F18051"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÕÔÃ¼¶ù.lua",
+      "sha256": "08B9163B3E7FD73BBFE09CC4F5AB1037C8675F5CD175DC6A36A88DA953C9DC46"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Õ½¶·_Ò°Öí.lua",
+      "sha256": "90263390D0C6DD84E8294D7B636146BC9F819957EEB1F2F801A8C0F9111C93C8"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Ö°ÄÜ_¿ÍÕ»ÀÏ°åÄï.lua",
+      "sha256": "10D268B3F178B65D45340066514218681EADF161B5B0E4C63C162D4B9AFB6C73"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/Ò©Íõ¹È/Ñ©±ª¶´Ò»²ã/npc/Õ½¶·_kll30_Ñ©±ª.lua",
+      "sha256": "B70547E4E0577073952BDE67BF8678D45781391C7751BCB9C4F8B842F0BD6C63"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/Ò©Íõ¹È/Ò©Íõ¶´Ò»²ã/npc/Õ½¶·_kll20_ÍÁ·Ë.lua",
+      "sha256": "EA3FFD30841DDAC0CC5E58A9F4BD1A750C8C2EB5E40575687DA90BE6CE01B96F"
+    },
+    {
+      "path": "script/Î÷±±±±Çø/Ò©Íõ¹È/Ò©Íõ¹È/npc/Õ½¶·_kll10_¶¯Îï.lua",
+      "sha256": "EEC0915EB7C70784ACB2DF0173032F64FB1DA76A27669925180B9CFCE459C456"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/»ªÉ½/npc/trenemy01_1/trenemy01_1.lua",
+      "sha256": "C6CB213DBE5725B740B4BDACC47D1B4C1A4F20C2787FB303A7423A7F8B7DEBB9"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/»ªÉ½/npc/trenemy01_2/trenemy01_2.lua",
+      "sha256": "8C17E0A449AC90D6FF3EDA7398D2BA92CA8E0B500136BDAFF420422B0046CE5D"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/»ªÉ½/npc/Â·ÈË_³£°ÙÀï.lua",
+      "sha256": "B82315A21717CDF3198DA450651E66E02C35A4973A4CAF3300A64FB6CAA530FF"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/»ªÉ½/npc/Â·ÈË_¼¾µÑ·ç.lua",
+      "sha256": "491CAE9A8D073CD9B80C09938259C53CB2EEF5ED0531C9E004EAA2B827E2BF5B"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/»ªÉ½/npc/Õ½¶·_ÍÐ¶ûºº.lua",
+      "sha256": "7EA15CB1A61B855126E9D7111CB74C920CA800D07D6FB29C73D08B8532EA80A4"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/½£¸óÎ÷±±/½£¸óÎ÷±±/npc/Õ½¶·_uworld127_´óµñ.lua",
+      "sha256": "A29C2C886054B534D617E341236B860C91F8C2541BD38A65502D98C6E214671B"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/½£¸óÎ÷±±/½ð¹â¶´ÃÔ¹¬/npc/Õ½¶·_sll30_µÁ¾­ÈË01.lua",
+      "sha256": "538C90F2B9C122357175AB32A22C0178E6A31AD11F54E3CD317DC9202DDD7CDA"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/½£¸óÎ÷±±/ËøÔÆ¶´ÃÔ¹¬/npc/trenemy04_2/trenemy04_2.lua",
+      "sha256": "8E78064DC25C198962DE0CA850EB8099F4101E075D88857ECA3D1EA0CF664D22"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/ÇØÁê/ÇØÁê/npc/trnpc06/trnpc06.lua",
+      "sha256": "BFA86540124AE03BEAA24DDB58F7CD0046399D4863E04606CB98899482B2FC4E"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/ÇØÁê/ÇØÊ¼»ÊÁêµØÏÂÒ»²ã/npc/trenemy03_1/trenemy03_1.lua",
+      "sha256": "A86DC8321697F2F5E317FEF21B947C16AEB3410AE23E2E6037A640D11BE898A2"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/ÇØÁê/ÇØÊ¼»ÊÁêµØÏÂÒ»²ã/npc/trenemy03_2/trenemy03_2.lua",
+      "sha256": "19E3F2DD6133AB2E763DD95D3CFD5CEE6173357EF6F1DEBC2418C67BDD6C2656"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/ÇØÁê/ÇØÊ¼»ÊÁêµØÏÂÒ»²ã/npc/trenemy03_3/trenemy03_3.lua",
+      "sha256": "C2B638596593E7716662261027245EEF2F49D5CCA3C0CB605CBC0EF7E6EF1367"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_´ºÏã¶Ô»°.lua",
+      "sha256": "10C901B7E4F4336C395975DFE210C1A7B05CBBBAEFACF64B17575C1744FB0424"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_¸ðÒ¯¶Ô»°.lua",
+      "sha256": "BC8FBD6C407185F65FF08A240470A936213F2BFBCF9F4912BE38B94C3CC17301"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_ÀîÔ¥¶Ô»°.lua",
+      "sha256": "B403D4F25E8DF3918442EE187851FEDC6197DB5FC5078325A7CCC42D3A961DFE"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Â³Ò¯¶Ô»°.lua",
+      "sha256": "050AFAB15CF92D17D8947859C06EC02F0043CCBF60E769441B4F9E380DF0B3A1"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Å£Å£¶Ô»°.lua",
+      "sha256": "1F5C4A39AD31ADED5C59A9ECAAB2AC641EB67B6FC5214F1C9E1FE8D420A3E7D2"
+    },
+    {
+      "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Å£Å£Âè¶Ô»°.lua",
+      "sha256": "8AEA1D0CC68AD60E7ACB8291EFDF52A3CE59708CBC4F246978EF1FAAD01106F7"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³¤½­Ô´Í·/³¤½­Ô´Í·/npc/emenemy06/emenemy06.lua",
+      "sha256": "C70C9135A5AA8A5DD5F6063CB1329E365559D9C6BB00C41F3ADA964290087809"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³¤½­Ô´Í·/³¤½­Ô´Í·/npc/Â·ÈË_½çÎÞÐ°.lua",
+      "sha256": "1D9ED49C358A64F368342B744E36778381ED73B4280E4D6D95901D3D7C4F6072"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³¤½­Ô´Í·/³¤½­Ô´Í·/npc/Õ½¶·_ÉñÃØÉ±ÊÖ01.lua",
+      "sha256": "4D321DF38D4FDBFF52F80543D5940B69E3A3A9F2B3C159DF05C6B7C7AA27265E"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/µØÍ¼obj/emobj01.lua",
+      "sha256": "209CC85D4F82042033D4475EE930D3D5258EF1CFB80292380E930AF1602EEA88"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/Â·ÈËnpc/Î÷ÄÏ±±Çø-³É¶¼¸®-Â·ÈË14Ñ¦Ð¡ÃÃ¶Ô»°.lua",
+      "sha256": "E1F6F28D20E536524AAAC2B4CA070AC784A9AB9B7E141A4C67DF76C0E4AD9EBB"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/Â·ÈËnpc/Î÷ÄÏ±±Çø-³É¶¼¸®-Â·ÈË16ÐÁÔ±Íâ¶Ô»°.lua",
+      "sha256": "A34F0F47D0EC87099B0BC5BE3E7622F098160A2FED65D32317013859CB80926D"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/Â·ÈËnpc/Î÷ÄÏ±±Çø-³É¶¼¸®-Â·ÈË18ÂôÊñÐåµÄ¶Ô»°.lua",
+      "sha256": "0EBE23DE1FAADD34D4A6009D971AC388DBF869588305FE4AE7086EB5AB35F05F"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/Â·ÈËnpc/Î÷ÄÏ±±Çø-³É¶¼¸®-Â·ÈË22ËïÍñ¶Ô»°.lua",
+      "sha256": "E3A4E089187759D25A28DA8A0DB899777A367D278813A1A58EFCBE6B2F9608CB"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/Â·ÈËnpc/Î÷ÄÏ±±Çø-³É¶¼¸®-Â·ÈË2Ð¤ÆÅÆÅ¶Ô»°.lua",
+      "sha256": "65975166AC0B49D5952A92230731EB46F4528B3E0BD2C04727A0E208939A84D7"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/Ö°ÄÜnpc/Î÷ÄÏ±±Çø-³É¶¼¸®--Ìú½³ÆÌÀÏ°å¶Ô»°.lua",
+      "sha256": "6D01A947506B9D4EE220CE51F50844C66C7428A6D822B75CDD0AFFD0C43EA6AE"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/Ö°ÄÜnpc/Î÷ÄÏ±±Çø-³É¶¼¸®--ÐÅÏàËÂ´ÈÔÆ·¨Ê¦¶Ô»°.lua",
+      "sha256": "E0A6C6EF67343476BCA81E8AA189175EC1737F7AAC178279C897F18F2A8A397C"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/Ö°ÄÜnpc/Î÷ÄÏ±±Çø-³É¶¼¸®--ÔÓ»õµêÀÏ°å¶Ô»°.lua",
+      "sha256": "478A0CD0D38E41565587CD8B9A9BEB006ED6F0A4AE391AA0EAF34D88E2A93B0E"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/Ö°ÄÜnpc/Î÷ÄÏ±±Çø-³É¶¼¸®--ïÚ¾ÖÀÏ°å¶Ô»°.lua",
+      "sha256": "F3E96A9C6E1BA98EB4B9D8E70ABD1CA80489352DBC68AF37CD2BFB8ACB47DB69"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/³É¶¼/ÐÅÏàËÂºóÔºµØµÀ/npc/emenemy05/emenemy05.lua",
+      "sha256": "0A5B74E795A7EF1ED826D0DA15FFF502062DE3E9C881E200A0A7A22545289C8C"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/npc/emenemy01/emenemy01.lua",
+      "sha256": "A3C0D225D21EC906B841713736D782853E626653EB72D3407222288BB2E9680C"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/npc/emenemy03/emenemy03.lua",
+      "sha256": "F2A358D2808C517FC7DC397F684770C02CAADA01E6B5FFE7A51FDDA580D885E4"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/npc/emnpc02/emnpc02.lua",
+      "sha256": "8693ADA04F74F3FB51D53E59BC39B279359D68AE8C9B675434B314DABAF6F95E"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/npc/emnpc03/emnpc03.lua",
+      "sha256": "04498CF7689A222EE6D5301B530700889634DE080FEFA5571C7A47ADDA9688C6"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/npc/emnpc04/emnpc04.lua",
+      "sha256": "A81F02E02916358A4AB56F9B0EA68160FE9DE6868F9CFBD80447A3591B2483DC"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/npc/emnpc05/emnpc05.lua",
+      "sha256": "AC3BB05F02480DC98C28C083012B4203D92199882D42BE98437D8745F1D48E55"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/npc/emnpc06/emnpc06.lua",
+      "sha256": "50FFF1CE203BF704930219B5ADA5C76743803C14EB465C55D5D44F55E0D22606"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/npc/emnpc09/emnpc09.lua",
+      "sha256": "81D802BE6A69F2BB8CE1FBCF4ECBD2DA71534C8582120BAD6AD533D15624D39E"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/npc/emnpc11/emnpc11.lua",
+      "sha256": "47D2F12F6E0E3BEE3F4B10D4C32EC9806B4D0D71792180B1A0D9D9A74F3027E8"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/½²¾­ÌÃ/npc/emnpc08/emnpc08.lua",
+      "sha256": "6B084D29DEF18680D6B5319A2D1B335B1F829679F3D4C5B74D8BF40FFD4C6607"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/ÃÍ»¢¶´Ñ¨ÃÔ¹¬/npc/emenemy02/emenemy02.lua",
+      "sha256": "14BD6E1B5760C6435FB084621214D2DFDAB190CECFEEC799290BB8336775E77D"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/Ç°µî/npc/emnpc07/emnpc07.lua",
+      "sha256": "548E2C1AF8B853BD043804F1590FE107C2CF5162983C6F96546D470B2281158B"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/Õýµî/npc/emnpc01/emnpc01.lua",
+      "sha256": "DA07B0DE6257923FF98F590B41D428EE90886EAAE33446804BC118D9EEF7FC70"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/×óÆ«µî/npc/emnpc10/emnpc10.lua",
+      "sha256": "DCE40190DF9EAE2B3C920D17EA470F126366B0EDFA34AE82E6096989F41FC858"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/µØÍ¼Obj/Å£Æ¤.lua",
+      "sha256": "7C84D741EE6A43FAAEF8BE06834C8DE1E283146F93E7E651A88CEBF177DA8D5A"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/µØÍ¼Obj/Ê÷è¾.lua",
+      "sha256": "738971D84AE6A6E77F142B2B41EA60A81AD36E68363AB3E5F05488D00BF9DCCC"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË1ÎâÀÏµù¶Ô»°.lua",
+      "sha256": "E46CFE7CEE5023E646F5228872EFA52BF56892DA534561E43023BBED468AE2C9"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË3»¢×Ó¶Ô»°.lua",
+      "sha256": "02DBE88E1F7ED7F89C713F8B486F9694E57A8193B6CD317B1C1CD350EE9DB618"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË5»¢×Óµù¶Ô»°.lua",
+      "sha256": "D2256F6A98E90BCFB3AF408C851DC62E519B13C8C273B9BB71713EA5606D4EA5"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË8ÎâºìÃ·¶Ô»°.lua",
+      "sha256": "E7FEBD3B6BA1C6DFEE7D4A66E1E8C59E6589CBB8BAE28770FC56DF19CD0E61DB"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Ö°ÄÜnpc/tmnpc13/tmnpc13.lua",
+      "sha256": "AE5863E5F804D264061FCEB1BD5018430BA44A7E8B0492CA56E43116EF67BA58"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Ö°ÄÜnpc/½­½ò´åÎäÊ¦.lua",
+      "sha256": "694CB143178837A5D9C597000A5E5EBC4FC4E718366040FD42CB055D4B3A49BA"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Ö°ÄÜnpc/Î÷ÄÏ±±Çø--½­½ò´å-Ìú½³¶Ô»°.lua",
+      "sha256": "81BCDEF7EB31C2D5776B8F435A76688F442DAB887125A33CB8118833B22DEAD7"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Ö°ÄÜnpc/Î÷ÄÏ±±Çø--½­½ò´å-Ò©µêÀÏ°å¶Ô»°.lua",
+      "sha256": "E84B4EB64E4CE973304E32A2075284940C400F7CA703D0006A95B242FC906933"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/°×ÔÆ¶´ÃÔ¹¬/npc/tmenemy06_1/tmenemy06_1.lua",
+      "sha256": "221049DB75FC8B7D4F1BA7BDDD15E9D700F07C8DBFFC3EB363B62BE7C405C431"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/°×ÔÆ¶´ÃÔ¹¬/npc/tmenemy06_2/tmenemy06_2.lua",
+      "sha256": "0CA7E54E2DE5AF392B01EE0006A5A41A85DB78D5D374B95FD2EEA52883E8AE02"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/°×ÔÆ¶´ÃÔ¹¬/obj/tmobj02.lua",
+      "sha256": "1F37B4B29531FE7F472D07788E56A874838D3A86370AD4D7A9EB3833C7B16837"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/npc/tmenemy07_1/tmenemy07_1.lua",
+      "sha256": "CBEC509A989A0B255E2A638D6DDC58872229686F9CEA662F134B907DBFE96DC1"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/npc/tmenemy07_10/tmenemy07_10.lua",
+      "sha256": "34917FAB4D7DA66A3DF327EF5E64507E2013521776779FFFEAEB48EFED405907"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/npc/tmenemy07_2/tmenemy07_2.lua",
+      "sha256": "F04C42EDC2E1B1BDD6C55F8F265CCE7F012CD254BC91E993BB7478A930B535AE"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/npc/tmenemy07_3/tmenemy07_3.lua",
+      "sha256": "3F0F4E3B55A1910903C67EE6CCB7FD4CA68332683295D9C35803F2875BB28CDA"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/npc/tmenemy07_4/tmenemy07_4.lua",
+      "sha256": "A9E2836AAD88AA5B968504977486C3E4024657EFC4541A2C0C919F1B607525F7"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/npc/tmenemy07_5/tmenemy07_5.lua",
+      "sha256": "85D4F4F2E697536B36814F64A40467F55D5BD31200D4147A5A8E85B0CAC60757"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/npc/tmenemy07_6/tmenemy07_6.lua",
+      "sha256": "CE5009EFCEDCBACE149C7D898E140DF0F066BF5731B806F16A973CE11B2E520B"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/npc/tmenemy07_7/tmenemy07_7.lua",
+      "sha256": "D1093F6A025ADC0F8A117C45419FDC1C39A26EAC42B56326E65A0BD13DE631D1"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/npc/tmenemy07_8/tmenemy07_8.lua",
+      "sha256": "65BAB53CDBA6720C5AE7AE04975FAFF0EB6EBDD9EBC8307DCF4106F4C84B6249"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/npc/tmenemy07_9/tmenemy07_9.lua",
+      "sha256": "96C487BA1A46D8425F8022B1BFE4FAD4AF0E439A8EB00F45D1607B15D1E4C707"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/npc/tmnpc11/tmnpc11.lua",
+      "sha256": "8C0766521BC1B7FACCC2D8BCC7AB9896D18D2DA0D24D64D2E28940A04B0FC938"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/ÉñÏÉ¶´ÃÔ¹¬/npc/emnpc12/emnpc12.lua",
+      "sha256": "9ED679CDF8BB4F23245AD56E234C4DDE6E281550AF2E1AF030D95E1E910E1129"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/ÉñÏÉ¶´ÃÔ¹¬/npc/Õ½¶·_Ò¹²æ.lua",
+      "sha256": "DFADBBB65BA8C6F977A3B3C21B0976E20C633A97A75E2DCF84D72108BF1E86B9"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/ÏìË®¶´ÃÔ¹¬/npc/tmenemy08_1/tmenemy08_1.lua",
+      "sha256": "D7BE404650D1A2FBD43E0F1FB6249A9F9AC08CC07A187C3BFDC501FD99BB2F8B"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/ÏìË®¶´ÃÔ¹¬/npc/tmenemy08_2/tmenemy08_2.lua",
+      "sha256": "AF11D57395EACE0425177572C6C5702A37D6FD1587DF4D843776B94837745F1F"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/Çà³ÇÉ½/ÏìË®¶´ÃÔ¹¬/npc/tmenemy08_3/tmenemy08_3.lua",
+      "sha256": "0E6381C5293B2D2F5BDACD01486E0F72874BF509E3481F01847932956D8C908D"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/°µÆ÷·¿/npc/tmnpc12/tmnpc12.lua",
+      "sha256": "3D421D7B689991985354D110A10892D4A0C345BDE3CC24ECD6E39695FDB9D50F"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/»á¿Í´óÌü/npc/tmnpc07/tmnpc07.lua",
+      "sha256": "5767885ACECFE90EEEE2F71EA0F4442E9F0B674D955558F1CA60EB7485B190AA"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/»ðÆ÷·¿/npc/tmnpc09/tmnpc09.lua",
+      "sha256": "C372F8C930384E96AA0F40DE2EE2A41B1D0EC4ADEDE1075205FC8D20E8F4112B"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/¼À×æÌü/npc/tmnpc08/tmnpc08.lua",
+      "sha256": "AF1014C104745391F8C6C9D3C482EF54E2297DFFADD6B32FB5D95EFEA0464936"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/npc/tmenemy01/tmenemy01.lua",
+      "sha256": "75C53FE947989993EA164118F3983FB80866C36469D9C4A4A2656261A49B45F9"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/npc/tmenemy04_1/tmenemy04_1.lua",
+      "sha256": "9CE5EE00FE2940C181E8858DB394A8E72F90F281C796D8A4B7571CB19AD98D61"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/npc/tmenemy04_2/tmenemy04_2.lua",
+      "sha256": "B27FC723E149A079DB718FB1894EF06F642A242B6AAAD6A402FD2E2B932C9B96"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/npc/tmenemy04_3/tmenemy04_3.lua",
+      "sha256": "DD4A1A44BEB19B44E502C859110653B09D798767DC02451253382AC2187982EB"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/npc/tmenemy04_4/tmenemy04_4.lua",
+      "sha256": "428756639AF4E4C85B645F6D728B7CCFBC8CEA6BFA8D1A5639C6613D422F1A67"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/npc/tmenemy05/tmenemy05.lua",
+      "sha256": "4F33D5840D1DB0884E52B47B2826389095772B243EE361EE4B9447848A173CCE"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/npc/tmnpc01/tmnpc01.lua",
+      "sha256": "09A873114363D8CEF1628F1CB9D997AB7183AA959BFE44013D82C99A341E0B1F"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/npc/tmnpc02/tmnpc02.lua",
+      "sha256": "38809726C1484CE4C61CC944B001397D7FBEA7B605B16158F450F7E2D7968C8B"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/npc/tmnpc03/tmnpc03.lua",
+      "sha256": "304B395A28D3CCE653C1FB582D74CE0D657836ACA2876DAACDE0AEAF3EBA5E1E"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/npc/tmnpc04/tmnpc04.lua",
+      "sha256": "65810DDD433267401D150CE152BD391F4534F9380031507F08B29AFF2149683A"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/obj/tmobj01.lua",
+      "sha256": "B97FB029F6C10C11AB050AA4690A588BAD8360CB08307D4FCC21D0B8830644B8"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/Îä¹¦·¿/npc/tmnpc05/tmnpc05.lua",
+      "sha256": "D113CDE76579C61536B6B38D8FABA6F3C5B0EE70A1564F21FC8D78914EEE0ABD"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/Ò½Ò©·¿/npc/tmnpc10/tmnpc10.lua",
+      "sha256": "5BEBCD3F5874A4DFBBA7090CD53881A087DF65C56F0ED04B91190E377524E337"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÒéÊÂ´óÌü/npc/tmnpc06/tmnpc06.lua",
+      "sha256": "CB7D5C26DFB1AFDBC6E1E98D1F1CB91FCBA921317222A789F43816337BA08FBC"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/Õ½¶·¼À×æÌü/npc/Õ½¶·_ÌÆ²»È¾.lua",
+      "sha256": "59853E6E3606AA644D8CA396446C0F8A8F4A36400BDA50F41A27982166ED47AB"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÖñË¿¶´¶þ²ã/npc/tmenemy09_2/tmenemy09_2.lua",
+      "sha256": "582BF706AF6C52B551B23E013ECD2D518166A8F4E8BEB81AE51DDC4E00F5B6A1"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÖñË¿¶´¶þ²ã/trap/ÖñË¿¶´¶þ²ãtoÖñË¿¶´Èý²ã.lua",
+      "sha256": "A530B1EBA71F2F03141425837D2B7A908FB2386353B7993668DDB979E713D72A"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÖñË¿¶´Èý²ã/obj/tmobj03.lua",
+      "sha256": "F3760731FBFED3F18C134770F0D672C3AC2CF005D0596F3B9E8E070C603CAAF6"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÖñË¿¶´Èý²ã/obj/tmobj04.lua",
+      "sha256": "035E0B842A68E5C74F85CAB99AFA8181C9E53AFE31E29D1356C443A651AB339C"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÖñË¿¶´Ò»²ã/npc/tmenemy09_1/tmenemy09_1.lua",
+      "sha256": "753656314E20F7C7CE9D8A060664EF934D496782048A129E495A661B3F02E76F"
+    },
+    {
+      "path": "script/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÖñË¿¶´Ò»²ã/trap/ÖñË¿¶´Ò»²ãtoÖñË¿¶´¶þ²ã.lua",
+      "sha256": "0D28ADA7BAA31E011830CF5CCD6FCAC4C779D3C46596E69843AA0A7D2A930684"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/°Ù»¨Ìü/npc/Â·ÈË_ºÎÄºÑ©.lua",
+      "sha256": "BC0A42E30B088BC1DDE7542E56C43A5204C2D8ECF84859E21280D73A53C0D41F"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_´ºÏãÆÅÆÅ.lua",
+      "sha256": "E128EE84B2A255F7B5F6E21FC186DABCAB88794A7D7E7CB12254DDA023D13B57"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_´äÑÌÃÅµÜ×Ó01.lua",
+      "sha256": "F2E32B66362EC8DEB75BDCE5D5EE612A871998E43D125280326B905F0B8C6498"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_´äÑÌÃÅµÜ×Ó02.lua",
+      "sha256": "C1F0B7E3311537477DB7E3CAD287B85D925DF591B942005B7725B0B988ADCF55"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_ÛªÇïË®.lua",
+      "sha256": "76F6605C162460CF5BB14ACC812731B6945D35D266211BAA3537468B7497B242"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Õ½¶·_cyl10_ºìºü.lua",
+      "sha256": "BB367409A0B64B42E58E9C4BB1C94F7CE17169E7DE4F6107C1F6237E71E32D1C"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Õ½¶·_cylen_´äÑÌÃÅµÜ×Ó.lua",
+      "sha256": "29A843A224DDB44CEF361E6E5C241CCA27ACAB996BAC602813B65916D10497B6"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/obj/¼ñÊ°_cyl20_´óÂüÍÓÂÞ»¨.lua",
+      "sha256": "650F1B8783C5A2DEB7BB1FA0A0FDB66BE947162F2A83FEB79303D7F88786432A"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/½ûµØÃÔ¹¬/npc/Â·ÈË_cyl60_ÎÞÃûÀÏÕß.lua",
+      "sha256": "FFA755897835E264E2FDE0EBFCC80719E7092AF7E857A53E8ADB7D8D9B582F0A"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/½ûµØÃÔ¹¬/npc/Õ½¶·_cyl60_²Ý¿Ü.lua",
+      "sha256": "041E27B7862B0C0B85741D9408B54DADB41EA240CAD501B666202313DFA190AB"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/ÊØÓñÌü/npc/cy20_ontimer.lua",
+      "sha256": "2C3C07C95A2768FB8BA6788739BC81116A5DDCC9F741F4122DB66B13BE7D5876"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/ÊØÓñÌü/npc/Â·ÈË_æÌÏþÙ».lua",
+      "sha256": "DD0ECD903161C42517F59C5AD1A42D1684C69DDEF2A657BA5CC76DD6E3B9160F"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/Ö÷·¿/npc/Â·ÈË_Òüº¬ÑÌ.lua",
+      "sha256": "CF53BB6DD4AD27B1D313F04527832F2E949AD56E5DDB6A4F6578312799753314"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/npc/Â·ÈË_³çÊ¥ËÂÐéÔ²·½ÕÉ.lua",
+      "sha256": "D33114916A5521452EE3501CBD119C1F3D727173DFB30B7D96EE7D7C68991D96"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/npc/Â·ÈË_´¬¼Ò.lua",
+      "sha256": "325CE1A2BC132F02346A7494BA75A5D05963F03CA77DB931B3070ECDE5C0D974"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/npc/Â·ÈË_¶Î»¨Å©.lua",
+      "sha256": "4D1ED3893AA2C011E3DAEAC94CAEE8545A752CDEBBBBF37A1FCBF02D0F1CF189"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/npc/Â·ÈË_¶ÎË¼³É.lua",
+      "sha256": "08CBF0C5B437E48D779F6AB8AD58CE96724DAD928518A2536E65BC71BF7B09FF"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/obj/¼ñÊ°_cyl30_±ÌÉÑ·ïµû.lua",
+      "sha256": "830C4EB86FB7B78D3E3112F271694BD947B857F0C62CE53DFC6A8917C4272CFA"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/obj/¼ñÊ°_cyl30_ºìòÇò¾.lua",
+      "sha256": "7565BEF200B897D7DE97B45C11548585F4619C042B2275A0ED7117816EB57573"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí½Ö¾°/npc/Õ½¶·_ÉñÃØÈË.lua",
+      "sha256": "510FFAF295F2B573286E8198C9392EDC077E34C8B1C30711E273E3A41CB008D7"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/¶ñ°Ô¼ÒµØµÀ/npc/Õ½¶·_cyl40_¶ñ°Ô´òÊÖ.lua",
+      "sha256": "FB89699E796F357D6AB70C6F5FF9D2DA71F2FB7F627DD7B2AE3D5DFA344B978A"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/Ç§Ñ°Ëþ¶þ²ã/npc/Õ½¶·_cyl50_µÁ±¦Ôô02.lua",
+      "sha256": "257B2FDDE13E899629E02E6E4E9850C7DF43EA8BCAB9E0B0CB6CC8B79A5D1D55"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/Ç§Ñ°ËþÈý²ã/npc/Õ½¶·_cyl50_µÁ±¦Ôô03.lua",
+      "sha256": "7B527D3A5CB61D4C0D4992E7F63F075C80EE703702CAE676168B75199BE8EDDB"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/Ç§Ñ°ËþÒ»²ã/npc/Õ½¶·_cyl50_µÁ±¦Ôô01.lua",
+      "sha256": "9090620B7050C7A1D0BFEFAD966E02B8DBA457953DF6BF5C84CBD49125D3907B"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/µã²ÔÉ½/µã²ÔÉ½¶´¶þ²ã/npc/Õ½¶·_cyl40_¶ñ°Ô»¤Ôº.lua",
+      "sha256": "2B9F013D60FF6463069E880C329EB6028FD0AD19FD776B0D6573E7A0D91A4D83"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/µã²ÔÉ½/µã²ÔÉ½¶´Èý²ã/npc/Õ½¶·_cyl40_¶ñ°Ô´òÊÖ.lua",
+      "sha256": "CA40E492652EC1BBD76F2DE7762662053C4D261C0AF3E3A016169C85D7F88D95"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/µã²ÔÉ½/µã²ÔÉ½¶´Èý²ã/obj/µØÍ¼_cyl40_»ú¹Ø.lua",
+      "sha256": "CD51AA7A965B1529FD871C58B89CA9803332D1E464685D5FD29A628425D9A0C2"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/µã²ÔÉ½/µã²ÔÉ½¶´Ò»²ã/npc/Õ½¶·_cyl40_¶ñ°Ô±£ïÚ.lua",
+      "sha256": "83966C4B0214071556D663BBB9392967A83FF78932E83C1F313291B9A4372773"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/µã²ÔÉ½/ÍÁ·ËÃÔ¹¬/npc/Õ½¶·_cyl30_ÍÁ·Ë.lua",
+      "sha256": "9AEC60B041AF9FEAB37F7430AD90780FC9BD91E3966DA61F1868CDB585FCD506"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Âê&°¢È«.lua",
+      "sha256": "321757A84BEBF2683AEBCC219EA5840FB13DDC8FAD1D90F22003886D89B96204"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Çí.lua",
+      "sha256": "BC6959042F488F080A3193F1A66C87FEA22CC8613820A46A60E460F051ABDC58"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_ÁøÒ¶¶ù.lua",
+      "sha256": "D795D9444280E300FEDAB53AC2DC3086AD9CE82129A05A6C63378D87A16CC194"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_ÉòÒ¯.lua",
+      "sha256": "FB14A19333B079488E0549CFC1B497F37176DF70DCD07A6DBDE1ED5EF0BEAF43"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Õ½¶·_ÁéÃ¨.lua",
+      "sha256": "A55EA80F26FE3466AB0DA57C8EA53954D8FA026F9773A05357B65D4087AE3AD6"
+    },
+    {
+      "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Ö°ÄÜ_ÎäÊ¦.lua",
+      "sha256": "B44AB710F34D9E3DA5667263A147C2E9A37393CC8FB89CFF0A220330FB988638"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/npc/Õ½¶·_sll20_ÂùÈË1.lua",
+      "sha256": "65957967E016962C445C834F84BF9701E9974EA2EA68D6D93C06EB03D09D85B4"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/npc/Õ½¶·_sll20_ÂùÈË2.lua",
+      "sha256": "ED111CC1C6B6CC03C147CC3861CAD71ACB42113A3CC28857BF6CF92D5FA93C4D"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/npc/Õ½¶·_sll20_ÂùÈË3.lua",
+      "sha256": "D4ABE0CC91F2F215E46D2ABE1F158BF0CB1F4C927EA8D5812ABD03F2FD0BEFD2"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/npc/Õ½¶·_sll20_ÂùÈË4.lua",
+      "sha256": "5ADBD99DEF99D9716008C07872AD00ED4FD0AE7B8ED98BD814B18C6C7EDD3DA4"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/npc/Õ½¶·_sll20_ÂùÈË5.lua",
+      "sha256": "5D06C12DC7ABECF9BC5522F78BACE2C8816CF59334FCBAC2C548F62C9FF756F7"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/trap/·üÅ£É½Î÷1toÌìÐÄ¶´1.lua",
+      "sha256": "B031FC211E28E8208C1D83E96F2667CD0DE2D7E09CA1BD856AD713E99D288EC3"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/trap/·üÅ£É½Î÷2toÌìÐÄ¶´2.lua",
+      "sha256": "E210A1588549A1E29008EB73EEEF924AA5C59E20AB5BFB9787C931EE0AE5A8C0"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/trap/·üÅ£É½Î÷3toÌìÐÄ¶´3.lua",
+      "sha256": "8C855AC7D28B3BC2C2BD42EC4D0E3CF020E59ED3EBD2AAB12C3FE6E3C061350F"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/·üÅ£É½/ÌìÐÄ¶´ÃÔ¹¬/npc/wdenemy05/wdenemy05.lua",
+      "sha256": "33DA6030AFA5D588AA467F053CEBE9D749E525DB1495D4CBA592F27A8D1C81DB"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/²Ø¾­¸ó/npc/Â·ÈË_Ðþ´È.lua",
+      "sha256": "4A57B1A1139148DDB06F1F6E1533CF64A85ED0A978ECD718CCD3D7393989FE9E"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/´ïÄ¦ÌÃ/npc/Â·ÈË_Ðþ±¯.lua",
+      "sha256": "EFF51A01730CFF503B13BD5AA5EE925CD141EE0FD05836EC6CAAA299BC7B8054"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/·½ÕÉìøÊÒ/npc/Â·ÈË_·½ÕÉÐþÒò.lua",
+      "sha256": "DE8C4F18768050605D932955C2B2E3D80867984B3E238E83D96CBC43174C92AF"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÂÞººÌÃ/npc/Â·ÈË_ÐþÄÑ.lua",
+      "sha256": "8C33EE7430A5A1EAFDD926B5D9D03F261FEBE3732C2ECEAF08FC04F062D76D30"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/Ä¾ÈËÏï/npc/Õ½¶·_sll10_µÐÈË01.lua",
+      "sha256": "C2C3B778D8B591E6CFDF98A956872DE1FCA3C29CE933E084143AE98496813FF8"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÃÜÊÒ/npc/Õ½¶·_sll40_¹ÖÎï01.lua",
+      "sha256": "77108DCC4EB91761F41F6E9D1EA6B85274FDB843A3DFA5BF6C83FEEACD89BA2C"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÃÜÊÒ/obj/µØÍ¼_sll40_Ð¡ÃÅµÄ¶Ô»°.lua",
+      "sha256": "6037CF6FCE06D93C682EBFE5687B2E314A9810AE9EF3C18C165166FD75022D57"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÅÉ/npc/Â·ÈË_³ÎÐÄ.lua",
+      "sha256": "DE139184A782FC34D583A9D8F1A1B3F7EE446203F2D630BB66F134D710DFA0CF"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÅÉ/npc/Â·ÈË_Ðþ¾õ.lua",
+      "sha256": "02D9DE1B66C7DB7D4154D8070B2154E68CC48A2B055881B84C0571ED051F64A4"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÅÉ/npc/Â·ÈË_Öª¿ÍÉ®.lua",
+      "sha256": "F2154377A0B7380560DC0F31EF4D39EA5CEEB6CDB340E842900AD0462312EB2E"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÅÉ/npc/Õ½¶·_sll30_ËþÁÖµÁÔô01.lua",
+      "sha256": "63F130D47734C55113F6B5D16A5EC1902C1B832501973525C46042D017977774"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÅÉ/obj/µØÍ¼_sll50_Ê¯Í·1.lua",
+      "sha256": "FA62CED384EF6D2A34B1F43E95902E6D531BD0615B4FF5ED807ED9E2DDA41A39"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÅÉ/trap/ÉÙÁÖÅÉtoÉÙÁÖÃÜÊÒ.lua",
+      "sha256": "69DC26BCA7AD77E9C73C126085F5F1055417C2C82525C13A80C310D153AC3F96"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/Ò»°ÙÁã°ËÂÞººÕó/npc/Õ½¶·_sll60_01.lua",
+      "sha256": "0EEA284A34A19059045E865B2D5079D2DD1DEB27CE2D869E2EEC7DA31502A762"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/npc/trenemy02_1/trenemy02_1.lua",
+      "sha256": "B829F66344E62D2CD714FB553F0678CD305E0EFDD4860A290EB24420A81C66C6"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/npc/trenemy02_2/trenemy02_2.lua",
+      "sha256": "D5EFF8787BBED58F2A497CC0CA2F9C0AC72F1BD9DC34EAC60239AACAEB2E68C5"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/npc/trenemy02_3/trenemy02_3.lua",
+      "sha256": "AAF1CB35F9E5D1E70E9D4670B4BC6D60B225A8B2DE65865C0042360ADE1B116B"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/npc/trenemy02_4/trenemy02_4.lua",
+      "sha256": "7C79901CF6E6AF2E10FFFBF20E9B8587923D288F3AA5193BEB4EB04C555AC48F"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/npc/trenemy02_5/trenemy02_5.lua",
+      "sha256": "70AAA38018389056A95340AACC702D261957CB394426A2BFC7601F6411F216F3"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/npc/trenemy02_6/trenemy02_6.lua",
+      "sha256": "EE459A032D5F579E09C8EE0F8D9C26C3BA327D02A5D9D8648CAC2F1EEB888AE6"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/npc/trenemy02_7/trenemy02_7.lua",
+      "sha256": "FA7E49B2F03CF5F6542774B3C89D274607579056EDF59D8CB1F342D5979A291B"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´1/npc/trenemy06_1/trenemy06_1.lua",
+      "sha256": "7AB98C94A4A5AE71A736D1F86A4D5F8F6DCE4F7B232C791E93689378B9129756"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´1/npc/trenemy06_2/trenemy06_2.lua",
+      "sha256": "7B2FD43DB01418CEF902D863512417A1637FE5DCFB5DB8992BBA7A0D92E6E1C8"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´1/npc/trenemy06_3/trenemy06_3.lua",
+      "sha256": "1AE6167A37EAA2EB6DD298BE08D793030B03B9FC82707AA0C46C56136D468A0F"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´1/npc/trenemy06_4/trenemy06_4.lua",
+      "sha256": "C2A7B565E36B10741F8AFCDF1BE19832C32603F6EB55B3274C4B49B39764E2E3"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´1/trap/ÌìÈÌ½ÌÊ¥¶´1toÌìÈÌ½ÌÊ¥¶´2.lua",
+      "sha256": "481D47C748B90CA4B856A6F74CA3F78FC833C9CFC65D777287AC9A5960590A11"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´2/npc/trenemy06_5/trenemy06_5.lua",
+      "sha256": "1127D30F0BF397402EDF33941879CF49F84396E50AF3C47BBA47BFBDA4104852"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´2/obj/trobj04.lua",
+      "sha256": "AE69C97190B391F36C0F6083C953B5D0277893CF29C95A1D799BC300055EF260"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÄÚ3/npc/trnpc02/trnpc02.lua",
+      "sha256": "A1A312FD60C37B0DF94EBB8D0E275CF5D9D02B8B7166EBDE0B1D8F63FD8086D1"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÄÚ3/npc/trnpc05/trnpc05.lua",
+      "sha256": "0E8FFC811AFA455F2F0968A7123C133312EB82C451758A5F92D829D45CCE63C1"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÄÚ3/npc/trnpc07/trnpc07.lua",
+      "sha256": "0CB8911AB40D4D214D79ED7F646DA6161E15F105FD525A64B8C7B5FB78819433"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÄÚ3/npc/trnpc08/trnpc08.lua",
+      "sha256": "41263FAACABF6E4089641525DFDAD702C23A2538BFCBC9111BB8330B4FB2E4BB"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÄÚ3/npc/trnpc09/trnpc09.lua",
+      "sha256": "0B626A65A8E847BB2F209CC61464FD292C7E744457000BCBD9FE325CB2E9054A"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÄÚ3/trap/ÌìÈÌ½ÌÊÒÄÚ3toÌìÈÌ½ÌÊ¥¶´1.lua",
+      "sha256": "F44A2B9EE3D61C9776C27837484FF298667D4C94ED6FEEFF1DBA4F2979FBA512"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÍâ/npc/trnpc01/trnpc01.lua",
+      "sha256": "EEE56CE5D3526FAC0B743C500F6A8BB257DD9E757D5E0377B190F1165634C664"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÍâ/npc/trnpc03/trnpc03.lua",
+      "sha256": "0769E773644F967C17EFD0F873F1D3B61AEEB5BC1CB6332C9D1A8196C50B4B06"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÍâ/npc/trnpc04/trnpc04.lua",
+      "sha256": "195C9F528D4CE4DBF0C2FF6BA32C144CD49F3E726D50D601DD054631F27625CC"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÍâ/obj/trobj05/trobj05.lua",
+      "sha256": "24C90D0C17DE9B476927D77ED7856B072B82BE0716E62A0E45C185D31976384F"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÍâ/obj/trobj06/trobj06.lua",
+      "sha256": "2FF931B06A711F0B013A87CE64A1517ABD89DE64EEDDB042212B7D14ECB6BDF8"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_¾ÆµêÀÏ°å¶Ô»°.lua",
+      "sha256": "9AD61E09723F8DA947EB1E143A87900AAC914EDA17CC564E97746793DB3EFEC5"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÀÏÖì¶Ô»°.lua",
+      "sha256": "7E92F1EF6B19EF00C22C7C48C271E1542980B9DDAA521C00DAF03BA5C4579A5D"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÆòØ¤¶Ô»°.lua",
+      "sha256": "36A53EE2BCFE5759822B99B92497D769DC6F050BEAC010BEDBD944C66122D08B"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ë«Ë«¶Ô»°.lua",
+      "sha256": "2EFB9E42CFF3363967B756B355CDBE5A5655DE5354526438F2C887EABE244867"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ð¡ÐÜ¶Ô»°.lua",
+      "sha256": "1FE467E88FDB3B91EC0EFBD1C0BDD3347A8DA382E41486D51420BB9308D59335"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ó¯Ó¯¶Ô»°.lua",
+      "sha256": "4623DE042ED1FF69F61B740599B067EA3FB7BBEE84E903319891B20A840C213E"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÕÅ´óÔª¶Ô»°.lua",
+      "sha256": "FB831968FC545D553CF9A0E5FACDB7D3D34BCE7A37D1322CDFC2883E145699C4"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÖìÉ©¶Ô»°.lua",
+      "sha256": "738D68B14E2ACBAF1EE00BB342BEFC42AC29F4A3425FE54520CE50AC60F7C5D6"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬1/npc/trenemy05_1/trenemy05_1.lua",
+      "sha256": "BF285A63390267A18688F14E218888143559BE3A915936A874FFB9CE0D0AB4AB"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬1/obj/trobj01.lua",
+      "sha256": "FCA560BB798D844C9A8F57D967511111CD91C27E56D4ED619F3E6F8B5EFF64D5"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬1/trap/ÌúËþÃÔ¹¬1toÌúËþÃÔ¹¬2.lua",
+      "sha256": "9B712D34E184C5F15C1B89C7B57004A12B628790B59695933FC5BBC8B11F2AF3"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬2/npc/trenemy05_2/trenemy05_2.lua",
+      "sha256": "9C3A228D95AC20F922DFD4752098EED5C74E64A0D08F0237111434F52AE01EA3"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬2/obj/trobj02.lua",
+      "sha256": "77F394F7FDC8DBC63CB45172819C579A65815D991A7A83161F39B6A1C09FCC47"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬2/trap/ÌúËþÃÔ¹¬2toÌúËþÃÔ¹¬3.lua",
+      "sha256": "1DBC6C6E5971908BCFB96D202947002D1576685A9E9D1C12AE71A10E9515BED9"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬3/npc/trenemy05_3/trenemy05_3.lua",
+      "sha256": "DB1B1BB81286801066723598E17CCAAEA6A0550DA9191B404D2064FFB21B9CA5"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬3/obj/trobj03.lua",
+      "sha256": "A288712E0F768E0BE87ADC0AFA895A1AC7B07456592D4B7AD85F4D45310CA6A2"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_³ÇÃÅÎÀ±ø4¶Ô»°.lua",
+      "sha256": "27891767A78869D960C101CE71352D0F3E53426DF1AE4D16B6FBFFEA6EABACEB"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_¶ÄÍ½1¶Ô»°.lua",
+      "sha256": "6A4D63D499EC4BC8B109CAE8CF6336811BFA6DD403649DDF2B2112049FA7571B"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_¾ÆÂ¥ÀÏ°å¶Ô»°.lua",
+      "sha256": "24253BB411621872B2114E827CCF5E5CF097AAA237E43C3057CBB35044FD36F3"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_Â·ÈË12ËïÐã²Å¶Ô»°.lua",
+      "sha256": "9A04B74273AAFDBFAEC94AF6B486F9905A12B2FA7D3DD19A344198CE408846D4"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_Â·ÈË13ÕÅ¹Ñ¸¾¶Ô»°.lua",
+      "sha256": "4311843F908CD3E763F4762CDEEE6EF3555DA23CC6D2B1DE830B825C70EDC215"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_Â·ÈË14¶¬Ã·¶Ô»°.lua",
+      "sha256": "006E4BDC25993E727E6A290F8AD780529C1D26F4FD2C65E7D07895F702F39B7E"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_Â·ÈË15ÁõÔ±Íâ¶Ô»°.lua",
+      "sha256": "788B4D3619FF4265A682FE31702BFEB814FDDB03A9696E9278498753BAF3B0D0"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_Â·ÈË16ÆòØ¤¶Ô»°.lua",
+      "sha256": "946969E768DF8AD4F491D6DE7868488FD804BA321057E1BD6E4F83AD087A8FA1"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_Â·ÈË3Ð¡º£¶Ô»°.lua",
+      "sha256": "8F0D9FF27F3B6A04D7027798AC1FDD6250742F73EBAB29B4A30C63E6A92964B7"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_Â·ÈË6°×¹«×Ó¶Ô»°.lua",
+      "sha256": "919E6E8B40EA2701B626950CD26198B41E7D9BBDA9905FF0ECF3CF271E0A28CE"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_Â·ÈË_½ð¹úÎäÊ¿.lua",
+      "sha256": "AA08C3DD971945136D27F17CCA3221E05730066E4504424553516ED25F496EBA"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_Â·ÈË_ÐÁÆú¼².lua",
+      "sha256": "C403E83F8B77B6219E383A6DFC8083BFD5CBC49DBDC00BD55DE44F9DE790B25F"
+    },
+    {
+      "path": "script/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/npc/ãê¾©_Ìú½³1¶Ô»°.lua",
+      "sha256": "DC9A9BE8BF40EEF9DFE0B2680155AD75CADFC8710D04962073295C550D14F534"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ºÏÒ©¼ÇÊ±Æ÷.lua",
+      "sha256": "E7B48899F5E18CC45C926410FC32AA15C8C3BC96406CEAA2FA2D7F97778DD5B2"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_»¨»¨¶Ô»°.lua",
+      "sha256": "270FF641DD1905348B2EC4CE07BAEB44AA1A48BBDED38464A31C3F0763B7BE28"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ÁÔÈË¶Ô»°.lua",
+      "sha256": "DA86055CAB82211E1ADA4442FFB4C683F41609EA62A9DDE5B43961D07DFDA0A3"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+      "sha256": "AD44F600A9FFCE6E7315AD0DEDFD72A26B3AF0873426E317510E22CE8B901879"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕÖÒ¶Ô»°.lua",
+      "sha256": "D13D5A7DE3F90285EFB643C3762C3E26E76425D012CC5FA945B129B74B2A779B"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ð¡À¼¶Ô»°.lua",
+      "sha256": "0C381E05E8D7CF92667456B9A508204392A219BAB1A4CF74B5C403A7C1B0E08F"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ð¡Áú¶Ô»°.lua",
+      "sha256": "8B4E0F6582ADF7F53EC02A0239BF07B38EBE5BBF70113D77CC2B916E881C8770"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ÐÐ½ÅÉÌÈË¶Ô»°.lua",
+      "sha256": "3EDD419F2E0D27B2CC0E44EE232050E4A37F9BE5017A2482C38BBE9E36AC1060"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ò©µêÀÏ°å¶Ô»°.lua",
+      "sha256": "8BEC15C3A3365E0A71BAB67266818A44A25209C73E996D4B5D79C11433B5E125"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/npc/wdenemy03/wdenemy03.lua",
+      "sha256": "F27831B6E2815B154C4F9B01C25680A1F606640559FFC6A15B8D572A1CE0BEF4"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/obj/wdobj04.lua",
+      "sha256": "C65DA3A5F438557724BC13AF4B9246E755CC6B9A996C4ABFF784382E9C5A3DD4"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/obj/wdobj05.lua",
+      "sha256": "FD55922BA32529F7D9A49D80AD9B98243E2D59796B0F169924AF52F5785D3017"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/obj/wdobj06.lua",
+      "sha256": "86FA4BFFDBB10B3B784C21F80D38D6E3B3093D13E84029E8CE81756B8E36AA21"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/obj/wdobj07.lua",
+      "sha256": "A082700E55A68B6C716F182F2638055884DC5843F1DD95DAA5B8759973C65DB7"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/obj/wdobj08.lua",
+      "sha256": "C14571622E5AC765D158AAC009E5DB88BE3CAE5AB8DC286E7DA9E8EED8567654"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/npc/wdenemy04_1/wdenemy04_1.lua",
+      "sha256": "4377A2A707C241A440D26B7756F98762D0E3508506213C9C3B1A23BAD71D51DF"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/npc/wdenemy04_2/wdenemy04_2.lua",
+      "sha256": "027179E1F60365A9BB5EADC8FFCEAB88D38D453387A06960711FC3096E598AA3"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/npc/wdenemy04_3/wdenemy04_3.lua",
+      "sha256": "6C8D78AF3F7AE10C4929AE602161484E27B099BC3C6D52A04B0563CE14F70A02"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/npc/wdenemy04_4/wdenemy04_4.lua",
+      "sha256": "2A075DA524307C3D62305BF85F0B2CBE117922D97E1AD6738D5AA4809D825105"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/npc/wdenemy04_5/wdenemy04_5.lua",
+      "sha256": "D6842EEFDDB1F35074F242D147ED1A44406FA7B74B5AF858DDE7BA4338BDC8AA"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/npc/wdenemy04_6/wdenemy04_6.lua",
+      "sha256": "8DEFB2F40EF43D45C39B282E4E95B5B174A959DB4FAF446374C57760C0714AE1"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/npc/wdnpc07/wdnpc07.lua",
+      "sha256": "13AA1724D54EC2E79AC9AB1B3F452EB33F8A679DC9173C1747543FA1DA8AE52D"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/·üÅ£É½/ÖÜÔÆÈª¾ÓËù/npc/Õ½¶·_À×¾ö.lua",
+      "sha256": "14DD973B166E159BD763CF808061402B855DC89BD3368090EC9E68D1B7D2A3E0"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Êñ¸ÔÉ½/Êñ¸ÔÉ½/npc/Õ½¶·_gbl30_½ð±ø.lua",
+      "sha256": "62B4CFE7B9820C6F3E4D0889BD03B30B3FA600F8AAF23EDDB4E59F77AB950A60"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/¸¸Ä¸µî/npc/wdnpc04/wdnpc04.lua",
+      "sha256": "B26A184623F113B21F07914FBB1386D094E235AC1D0B6D2D99A5437C81A141E0"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/»ðÀÇ¶´ÃÔ¹¬/npc/wdenemy02_1/wdenemy02_1.lua",
+      "sha256": "0AD8CC31301CBB2BA4966E3115EAA4364714CFABAD42384C909C3359017FDC45"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/»ðÀÇ¶´ÃÔ¹¬/npc/wdenemy02_2/wdenemy02_2.lua",
+      "sha256": "6D11E8749E2F6BABA2DCD96A0D0AC1102D10947EDF5856B04830AD1BE050056E"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/¾®µ×ÃÔ¹¬/npc/wdenemy01/wdenemy01.lua",
+      "sha256": "0CE9FC2CDF2618B4EE54F4DA90AF581287C3B0F728C2892977C4D338A4C1F589"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Áú»¢µî/npc/wdnpc08/wdnpc08.lua",
+      "sha256": "08708865EEA6F4B89559B7D004EAE4492BCCF61CE7BB61A7D00CE47383F6661F"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Ê®·½µî/npc/wd_ontime.lua",
+      "sha256": "D2C4D175FC07D7492BF0E2A804305785B30B443E0FEC0CA25833DD84B2ED2E4B"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Ê®·½µî/npc/wdnpc05/wdnpc05.lua",
+      "sha256": "0F77E845691D05557B9CC2A00927691E4EB6119245223F62F622A24AA8B5FFF3"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc01/wdnpc01.lua",
+      "sha256": "2254E1727F4E116A858835CFDE7C3E2C2BC8C15A007EE96A864BDD6B131303BB"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc03/wdnpc03.lua",
+      "sha256": "F7E8B88D5E94B227E21A3F169729C4E8A48DC9EF9A08AA9222037B0AD91DF249"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc06/wdnpc06.lua",
+      "sha256": "4AA8EEF14A30FCF6F2B053A54C6C6502C5ABD9919A4AB3D1C22992FDAA485869"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/Â·ÈË_ÀîÌìÄ¿.lua",
+      "sha256": "D4F45CD9E9D1799BA5F1A46A72412BCBD253EAE14D674EB1017EB2E5F9A0AFFD"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/obj/wdobj01.lua",
+      "sha256": "B4DEBD15B235BA9A75C2F6822218583E7CF7AC05C8D2B0B88D98339E8A3D77E4"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/obj/wdobj02.lua",
+      "sha256": "F7F27FA8A4113DE15578D462F18B456F937A5927F853910B90CCA0863BA283B4"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/obj/wdobj03.lua",
+      "sha256": "203197567A1672540034D0B7ECF9CF9DC99F33422CB3324C1323E57B9A44FC9E"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/×ÏÏö´óµî/npc/wdnpc02/wdnpc02.lua",
+      "sha256": "58F721024095354B028071EF9ACAB64E907D031D16F086B04582F260FD4EB095"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/npc/ÏåÑô_Â·ÈË8µË¼ÒÉ©×Ó¶Ô»°.lua",
+      "sha256": "8FBC3A6F168F8BA839E0CD87CB441D6D2C0BF213312C7D2F3DD71748540F56B2"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/npc/ÏåÑô_Ìú½³¶Ô»°.lua",
+      "sha256": "7A24DC2CD3026FA20828A7DC8D3D9CCB898E531AE1697D132E3A1DD8E6D3DB9A"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/npc/ÏåÑô_ÑÃÃÅÎÀ±ø1¶Ô»°.lua",
+      "sha256": "1507BE27735D27646FA60F5B93D4C7B18BCFDCB8F274BC5C637D6FB21E2EBB8B"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/npc/ÏåÑô_Ò©µêÀÏ°å¶Ô»°.lua",
+      "sha256": "19979AFEB17DF2A227B490D95BB56AB0128CD807BF3AC999928F6FD988937C24"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/npc/ÏåÑô_ÔÓ»õµêÀÏ°å¶Ô»°.lua",
+      "sha256": "42CB2D1ABA3B461A6F96DBEE47F4CFA61AFE59F6A448936A234D126A90A78848"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/obj/wdobj09.lua",
+      "sha256": "3C844A87FA4915ED6A37B35B74D432A1EEE80C55967EACCE48700A0AC8396355"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/obj/wdobj10.lua",
+      "sha256": "7EF5E44759685F23200498C50DFB41848B7E5E5DD4DF9C94F2E7458A96E97516"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/obj/wdobj11.lua",
+      "sha256": "32202D00A339821D09846ACDFE158219AC149D44DB3D70FFB2C0C4785415845B"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô³ÇÑÃÃÅÃØµÀ/npc/wdenemy06/wdenemy06.lua",
+      "sha256": "9DD87788C9B33FC8E77FA7C4EBD575D1D66569AC422D7022303E87D82F699ED5"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÑïÖÝ/npc/ÑïÖÝ_¼ËÅ®2¶Ô»°.lua",
+      "sha256": "97A40D01755FF1479A4599CE90F73D4FCB4C137766064883917BDF8A34966101"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÑïÖÝ/npc/ÑïÖÝ_¾ÆÂ¥ÀÏ°å¶Ô»°.lua",
+      "sha256": "D226EAF3BC05B4EEEDA25A099CC809F611AB08419E8772C2A7E78AF038D0015A"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÑïÖÝ/npc/ÑïÖÝ_Â·ÈË15ËïÔ±Íâ¶Ô»°.lua",
+      "sha256": "361F88486BB45E12E62904800F9C6D0344E00DD952BFC3AFB5B1C863882C4285"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÑïÖÝ/npc/ÑïÖÝ_Â·ÈË1Áø´óÒ¯¶Ô»°.lua",
+      "sha256": "012B3F6C877E2AECACDD38B8C56AE80386FC1A297A8011F9D992472BA3E48DD0"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÑïÖÝ/npc/ÑïÖÝ_Â·ÈË5ÈÎÌìÑÄ¶Ô»°.lua",
+      "sha256": "DB0B6032CFC336B8770E06CA3BD2B9C2C1FD44059689B3B876DC6FAAD15C5ED3"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÑïÖÝ/npc/ÑïÖÝ_Â·ÈË_ÕÅ¿£.lua",
+      "sha256": "05CF72E9CE8C52ABC93BB7FE8067D9369BD6BA176B1CE19C45D960CD843D1F8E"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÑïÖÝ/npc/ÑïÖÝ_Â·ÈË_×í°ëÏÉ.lua",
+      "sha256": "FA3D28F9A767FCA00AFB77FCC4D256924D67DA92BDC3F208B0435533656588FC"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÑïÖÝ/npc/ÑïÖÝ_Â·ÈË_Ø¤°ïÕÔ¶æÖ÷.lua",
+      "sha256": "521D2B0EF063D210465814914F3520AA194C7BC0DF8FF17229549598AB04CD15"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/ÑïÖÝ/npc/ÑïÖÝ_Ò©µêÀÏ°å¶Ô»°.lua",
+      "sha256": "B089474D9FB36CDE90834F8CD782A07665F62A4A9F73542C0885BE6B0E1B0BCD"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬¶þ²ã/obj/µØÍ¼_gbl60_±¦Ïä2.lua",
+      "sha256": "AD1FED8E9C62E91823F9A1068BD9F9466AC7A9BBEF1B00F0E2A519B9D7EE9069"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬ËÄ²ã/npc/Õ½¶·_gbl60_Í·Ä¿2.lua",
+      "sha256": "1004511113D67C63786D26923063A9E5AD574BAD372FDDEA5CBCBFC49ADB1A6A"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬ËÄ²ã/obj/µØÍ¼_gbl60_±¦Ïä3.lua",
+      "sha256": "0C0AFBF8183BEA6B7B0EA0E7B04CC8BE920ECD08414C413E76B28CE459DFACDC"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬ËÄ²ã/obj/µØÍ¼_gbl60_±¦Ïä4.lua",
+      "sha256": "6B7D9A883250007666A9BDEB9EE592A2166224412D4B3E10F5F6FCB8760C4F96"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬Îå²ã/npc/Õ½¶·_gbl60_Í·Ä¿3.lua",
+      "sha256": "C15A7323AD14F913FFF0298FDEE1B712192A7ABB000A067583A4BAEAE6FCCFFA"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬Îå²ã/obj/µØÍ¼_gbl60_±¦Ïä5.lua",
+      "sha256": "3B546A73FC1288F2A6358F3A06C1968FC5B3D4E426926B0A3EA76385E5B11FD2"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬Ò»²ã/npc/Õ½¶·_gbl60_Í·Ä¿.lua",
+      "sha256": "C5A2F2634822C8BD686CD407B8EB4180D31A7A041F002F7E57803AA0168A8290"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬Ò»²ã/obj/µØÍ¼_gbl60_±¦Ïä1.lua",
+      "sha256": "A42943D8F24840E6F7F5878645E04EA3D0B568AE112E89BFA5DC9A25A69ED845"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/npc/Â·ÈË_ºÎÈËÎÒ.lua",
+      "sha256": "DE853FB556C5D4CFBD1CAA66DA051EA117E7DC460CCE9979203791F790DA63F4"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/npc/Â·ÈË_ÂÞ¿ïÉú.lua",
+      "sha256": "1B15EA07D56274CCB42E59B88A40C5F5AA6A297B29DBC358B6DE35877C863B56"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/npc/Â·ÈË_ÃÏ²ÔÀË.lua",
+      "sha256": "33929A570F2B5412E20EE4B88C04B1DC41DAEE1CBCD50B136C595CE72D1515AF"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/npc/Â·ÈË_ÎºÁËÎÌ.lua",
+      "sha256": "06911BAAD7FC0CF0B90E99FA8C1809F78F7C8F79ECC18026D23C11B8D16252E6"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/npc/Â·ÈË_Ø¤°ïµÜ×Ó1.lua",
+      "sha256": "4493F8A720F7FFAFBA060EC463A8637A6AA9CDFE4D05DCCB8CC5788CE82202C8"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/npc/Â·ÈË_ÙÜÈýÕÉ.lua",
+      "sha256": "732EAF5964B5E2FC1376C86B55A35697D6D59EB9ABCBA7C925F7C3027416F089"
+    },
+    {
+      "path": "script/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/npc/Õ½¶·_ÃÏÔ¶²Å.lua",
+      "sha256": "6A5FDC55211C7F0E556C219865DB5B2AE28F46C80F87CCA3FA3E43CBB81F364C"
+    },
+    {
+      "path": "settings/faction/ÃÅÅÉÉè¶¨.ini",
+      "sha256": "3A59162C9D6A3C350B42D3234F14D6930BC85AB4EC54DC498B3A1078652FA8D9"
+    },
+    {
+      "path": "settings/faction/ÃƒÃ…Ã…Ã‰Ã‰Ã¨Â¶Â¨.ini",
+      "sha256": "03AEB1792449CB1297A8EA1C4209D920389D8D2311236FFA8EE9CD6E5E352F5D"
+    },
+    {
+      "path": "settings/item/questkey.txt",
+      "sha256": "A15D61EB2DEC83D21C43A12D24C13D8F039C006DB390D99C62DC60E2C0CC9331"
+    },
+    {
+      "path": "settings/maplist.ini",
+      "sha256": "7892401A2ACC8B4B9D741D3D51FC73DC50A3360DB904F981DC1DF3E7A7D9FE04"
+    },
+    {
+      "path": "settings/timertask.txt",
+      "sha256": "FF9923BD3A6795DA50315EC399B87B88758E7A49EB9CC39FDD6995E8FEB34AD9"
+    }
+  ],
+  "target_absent": [
+    "maps/½­ÄÏÇø/ÁÙ°²/ÁÙ°²/v_092/100_region_s.dat",
+    "maps/½­ÄÏÇø/ÁÙ°²/ÁÙ°²/v_100/101_region_s.dat",
+    "maps/½­ÄÏÇø/ÁÙ°²/ÁÙ°²/v_100/102_region_s.dat",
+    "maps/½­ÄÏÇø/ÁÙ°²/ÁÙ°²/v_106/092_region_s.dat",
+    "maps/½­ÄÏÇø/ÁúÈª/v_100/097_region_s.dat",
+    "maps/½­ÄÏÇø/ÁúÈª/v_100/102_region_s.dat",
+    "maps/½­ÄÏÇø/ÁúÈª/v_101/096_region_s.dat",
+    "maps/½­ÄÏÇø/ÁúÈª/v_101/098_region_s.dat",
+    "maps/½­ÄÏÇø/ÁúÈª/v_101/100_region_s.dat",
+    "maps/½­ÄÏÇø/ÁúÈª/v_101/103_region_s.dat",
+    "maps/½­ÄÏÇø/ÁúÈª/v_101/104_region_s.dat",
+    "maps/½­ÄÏÇø/ÁúÈª/v_102/101_region_s.dat",
+    "maps/½­ÄÏÇø/ÂÞÏöÉ½/Áú¹¬¶´ÃÔ¹¬/v_091/113_region_s.dat",
+    "maps/½­ÄÏÇø/ÂÞÏöÉ½/Áú¹¬¶´ÃÔ¹¬/v_097/089_region_s.dat",
+    "maps/½­ÄÏÇø/ÂÞÏöÉ½/ÂÞÏöÉ½/v_079/115_region_s.dat",
+    "maps/½­ÄÏÇø/ÂÞÏöÉ½/ÂÞÏöÉ½/v_081/113_region_s.dat",
+    "maps/½­ÄÏÇø/ÂÞÏöÉ½/ÂÞÏöÉ½/v_083/114_region_s.dat",
+    "maps/½­ÄÏÇø/ÂÞÏöÉ½/ÂÞÏöÉ½/v_083/122_region_s.dat",
+    "maps/½­ÄÏÇø/ÂÞÏöÉ½/ÂÞÏöÉ½/v_084/116_region_s.dat",
+    "maps/½­ÄÏÇø/ÂÞÏöÉ½/ÂÞÏöÉ½/v_084/120_region_s.dat",
+    "maps/½­ÄÏÇø/ÂÞÏöÉ½/ÂÞÏöÉ½/v_085/123_region_s.dat",
+    "maps/½­ÄÏÇø/ÂÞÏöÉ½/ÄõÁú¶´ÃÔ¹¬/v_108/118_region_s.dat",
+    "maps/½­ÄÏÇø/ÎäÒÄÉ½/ÎäÒÄÉ½/v_091/072_region_s.dat",
+    "maps/½­ÄÏÇø/ÎäÒÄÉ½/Óñ»ª¶´ÃÔ¹¬/v_088/097_region_s.dat",
+    "maps/½­ÄÏÇø/ÎäÒÄÉ½/Óñ»ª¶´ÃÔ¹¬/v_100/114_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/³àÐ«Õ¯/v_099/100_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/½ðÉßÕ¯/v_099/100_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/Ä«ÖëÕ¯/v_099/099_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/ÇàòÚÕ¯/v_099/099_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/v_079/090_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/v_088/138_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/v_092/090_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/v_093/086_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/v_097/080_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/v_099/099_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/Îå¶¾/v_069/058_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/Îå¶¾/v_116/094_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/Òøó¸Õ¯/v_099/100_region_s.dat",
+    "maps/½­ÄÏÇø/Îå¶¾½Ì/×ÜÕ¯/v_099/100_region_s.dat",
+    "maps/½­ÄÏÇø/Ñãµ´É½/Ñãµ´É½/v_091/044_region_s.dat",
+    "maps/½­ÄÏÇø/Ñãµ´É½/Ñãµ´É½/v_095/044_region_s.dat",
+    "maps/½­ÄÏÇø/Ñãµ´É½/Ñãµ´É½/v_097/049_region_s.dat",
+    "maps/½­ÄÏÇø/Ñãµ´É½/Ñãµ´É½/v_099/045_region_s.dat",
+    "maps/½­ÄÏÇø/Ñãµ´É½/Ñò½Ç¶´ÃÔ¹¬/v_091/103_region_s.dat",
+    "maps/Á½ºþÇø/°ÍÁêÏØ/v_094/112_region_s.dat",
+    "maps/Á½ºþÇø/°ÍÁêÏØ/v_096/112_region_s.dat",
+    "maps/Á½ºþÇø/°ÍÁêÏØ/v_097/100_region_s.dat",
+    "maps/Á½ºþÇø/°ÍÁêÏØ/v_099/094_region_s.dat",
+    "maps/Á½ºþÇø/°ÍÁêÏØ/v_099/100_region_s.dat",
+    "maps/Á½ºþÇø/°ÍÁêÏØ/v_100/099_region_s.dat",
+    "maps/Á½ºþÇø/°ÍÁêÏØ/v_100/102_region_s.dat",
+    "maps/Á½ºþÇø/°ÍÁêÏØ/v_101/101_region_s.dat",
+    "maps/Á½ºþÇø/ÉñÅ©¼Ü/Ñà×Ó¶´ÃÔ¹¬/v_105/095_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/¶´Í¥ºþµ×É½¶´2/v_098/088_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/Ç°µî/v_099/100_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÇÞ¹¬/v_099/100_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÇàÂÝµº/v_093/102_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÇàÂÝµº/v_097/097_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÇàÂÝµºÉ½¶´/v_099/119_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/v_096/101_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/v_098/104_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/v_099/109_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/v_105/089_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/v_105/095_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/v_106/092_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/v_106/095_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/v_108/088_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ´óµî/v_099/100_region_s.dat",
+    "maps/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõµºÉ½¶´/v_100/113_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/°×Ë®¶´ÃÔ¹¬/v_097/101_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/°×Ë®¶´ÃÔ¹¬/v_098/097_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/°×Ë®¶´ÃÔ¹¬/v_100/103_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/·üÁ÷¶´ÃÔ¹¬/v_095/089_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_087/110_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_087/112_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_088/114_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_089/109_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_089/116_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_090/106_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_090/111_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_090/119_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_091/100_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_091/108_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_092/103_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_093/105_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_093/110_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_093/114_region_s.dat",
+    "maps/Á½ºþÇø/ÎäÁêÉ½/ÎäÁê/v_094/117_region_s.dat",
+    "maps/Î÷±±±±Çø/»ÆºÓÔ´Í·/»ÆºÓÔ´Í·/v_098/107_region_s.dat",
+    "maps/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´¶þ²ã/v_094/100_region_s.dat",
+    "maps/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´Áù²ã/v_099/099_region_s.dat",
+    "maps/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´Èý²ã/v_096/104_region_s.dat",
+    "maps/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´ËÄ²ã/v_098/101_region_s.dat",
+    "maps/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´Îå²ã/v_104/109_region_s.dat",
+    "maps/Î÷±±±±Çø/»ÆºÓÔ´Í·/ÁôÏÉ¶´Ò»²ã/v_101/105_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/±ùÑ¨ÃÔ¹¬/v_099/101_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/±ùÑ¨ÃÔ¹¬/v_100/091_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/±ùÑ¨ÃÔ¹¬/v_100/095_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/±ùÑ¨ÃÔ¹¬/v_100/098_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/±ùÑ¨ÃÔ¹¬/v_100/103_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/±ùÑ¨ÃÔ¹¬/v_102/092_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/¼ûÐÔ·åÉ½¶´/v_087/095_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/¼ûÐÔ·åÉ½¶´/v_089/104_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/¼ûÐÔ·åÉ½¶´/v_099/110_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/v_099/100_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/v_099/105_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/v_100/108_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/v_101/102_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/v_102/104_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/v_104/107_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/v_096/097_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/v_097/089_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/v_098/092_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/v_100/095_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/v_100/099_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/v_102/093_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/ÌìÎ¢µî/v_099/099_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/Õýµî/v_099/099_region_s.dat",
+    "maps/Î÷±±±±Çø/À¥ÂØÅÉ/×ÏÎ¢µî/v_099/100_region_s.dat",
+    "maps/Î÷±±±±Çø/ÁúÃÅÕò/v_130/111_region_s.dat",
+    "maps/Î÷±±±±Çø/ÁúÃÅÕò/v_130/136_region_s.dat",
+    "maps/Î÷±±±±Çø/ÁúÃÅÕò/v_139/124_region_s.dat",
+    "maps/Î÷±±±±Çø/ÁúÃÅÕò/v_140/117_region_s.dat",
+    "maps/Î÷±±±±Çø/ÁúÃÅÕò/v_141/120_region_s.dat",
+    "maps/Î÷±±±±Çø/ÁúÃÅÕò/v_141/123_region_s.dat",
+    "maps/Î÷±±±±Çø/ÁúÃÅÕò/v_145/140_region_s.dat",
+    "maps/Î÷±±±±Çø/Ò©Íõ¹È/Ñ©±ª¶´Ò»²ã/v_100/101_region_s.dat",
+    "maps/Î÷±±±±Çø/Ò©Íõ¹È/Ò©Íõ¶´Ò»²ã/v_099/096_region_s.dat",
+    "maps/Î÷±±±±Çø/Ò©Íõ¹È/Ò©Íõ¹È/v_117/152_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/»ªÉ½/v_112/163_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/»ªÉ½/v_120/161_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/»ªÉ½/v_126/151_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/»ªÉ½/v_126/156_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/½£¸óÎ÷±±/½£¸óÎ÷±±/v_118/054_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/½£¸óÎ÷±±/½£¸óÎ÷±±/v_120/068_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/½£¸óÎ÷±±/½ð¹â¶´ÃÔ¹¬/v_091/108_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/½£¸óÎ÷±±/ËøÔÆ¶´ÃÔ¹¬/v_101/098_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/ÇØÁê/ÇØÁê/v_079/148_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/ÇØÁê/ÇØÊ¼»ÊÁêµØÏÂÒ»²ã/v_100/100_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/ÇØÁê/ÇØÊ¼»ÊÁêµØÏÂÒ»²ã/v_101/091_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/ÇØÁê/ÇØÊ¼»ÊÁêµØÏÂÒ»²ã/v_105/105_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/ÓÀÀÖÕò/v_097/103_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/ÓÀÀÖÕò/v_100/105_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/ÓÀÀÖÕò/v_101/097_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/ÓÀÀÖÕò/v_101/100_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/ÓÀÀÖÕò/v_102/105_region_s.dat",
+    "maps/Î÷±±ÄÏÇø/ÓÀÀÖÕò/v_104/103_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³¤½­Ô´Í·/³¤½­Ô´Í·/v_185/141_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³¤½­Ô´Í·/³¤½­Ô´Í·/v_187/131_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_148/187_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_149/185_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_149/189_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_150/187_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_150/192_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_151/189_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_151/193_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_154/200_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_156/194_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_157/192_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_157/194_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_158/188_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_159/193_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_159/201_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_160/193_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼/v_161/196_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/³É¶¼/³É¶¼ÐÅÏàËÂºóÔºµØµÀÃÔ¹¬/v_099/115_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/v_151/148_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/v_152/121_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/v_156/115_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/v_160/108_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/v_160/110_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/v_160/114_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/v_161/113_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/v_164/120_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/¶ëáÒÅÉ/v_166/119_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/½²¾­ÌÃ/v_099/098_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/ÃÍ»¢¶´Ñ¨ÃÔ¹¬/v_099/111_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/Ç°µî/v_099/100_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/Õýµî/v_100/099_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/¶ëáÒÅÉ/×óÆ«µî/v_099/100_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/½­½ò´å/v_192/215_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/½­½ò´å/v_192/216_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/½­½ò´å/v_192/217_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/½­½ò´å/v_193/223_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/½­½ò´å/v_194/213_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/½­½ò´å/v_194/214_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/½­½ò´å/v_194/219_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/½­½ò´å/v_195/216_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/½­½ò´å/v_195/227_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/½­½ò´å/v_198/233_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/°×ÔÆ¶´ÃÔ¹¬/v_098/114_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/°×ÔÆ¶´ÃÔ¹¬/v_099/114_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/°×ÔÆ¶´ÃÔ¹¬/v_099/115_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/°×ÔÆ¶´ÃÔ¹¬/v_100/109_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/°×ÔÆ¶´ÃÔ¹¬/v_101/119_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/°×ÔÆ¶´ÃÔ¹¬/v_103/109_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/v_106/158_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/v_107/158_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/v_109/152_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/v_111/156_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/v_113/152_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/v_115/148_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/v_118/117_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/v_119/120_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/v_122/115_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/v_122/119_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/v_123/112_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/Çà³ÇÉ½/v_129/120_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/ÉñÏÉ¶´ÃÔ¹¬/v_098/104_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/ÉñÏÉ¶´ÃÔ¹¬/v_102/117_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/ÏìË®¶´ÃÔ¹¬/v_102/108_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/ÏìË®¶´ÃÔ¹¬/v_103/116_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/Çà³ÇÉ½/ÏìË®¶´ÃÔ¹¬/v_105/116_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/°µÆ÷·¿/v_099/099_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/»á¿Í´óÌü/v_099/101_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/»ðÆ÷·¿/v_099/100_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/¼À×æÌü/v_099/099_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/v_145/262_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/v_145/263_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/v_145/264_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/v_146/265_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/v_147/264_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/v_157/232_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/v_169/239_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/v_171/237_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/v_175/234_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/v_178/230_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÌÆÃÅ/v_179/226_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/Îä¹¦·¿/v_099/100_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/Ò½Ò©·¿/v_100/100_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÒéÊÂ´óÌü/v_100/099_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÖñË¿¶´¶þ²ã/v_099/097_region_s.dat",
+    "maps/Î÷ÄÏ±±Çø/ÌÆÃÅ/ÖñË¿¶´Ò»²ã/v_102/094_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/°Ù»¨Ìü/v_100/099_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_019/033_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_019/035_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_019/036_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_020/031_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_020/032_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_021/036_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_021/040_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_023/036_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_024/030_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_026/034_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_027/037_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_029/028_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_029/031_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_030/042_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_031/027_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_032/034_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_032/038_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_033/041_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_037/020_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_042/021_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_047/019_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_051/012_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_052/041_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌ/v_053/012_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/½ûµØÃÔ¹¬/v_095/114_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/½ûµØÃÔ¹¬/v_096/093_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/ÊØÓñÌü/v_099/099_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/Ö÷·¿/v_100/099_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´óÀí/´óÀí¸®/v_091/102_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´óÀí/´óÀí¸®/v_098/091_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´óÀí/´óÀí¸®/v_098/092_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´óÀí/´óÀí¸®/v_098/095_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´óÀí/´óÀí¸®/v_098/109_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´óÀí/´óÀí¸®/v_102/094_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´óÀí/¶ñ°Ô¼ÒµØµÀ/v_099/111_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´óÀí/Ç§Ñ°Ëþ¶þ²ã/v_101/097_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´óÀí/Ç§Ñ°ËþÈý²ã/v_100/099_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/´óÀí/Ç§Ñ°ËþÒ»²ã/v_096/107_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/µã²ÔÉ½/µã²ÔÉ½¶´¶þ²ã/v_095/096_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/µã²ÔÉ½/µã²ÔÉ½¶´Èý²ã/v_092/098_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/µã²ÔÉ½/µã²ÔÉ½¶´Èý²ã/v_093/098_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/µã²ÔÉ½/µã²ÔÉ½¶´Ò»²ã/v_095/099_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/µã²ÔÉ½/ÍÁ·ËÃÔ¹¬/v_096/116_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/v_099/103_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/v_100/100_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/v_100/103_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/v_100/107_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/v_101/103_region_s.dat",
+    "maps/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/v_101/104_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/v_091/131_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/v_092/132_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/v_092/134_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/v_092/140_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/·üÅ£É½/·üÅ£É½Î÷/v_093/138_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/·üÅ£É½/ÌìÐÄ¶´ÃÔ¹¬/v_098/094_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/²Ø¾­¸ó/v_099/099_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/´ïÄ¦ÌÃ/v_099/100_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/·½ÕÉìøÊÒ/v_099/100_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÂÞººÌÃ/v_099/100_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/Ä¾ÈËÏï/v_098/096_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÃÜÊÒ/v_099/101_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÃÜÊÒ/v_100/104_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÃÜÊÒ/v_102/102_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÃÜÊÒ/v_102/106_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÃÜÊÒ/v_103/115_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÅÉ/v_085/115_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÅÉ/v_089/112_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÅÉ/v_096/110_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÅÉ/v_097/105_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÉÙÁÖÅÉ/v_100/119_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/Ò»°ÙÁã°ËÂÞººÕó/v_105/098_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/v_098/095_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/v_099/093_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/v_099/097_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/v_100/095_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/v_100/100_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/v_101/094_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÆßÉ±¶´ÃÔ¹¬/v_101/098_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´1/v_097/104_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´1/v_099/100_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´1/v_099/115_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´1/v_100/117_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´2/v_097/112_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊ¥¶´2/v_098/116_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÄÚ3/v_094/103_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÄÚ3/v_097/107_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÄÚ3/v_098/102_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÄÚ3/v_099/112_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÄÚ3/v_100/106_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÍâ/v_095/105_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÍâ/v_097/098_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÍâ/v_098/102_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÍâ/v_099/100_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÌìÈÌ½Ì/ÌìÈÌ½ÌÊÒÍâ/v_101/106_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÖìÏÉÕò/v_098/103_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÖìÏÉÕò/v_098/107_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÖìÏÉÕò/v_098/108_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÖìÏÉÕò/v_099/105_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÖìÏÉÕò/v_100/103_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÖìÏÉÕò/v_100/105_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ÖìÏÉÕò/v_101/105_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬/v_095/108_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬/v_101/104_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬2/v_097/108_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬2/v_099/102_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬3/v_094/105_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ÌúËþÃÔ¹¬3/v_098/101_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_092/114_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_093/099_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_093/105_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_094/110_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_095/103_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_095/109_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_095/115_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_096/105_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_096/110_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_097/100_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_097/115_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_099/106_region_s.dat",
+    "maps/ÖÐÔ­±±Çø/ãê¾©/ãê¾©/v_100/104_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/v_098/100_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/v_098/107_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/v_099/104_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/v_100/097_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/v_100/102_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/v_101/106_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/v_102/105_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/v_103/103_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_093/112_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_096/120_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_099/108_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_099/117_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_102/112_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_102/125_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_103/101_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_106/117_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_106/120_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_106/123_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_107/110_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_107/114_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_107/118_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_107/124_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_109/116_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_111/119_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_112/109_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_114/111_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/·üÅ£É½¶«/v_114/113_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/v_085/106_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/v_088/101_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/v_090/103_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/v_091/099_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/v_092/101_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/v_092/105_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/v_094/095_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/·üÅ£É½/¼¦¹Ú¶´ÃÔ¹¬/v_096/103_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Êñ¸ÔÉ½/Êñ¸ÔÉ½/v_077/114_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/¸¸Ä¸µî/v_099/100_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/»ðÀÇ¶´ÃÔ¹¬/v_089/098_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/»ðÀÇ¶´ÃÔ¹¬/v_090/102_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/»ðÀÇ¶´ÃÔ¹¬/v_091/104_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/»ðÀÇ¶´ÃÔ¹¬/v_095/094_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/¾®µ×ÃÔ¹¬/v_106/096_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Áú»¢µî/v_099/100_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Ê®·½µî/v_099/100_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/v_088/117_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/v_089/118_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/v_091/118_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/v_094/106_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/v_096/109_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/v_098/108_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/v_106/098_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/×ÏÏö´óµî/v_099/100_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_093/088_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_093/091_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_096/084_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_096/087_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_097/081_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_098/086_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_099/081_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_100/085_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_100/096_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_100/099_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_101/083_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_101/100_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_101/101_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô/v_102/102_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÏåÑô/ÏåÑô³ÇÑÃÃÅÃØµÀ/v_100/109_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÑïÖÝ/v_088/106_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÑïÖÝ/v_094/108_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÑïÖÝ/v_095/101_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÑïÖÝ/v_096/105_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÑïÖÝ/v_096/110_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÑïÖÝ/v_097/110_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÑïÖÝ/v_098/100_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/ÑïÖÝ/v_100/103_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬¶þ²ã/v_094/105_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬¶þ²ã/v_097/100_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬ËÄ²ã/v_097/094_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬ËÄ²ã/v_099/095_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬ËÄ²ã/v_103/094_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬ËÄ²ã/v_104/093_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬Îå²ã/v_094/108_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬Îå²ã/v_095/105_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬Îå²ã/v_095/109_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬Ò»²ã/v_094/106_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/µØÏÂÃÔ¹¬Ò»²ã/v_096/111_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/v_095/095_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/v_111/092_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/v_112/095_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/v_115/095_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/v_118/094_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/v_118/097_region_s.dat",
+    "maps/ÖÐÔ­ÄÏÇø/Ø¤°ï/Ø¤°ï/v_120/095_region_s.dat"
+  ],
+  "letter_registration": {
+    "131": {
+      "line": 133,
+      "script": "\\script\\item\\pack.lua",
+      "name": "Túi thư của Long Ngũ"
+    },
+    "132": {
+      "line": 134,
+      "script": "\\script\\item\\letter.lua",
+      "name": "Thư Long Ngũ gửi cho Chánh phái"
+    },
+    "133": {
+      "line": 135,
+      "script": "\\script\\item\\letter1.lua",
+      "name": "Thư Long Ngũ gửi cho Trung lập"
+    },
+    "134": {
+      "line": 136,
+      "script": "\\script\\item\\letter2.lua",
+      "name": "Thư Long Ngũ gửi cho Tà phái"
+    }
+  },
+  "evidence": [
+    {
+      "path": "data/verified/engine-dialect-evidence.json",
+      "sha256": "7ADF94D9826E8176044CC82D911064C38F312363486DFD5E9D032768ABE9D770"
+    },
+    {
+      "path": "data/verified/extended-faction-flow.json",
+      "sha256": "E3E246E9F89BFD1DFAAE40FF43191394880D5A7475427979501223CEF897E98A"
+    },
+    {
+      "path": "data/verified/faction-flow.json",
+      "sha256": "8E9453BD624A8B13E7CC1CDC81339A1536AE3ADA6FCAAFA24BA175E95F84CC62"
+    },
+    {
+      "path": "data/verified/flow-evidence.json",
+      "sha256": "82C65AE98DF4D652DF0D46974DD827B01D761F1DE2A95CC233B20CA1B06C20C3"
+    },
+    {
+      "path": "data/verified/gold-reward-evidence.json",
+      "sha256": "E61C449DB3C37E1549889BF5EAA917373E9C22BFEED3137EAC128778B472499D"
+    },
+    {
+      "path": "data/verified/quest-overrides.json",
+      "sha256": "A8D9F3B7C44F7B2CD7A26F61E739FCA21ED9726860225FE78D0F5CFC01D816A3"
+    },
+    {
+      "path": "data/verified/village-flow.json",
+      "sha256": "E9041588CBE8A8A93C0CDA941DB67FE9CB5F3B168FA14053E7792BD087C0D0B1"
+    }
+  ],
+  "files": [
+    {
+      "path": "server1/script/addons/jxqa/adapters/jxv5.lua",
+      "bytes": 9105,
+      "sha256": "D014317DB2811AD6A30993D0FB62E76753F844B347E66798EF110FBBBC88FF03",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/core.lua",
+      "bytes": 15768,
+      "sha256": "A5BC8C1D8497D03D02CC22F2AE7D44DB3B5A6F27C84D71EB88141C813D4A2B64",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/data/faction_flow.lua",
+      "bytes": 251303,
+      "sha256": "F94CC6817C3EC08E0A5041C669752DBE60623F48913E8897232EED49F9B83EAD",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/data/factions.lua",
+      "bytes": 462298,
+      "sha256": "8414924F219269236ABEBC50046C729CAFE9087FDC675C4B7B72F35A6B8C9ECB",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/data/flow.lua",
+      "bytes": 9079,
+      "sha256": "4363C5A82CD680BEB5FD9BC6156BF87792CDE06481C1E0E150670BB070630235",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/data/gold.lua",
+      "bytes": 63103,
+      "sha256": "2E5CB0BE7E27A26936C74C734498CAE0850817D8BA0F19574D558328B6E2CF9A",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/data/longngu.lua",
+      "bytes": 971,
+      "sha256": "E7A8140802AE652C25CEFB63878202D2BC59AA8C92C161BBC62FD803ACF7A4C9",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/data/maps.lua",
+      "bytes": 50032,
+      "sha256": "555E4BABBEE23E2E23CC6ACAB719CB66A94F3FE0F4C351323515C5F64126E101",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/data/metadata.lua",
+      "bytes": 317,
+      "sha256": "75B58D94F296A95465ED7E5DDAC9DD94EF5220D1AFFD171D17E4EC1D52E2B64E",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/data/text.lua",
+      "bytes": 14069,
+      "sha256": "09554273CAD165D773B4D439ECED021E1927F512F53AD1D3044EA7288A224405",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/data/village_flow.lua",
+      "bytes": 35932,
+      "sha256": "72984A54CEAE63DC7F166C50082B8F2D169EDC5D9BE4A6CBA99DDA01EAFCA92A",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/data/villages.lua",
+      "bytes": 84801,
+      "sha256": "E829D24B1DE7CA99ADCBD0FAE3842406CADC7508CF2362CD587DDA0BCCA4FF75",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/faction.lua",
+      "bytes": 9568,
+      "sha256": "5002CDC64194E3D987703015D61AEF62C788C146F2E2068217A859AC7E5D5A1C",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/jxqa_item.lua",
+      "bytes": 1318,
+      "sha256": "AE4E2DF08D80111B67048F3B4F4D6C57B395BF3154206E9DD36432C6A19B46E1",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/profile.lua",
+      "bytes": 413,
+      "sha256": "DB9E24B0B8C2A5D9CC2D7943DB083AA35651960ED2C6C284FAEA4892FC1F7635",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/routes.lua",
+      "bytes": 12904,
+      "sha256": "38904B587C49AFF864C43C439BA66E03CA6A422DBB9468F009910A73764A8707",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    },
+    {
+      "path": "server1/script/addons/jxqa/village.lua",
+      "bytes": 11081,
+      "sha256": "ACCF3EF670FEDF3D8AA4E6839769F06627F005EF41E3935459532669D3A7E34F",
+      "encoding": "ASCII with decimal escapes preserving legacy runtime bytes"
+    }
+  ]
+}

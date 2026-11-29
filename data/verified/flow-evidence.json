@@ -1,0 +1,1908 @@
+{
+  "schema": "jxqa.flow-evidence.v1",
+  "faction_configs": [
+    {
+      "source": {
+        "path": "settings/faction/ÃÅÅÉÉè¶¨.ini",
+        "sha256": "3A59162C9D6A3C350B42D3234F14D6930BC85AB4EC54DC498B3A1078652FA8D9",
+        "lines": []
+      },
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "source": {
+        "path": "settings/faction/ÃƒÃ…Ã…Ã‰Ã‰Ã¨Â¶Â¨.ini",
+        "sha256": "03AEB1792449CB1297A8EA1C4209D920389D8D2311236FFA8EE9CD6E5E352F5D",
+        "lines": []
+      },
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "factions": {
+    "0": {
+      "name": "shaolin",
+      "series": "S_GOLD",
+      "camp": "C_JUSTICE"
+    },
+    "1": {
+      "name": "tianwang",
+      "series": "S_GOLD",
+      "camp": "C_BALANCE"
+    },
+    "2": {
+      "name": "tangmen",
+      "series": "S_WOOD",
+      "camp": "C_BALANCE"
+    },
+    "3": {
+      "name": "wudu",
+      "series": "S_WOOD",
+      "camp": "C_EVIL"
+    },
+    "4": {
+      "name": "emei",
+      "series": "S_WATER",
+      "camp": "C_JUSTICE"
+    },
+    "5": {
+      "name": "cuiyan",
+      "series": "S_WATER",
+      "camp": "C_BALANCE"
+    },
+    "6": {
+      "name": "gaibang",
+      "series": "S_FIRE",
+      "camp": "C_JUSTICE"
+    },
+    "7": {
+      "name": "tianren",
+      "series": "S_FIRE",
+      "camp": "C_EVIL"
+    },
+    "8": {
+      "name": "wudang",
+      "series": "S_EARTH",
+      "camp": "C_JUSTICE"
+    },
+    "9": {
+      "name": "kunlun",
+      "series": "S_EARTH",
+      "camp": "C_BALANCE"
+    },
+    "10": {
+      "name": "huashan",
+      "series": "S_WATER",
+      "camp": "C_BALANCE"
+    }
+  },
+  "school_camps": {
+    "0": 1,
+    "4": 1,
+    "6": 1,
+    "8": 1,
+    "1": 2,
+    "2": 2,
+    "5": 2,
+    "9": 2,
+    "3": 3,
+    "7": 3
+  },
+  "camp_mapping_source": {
+    "path": "script/task/newtask/newtask_head.lua",
+    "sha256": "DFBE04461B0EB099A4B303FA6DD1190AD768C9DD45F48FD40ABCE854EE0C58CB",
+    "lines": [
+      38,
+      45,
+      47,
+      49
+    ]
+  },
+  "letters": {
+    "1": {
+      "marker": 183,
+      "item": 132,
+      "task": 1001,
+      "extra_event_item": 455,
+      "evidence": [
+        {
+          "path": "script/task/newtask/education/dragonfive.lua",
+          "sha256": "5ABF554B8F1CEDA37C109009C448A59DC0115114B487ACEE062C66010FEE38BD",
+          "lines": [
+            142,
+            143,
+            154,
+            166
+          ]
+        },
+        {
+          "path": "script/item/pack.lua",
+          "sha256": "05DB199566D78130D1644885200E9834216371A38AE27DCD8AC5B4129909C7AA",
+          "lines": [
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "path": "script/item/letter.lua",
+          "sha256": "F3477CF736B9AED7100D5DEE47F13E741010E0B72013D6EBF9B48FE70ACBB7B0",
+          "lines": [
+            15,
+            17,
+            19
+          ]
+        }
+      ]
+    },
+    "2": {
+      "marker": 186,
+      "item": 133,
+      "task": 1002,
+      "extra_event_item": 456,
+      "evidence": [
+        {
+          "path": "script/task/newtask/education/dragonfive.lua",
+          "sha256": "5ABF554B8F1CEDA37C109009C448A59DC0115114B487ACEE062C66010FEE38BD",
+          "lines": [
+            142,
+            154,
+            155,
+            166
+          ]
+        },
+        {
+          "path": "script/item/pack.lua",
+          "sha256": "05DB199566D78130D1644885200E9834216371A38AE27DCD8AC5B4129909C7AA",
+          "lines": [
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "path": "script/item/letter1.lua",
+          "sha256": "89789C2F05C8D290643DF6031A5B18A68695256BA044CCA2F9A15721AA5AE767",
+          "lines": [
+            15,
+            17,
+            19
+          ]
+        }
+      ]
+    },
+    "3": {
+      "marker": 189,
+      "item": 134,
+      "task": 1003,
+      "extra_event_item": 506,
+      "evidence": [
+        {
+          "path": "script/task/newtask/education/dragonfive.lua",
+          "sha256": "5ABF554B8F1CEDA37C109009C448A59DC0115114B487ACEE062C66010FEE38BD",
+          "lines": [
+            142,
+            154,
+            166,
+            167
+          ]
+        },
+        {
+          "path": "script/item/pack.lua",
+          "sha256": "05DB199566D78130D1644885200E9834216371A38AE27DCD8AC5B4129909C7AA",
+          "lines": [
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "path": "script/item/letter2.lua",
+          "sha256": "BF1AA87DE21A771E0B87A879E6084CD29DF6FDB31E6C06BC9B5F8C32A868AC60",
+          "lines": [
+            15,
+            17,
+            19
+          ]
+        }
+      ]
+    }
+  },
+  "item_registration": [
+    {
+      "source": {
+        "path": "settings/item/000/magicscript.txt",
+        "sha256": "4361B8D48DB3A075BE50AB34ECDEAEC119C93FB58CEE3E89229F1B0FE9BA7B19",
+        "lines": []
+      },
+      "rows": {
+        "131": "\\script\\item\\pack.lua",
+        "132": "\\script\\item\\letter.lua",
+        "133": "\\script\\item\\letter1.lua",
+        "134": "\\script\\item\\letter2.lua"
+      }
+    },
+    {
+      "source": {
+        "path": "settings/item/001/magicscript.txt",
+        "sha256": "4361B8D48DB3A075BE50AB34ECDEAEC119C93FB58CEE3E89229F1B0FE9BA7B19",
+        "lines": []
+      },
+      "rows": {
+        "131": "\\script\\item\\pack.lua",
+        "132": "\\script\\item\\letter.lua",
+        "133": "\\script\\item\\letter1.lua",
+        "134": "\\script\\item\\letter2.lua"
+      }
+    },
+    {
+      "source": {
+        "path": "settings/item/002/magicscript.txt",
+        "sha256": "4361B8D48DB3A075BE50AB34ECDEAEC119C93FB58CEE3E89229F1B0FE9BA7B19",
+        "lines": []
+      },
+      "rows": {
+        "131": "\\script\\item\\pack.lua",
+        "132": "\\script\\item\\letter.lua",
+        "133": "\\script\\item\\letter1.lua",
+        "134": "\\script\\item\\letter2.lua"
+      }
+    },
+    {
+      "source": {
+        "path": "settings/item/003/magicscript.txt",
+        "sha256": "4361B8D48DB3A075BE50AB34ECDEAEC119C93FB58CEE3E89229F1B0FE9BA7B19",
+        "lines": []
+      },
+      "rows": {
+        "131": "\\script\\item\\pack.lua",
+        "132": "\\script\\item\\letter.lua",
+        "133": "\\script\\item\\letter1.lua",
+        "134": "\\script\\item\\letter2.lua"
+      }
+    },
+    {
+      "source": {
+        "path": "settings/item/004/magicscript.txt",
+        "sha256": "D4288D122573ADBD25911DBCD9803546E09BE254A8477C533EE57E213AD85BF0",
+        "lines": []
+      },
+      "rows": {
+        "131": "\\script\\item\\pack.lua",
+        "132": "\\script\\item\\letter.lua",
+        "133": "\\script\\item\\letter1.lua",
+        "134": "\\script\\item\\letter2.lua"
+      }
+    },
+    {
+      "source": {
+        "path": "settings/item/magicscript.txt",
+        "sha256": "CFB587E53A838529F461E79B8660E1F1E3D6171483813EBE86B4F6BAA47DFC96",
+        "lines": []
+      },
+      "rows": {
+        "131": "\\script\\item\\pack.lua",
+        "132": "\\script\\item\\letter.lua",
+        "133": "\\script\\item\\letter1.lua",
+        "134": "\\script\\item\\letter2.lua"
+      }
+    }
+  ],
+  "pack_priority": [
+    183,
+    186,
+    189
+  ],
+  "side_start": {
+    "1050": {
+      "camp": 1,
+      "level": 20,
+      "main_min": 20,
+      "source": {
+        "path": "script/task/newtask/branch/zhengpai/branch_aoyunzong.lua",
+        "sha256": "1AE0E1FD15586DBCBDEF52CFD0125DD5C5CF507F9233201F90249C75836943CE",
+        "lines": [
+          201
+        ]
+      }
+    },
+    "1051": {
+      "camp": 1,
+      "level": 30,
+      "main_min": 70,
+      "source": {
+        "path": "script/task/newtask/branch/zhengpai/branch_aoyunzong.lua",
+        "sha256": "1AE0E1FD15586DBCBDEF52CFD0125DD5C5CF507F9233201F90249C75836943CE",
+        "lines": [
+          223
+        ]
+      }
+    },
+    "1052": {
+      "camp": 1,
+      "level": 40,
+      "main_min": 140,
+      "source": {
+        "path": "script/task/newtask/branch/zhengpai/branch_aoyunzong.lua",
+        "sha256": "1AE0E1FD15586DBCBDEF52CFD0125DD5C5CF507F9233201F90249C75836943CE",
+        "lines": [
+          243
+        ]
+      }
+    },
+    "1053": {
+      "camp": 1,
+      "level": 50,
+      "main_min": 210,
+      "source": {
+        "path": "script/task/newtask/branch/zhengpai/branch_aoyunzong.lua",
+        "sha256": "1AE0E1FD15586DBCBDEF52CFD0125DD5C5CF507F9233201F90249C75836943CE",
+        "lines": [
+          265
+        ]
+      }
+    },
+    "1054": {
+      "camp": 2,
+      "level": 20,
+      "main_min": 20,
+      "source": {
+        "path": "script/task/newtask/branch/zhongli/branch_liunanyun.lua",
+        "sha256": "23CA8B1510098D1C1D535532F89A810ECA5F24A5D873D79295D17E7D914967A8",
+        "lines": [
+          165
+        ]
+      }
+    },
+    "1055": {
+      "camp": 2,
+      "level": 30,
+      "main_min": 70,
+      "source": {
+        "path": "script/task/newtask/branch/zhongli/branch_liunanyun.lua",
+        "sha256": "23CA8B1510098D1C1D535532F89A810ECA5F24A5D873D79295D17E7D914967A8",
+        "lines": [
+          199
+        ]
+      }
+    },
+    "1056": {
+      "camp": 2,
+      "level": 40,
+      "main_min": 120,
+      "source": {
+        "path": "script/task/newtask/branch/zhongli/branch_liunanyun.lua",
+        "sha256": "23CA8B1510098D1C1D535532F89A810ECA5F24A5D873D79295D17E7D914967A8",
+        "lines": [
+          232
+        ]
+      }
+    },
+    "1057": {
+      "camp": 2,
+      "level": 50,
+      "main_min": 190,
+      "source": {
+        "path": "script/task/newtask/branch/zhongli/branch_liunanyun.lua",
+        "sha256": "23CA8B1510098D1C1D535532F89A810ECA5F24A5D873D79295D17E7D914967A8",
+        "lines": [
+          283
+        ]
+      }
+    },
+    "1058": {
+      "camp": 3,
+      "level": 20,
+      "main_min": 20,
+      "source": {
+        "path": "script/task/newtask/branch/xiepai/passerby_tuobahuaichuan.lua",
+        "sha256": "686552647734EB77E252DE170AE6958217D2BD0C23F2591A524AF674610F311A",
+        "lines": [
+          217
+        ]
+      }
+    },
+    "1059": {
+      "camp": 3,
+      "level": 30,
+      "main_min": 110,
+      "source": {
+        "path": "script/task/newtask/branch/xiepai/passerby_tuobahuaichuan.lua",
+        "sha256": "686552647734EB77E252DE170AE6958217D2BD0C23F2591A524AF674610F311A",
+        "lines": [
+          259
+        ]
+      }
+    },
+    "1060": {
+      "camp": 3,
+      "level": 40,
+      "main_min": 210,
+      "source": {
+        "path": "script/task/newtask/branch/xiepai/passerby_tuobahuaichuan.lua",
+        "sha256": "686552647734EB77E252DE170AE6958217D2BD0C23F2591A524AF674610F311A",
+        "lines": [
+          305
+        ]
+      }
+    },
+    "1061": {
+      "camp": 3,
+      "level": 50,
+      "main_min": 300,
+      "source": {
+        "path": "script/task/newtask/branch/xiepai/passerby_tuobahuaichuan.lua",
+        "sha256": "686552647734EB77E252DE170AE6958217D2BD0C23F2591A524AF674610F311A",
+        "lines": [
+          350
+        ]
+      }
+    }
+  },
+  "tutorial_gate": [
+    {
+      "path": "script/task/newtask/branch/zhengpai/branch_aoyunzong.lua",
+      "sha256": "1AE0E1FD15586DBCBDEF52CFD0125DD5C5CF507F9233201F90249C75836943CE",
+      "lines": [
+        23
+      ]
+    },
+    {
+      "path": "script/task/newtask/branch/zhongli/branch_liunanyun.lua",
+      "sha256": "23CA8B1510098D1C1D535532F89A810ECA5F24A5D873D79295D17E7D914967A8",
+      "lines": [
+        22
+      ]
+    },
+    {
+      "path": "script/task/newtask/branch/xiepai/passerby_tuobahuaichuan.lua",
+      "sha256": "686552647734EB77E252DE170AE6958217D2BD0C23F2591A524AF674610F311A",
+      "lines": [
+        22
+      ]
+    }
+  ],
+  "terminal": {
+    "path": "script/task/newtask/master/newtaskprize.lua",
+    "sha256": "675634FC31EDB232D7E8B81655F463FF5D61A42D2B367BA12B0891B3CBB19D91",
+    "lines": [
+      66,
+      68,
+      70
+    ]
+  },
+  "separate_helper": {
+    "path": "script/global/general/lenhbaitanthu.lua",
+    "sha256": "30B0DC4B7A22E0FC3B66145F7A63B5277C6BC03777CCB0E13F92EB8B1795A688",
+    "lines": [
+      136,
+      554
+    ]
+  },
+  "rules": {
+    "463": {
+      "task": 38,
+      "byte": 1,
+      "values": [
+        40
+      ],
+      "present": [],
+      "absent": [
+        135
+      ],
+      "min_level": 0,
+      "why": "Chỉ đi tìm dược liệu khi đã nhận yêu cầu của chủ quán và chưa có vật phẩm.",
+      "evidence": [
+        {
+          "path": "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj03.lua",
+          "sha256": "428D0A487CA3ECC6F4CA4FB7873AAEF606018870216D4F86FB3B4C6E26A76659",
+          "lines": []
+        },
+        {
+          "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_¾ÆµêÀÏ°å¶Ô»°.lua",
+          "sha256": "0F4B80285FE7AD2CF510079A4192395090CD779D6C74DCCC5F8612098CCD1D9B",
+          "lines": [
+            15,
+            16
+          ]
+        }
+      ]
+    },
+    "464": {
+      "task": 38,
+      "byte": 1,
+      "values": [
+        40
+      ],
+      "present": [],
+      "absent": [
+        116
+      ],
+      "min_level": 0,
+      "why": "Chỉ đi tìm dược liệu khi đã nhận yêu cầu của chủ quán và chưa có vật phẩm.",
+      "evidence": [
+        {
+          "path": "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj02.lua",
+          "sha256": "2ADB4400E7CC78815AAAAB2AAC9F368CB20165EE2A5C574567514C90B0490D45",
+          "lines": []
+        },
+        {
+          "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_¾ÆµêÀÏ°å¶Ô»°.lua",
+          "sha256": "0F4B80285FE7AD2CF510079A4192395090CD779D6C74DCCC5F8612098CCD1D9B",
+          "lines": [
+            15,
+            16
+          ]
+        }
+      ]
+    },
+    "465": {
+      "task": 38,
+      "byte": 1,
+      "values": [
+        40
+      ],
+      "present": [],
+      "absent": [
+        144
+      ],
+      "min_level": 0,
+      "why": "Chỉ đi tìm dược liệu khi đã nhận yêu cầu của chủ quán và chưa có vật phẩm.",
+      "evidence": [
+        {
+          "path": "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj04.lua",
+          "sha256": "1FFE9AD1C4214BFB2D0C025B069B9D0842FDF6F984EE4D3E439CF0D8DBDEF751",
+          "lines": []
+        },
+        {
+          "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_¾ÆµêÀÏ°å¶Ô»°.lua",
+          "sha256": "0F4B80285FE7AD2CF510079A4192395090CD779D6C74DCCC5F8612098CCD1D9B",
+          "lines": [
+            15,
+            16
+          ]
+        }
+      ]
+    },
+    "654": {
+      "task": 37,
+      "byte": 2,
+      "values": [
+        10
+      ],
+      "present": [],
+      "absent": [
+        227
+      ],
+      "min_level": 0,
+      "why": "Nhận thử luyện Ngũ Độc và chưa có vật phẩm tương ứng.",
+      "evidence": [
+        {
+          "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_01¶¾Éß.lua",
+          "sha256": "23F687883A1FA8AF1B12153D5F173CD08A049ACE57D3C44D833E11EC789BFECB",
+          "lines": []
+        },
+        {
+          "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_01¶¾Éß.lua",
+          "sha256": "23F687883A1FA8AF1B12153D5F173CD08A049ACE57D3C44D833E11EC789BFECB",
+          "lines": [
+            6
+          ]
+        }
+      ]
+    },
+    "655": {
+      "task": 37,
+      "byte": 2,
+      "values": [
+        10
+      ],
+      "present": [],
+      "absent": [
+        223
+      ],
+      "min_level": 0,
+      "why": "Nhận thử luyện Ngũ Độc và chưa có vật phẩm tương ứng.",
+      "evidence": [
+        {
+          "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_02¶¾Ð«.lua",
+          "sha256": "CD697046E33E07A17964904619EB2BEA4307906917F9FC957A80037EA8430904",
+          "lines": []
+        },
+        {
+          "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_02¶¾Ð«.lua",
+          "sha256": "CD697046E33E07A17964904619EB2BEA4307906917F9FC957A80037EA8430904",
+          "lines": [
+            6
+          ]
+        }
+      ]
+    },
+    "656": {
+      "task": 37,
+      "byte": 2,
+      "values": [
+        10
+      ],
+      "present": [],
+      "absent": [
+        224
+      ],
+      "min_level": 0,
+      "why": "Nhận thử luyện Ngũ Độc và chưa có vật phẩm tương ứng.",
+      "evidence": [
+        {
+          "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_03Ö©Öë.lua",
+          "sha256": "A9E86EDB03BBCB332A7208264C6EE359641AEDD7F24A7F41B3DAD82577BE7A5B",
+          "lines": []
+        },
+        {
+          "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_03Ö©Öë.lua",
+          "sha256": "A9E86EDB03BBCB332A7208264C6EE359641AEDD7F24A7F41B3DAD82577BE7A5B",
+          "lines": [
+            6
+          ]
+        }
+      ]
+    },
+    "657": {
+      "task": 37,
+      "byte": 2,
+      "values": [
+        10
+      ],
+      "present": [],
+      "absent": [
+        225
+      ],
+      "min_level": 0,
+      "why": "Nhận thử luyện Ngũ Độc và chưa có vật phẩm tương ứng.",
+      "evidence": [
+        {
+          "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_04ó¸òÜ.lua",
+          "sha256": "9F5585CB02EC4DC6B144EFB6C40BB71F5735E9D7570A010E161A782A16296899",
+          "lines": []
+        },
+        {
+          "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_04ó¸òÜ.lua",
+          "sha256": "9F5585CB02EC4DC6B144EFB6C40BB71F5735E9D7570A010E161A782A16296899",
+          "lines": [
+            6
+          ]
+        }
+      ]
+    },
+    "658": {
+      "task": 37,
+      "byte": 2,
+      "values": [
+        10
+      ],
+      "present": [],
+      "absent": [
+        226
+      ],
+      "min_level": 0,
+      "why": "Nhận thử luyện Ngũ Độc và chưa có vật phẩm tương ứng.",
+      "evidence": [
+        {
+          "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_05òÚò¼.lua",
+          "sha256": "9FAF08171E21CE53D6E83E33DA8EBD6064DD09537BE444D3EA28ACCD59937D66",
+          "lines": []
+        },
+        {
+          "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_05òÚò¼.lua",
+          "sha256": "9FAF08171E21CE53D6E83E33DA8EBD6064DD09537BE444D3EA28ACCD59937D66",
+          "lines": [
+            6
+          ]
+        }
+      ]
+    },
+    "659": {
+      "task": 37,
+      "byte": 2,
+      "values": [
+        10
+      ],
+      "present": [
+        223,
+        224,
+        225,
+        226,
+        227
+      ],
+      "absent": [],
+      "min_level": 0,
+      "why": "Cần đủ năm vật phẩm trước khi giao cho đệ tử trong động.",
+      "evidence": [
+        {
+          "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Â·ÈË_Îå¶¾µÜ×Ó2.lua",
+          "sha256": "DBD56898BAC116EC5EC357A3E0DD6CD9A69C0C868F7F85C7FB33399E0E87B844",
+          "lines": []
+        },
+        {
+          "path": "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Â·ÈË_Îå¶¾µÜ×Ó2.lua",
+          "sha256": "DBD56898BAC116EC5EC357A3E0DD6CD9A69C0C868F7F85C7FB33399E0E87B844",
+          "lines": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "838": {
+      "task": 36,
+      "byte": 2,
+      "values": [
+        10
+      ],
+      "present": [],
+      "absent": [],
+      "min_level": 0,
+      "why": "Phải nhận nhiệm vụ Hoa Khôi trận trước.",
+      "evidence": [
+        {
+          "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Õ½¶·_cylen_´äÑÌÃÅµÜ×Ó.lua",
+          "sha256": "29A843A224DDB44CEF361E6E5C241CCA27ACAB996BAC602813B65916D10497B6",
+          "lines": []
+        },
+        {
+          "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Õ½¶·_cylen_´äÑÌÃÅµÜ×Ó.lua",
+          "sha256": "29A843A224DDB44CEF361E6E5C241CCA27ACAB996BAC602813B65916D10497B6",
+          "lines": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "839": {
+      "task": 36,
+      "byte": 2,
+      "values": [
+        10
+      ],
+      "present": [
+        106
+      ],
+      "absent": [],
+      "min_level": 0,
+      "why": "Cần Hoa Tình (106) trước khi gặp Hoa Sứ ở lối ra.",
+      "evidence": [
+        {
+          "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_´äÑÌÃÅµÜ×Ó02.lua",
+          "sha256": "C1F0B7E3311537477DB7E3CAD287B85D925DF591B942005B7725B0B988ADCF55",
+          "lines": []
+        },
+        {
+          "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_´äÑÌÃÅµÜ×Ó02.lua",
+          "sha256": "C1F0B7E3311537477DB7E3CAD287B85D925DF591B942005B7725B0B988ADCF55",
+          "lines": [
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    "1142": {
+      "task": 31,
+      "byte": 1,
+      "values": [
+        5
+      ],
+      "present": [],
+      "absent": [
+        65
+      ],
+      "min_level": 0,
+      "why": "Phải nhận nhiệm vụ từ Thanh Phong; chưa có vật phẩm 65.",
+      "evidence": [
+        {
+          "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/¾®µ×ÃÔ¹¬/npc/wdenemy01/wdenemy01.lua",
+          "sha256": "0CE9FC2CDF2618B4EE54F4DA90AF581287C3B0F728C2892977C4D338A4C1F589",
+          "lines": []
+        },
+        {
+          "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/¾®µ×ÃÔ¹¬/npc/wdenemy01/wdenemy01.lua",
+          "sha256": "0CE9FC2CDF2618B4EE54F4DA90AF581287C3B0F728C2892977C4D338A4C1F589",
+          "lines": [
+            8
+          ]
+        }
+      ]
+    },
+    "1143": {
+      "task": 31,
+      "byte": 1,
+      "values": [
+        5
+      ],
+      "present": [
+        65
+      ],
+      "absent": [],
+      "min_level": 0,
+      "why": "Đã lấy vật phẩm 65 mới quay về giao Thanh Phong.",
+      "evidence": [
+        {
+          "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc01/wdnpc01.lua",
+          "sha256": "2254E1727F4E116A858835CFDE7C3E2C2BC8C15A007EE96A864BDD6B131303BB",
+          "lines": []
+        },
+        {
+          "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc01/wdnpc01.lua",
+          "sha256": "2254E1727F4E116A858835CFDE7C3E2C2BC8C15A007EE96A864BDD6B131303BB",
+          "lines": [
+            15
+          ]
+        }
+      ]
+    },
+    "1219": {
+      "task": 31,
+      "byte": 2,
+      "values": [
+        10
+      ],
+      "present": [
+        117
+      ],
+      "absent": [
+        8
+      ],
+      "min_level": 0,
+      "why": "Cần Sơn Lý Hồng (117) và chưa có Kim Tơ Hầu (8).",
+      "evidence": [
+        {
+          "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/npc/Õ½¶·_klen_½ðË¿ºïÍõ.lua",
+          "sha256": "63B8A5EC9E79E418279F98A66F516467AA58AE77F8D19C2EB7AE5B8A23ADC9FB",
+          "lines": []
+        },
+        {
+          "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/npc/Õ½¶·_klen_½ðË¿ºïÍõ.lua",
+          "sha256": "63B8A5EC9E79E418279F98A66F516467AA58AE77F8D19C2EB7AE5B8A23ADC9FB",
+          "lines": [
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "1220": {
+      "task": 31,
+      "byte": 2,
+      "values": [
+        10
+      ],
+      "present": [],
+      "absent": [
+        117,
+        8
+      ],
+      "min_level": 0,
+      "why": "Nhặt Sơn Lý Hồng sau khi nhận nhiệm vụ; không cần nhặt thêm nếu đã có Kim Tơ Hầu.",
+      "evidence": [
+        {
+          "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/obj/¼ñÊ°_klen_É½Àïºì.lua",
+          "sha256": "0C120A27F252F259843BAE270EEB78510B41D1DE90328DC70CD62DFE5E9FA77C",
+          "lines": []
+        },
+        {
+          "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/npc/Õ½¶·_klen_½ðË¿ºïÍõ.lua",
+          "sha256": "63B8A5EC9E79E418279F98A66F516467AA58AE77F8D19C2EB7AE5B8A23ADC9FB",
+          "lines": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "1221": {
+      "task": 31,
+      "byte": 2,
+      "values": [
+        20
+      ],
+      "present": [],
+      "absent": [],
+      "min_level": 0,
+      "why": "Phải giao Kim Tơ Hầu cho Đồng Tịch Nhan trước.",
+      "evidence": [
+        {
+          "path": "script/global/pgaming/npc/chuongmoncacphai/conlon.lua",
+          "sha256": "98FB08C04A89191C1AAEBDD23C6B0EE5671270D55C5AD24A9F94463F7B82E351",
+          "lines": []
+        },
+        {
+          "path": "script/global/pgaming/npc/chuongmoncacphai/conlon.lua",
+          "sha256": "98FB08C04A89191C1AAEBDD23C6B0EE5671270D55C5AD24A9F94463F7B82E351",
+          "lines": [
+            90
+          ]
+        }
+      ]
+    },
+    "147": {
+      "task": 71,
+      "byte": 0,
+      "values": [
+        2,
+        3
+      ],
+      "present": [],
+      "absent": [],
+      "min_level": 0,
+      "why": "Thuyết phục Tô Trung hoặc nghe lý do tòng quân trước khi quay lại.",
+      "evidence": [
+        {
+          "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+          "sha256": "AD44F600A9FFCE6E7315AD0DEDFD72A26B3AF0873426E317510E22CE8B901879",
+          "lines": []
+        },
+        {
+          "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+          "sha256": "AD44F600A9FFCE6E7315AD0DEDFD72A26B3AF0873426E317510E22CE8B901879",
+          "lines": [
+            12,
+            23
+          ]
+        }
+      ]
+    },
+    "49": {
+      "task": 47,
+      "byte": 0,
+      "values": [
+        1
+      ],
+      "present": [],
+      "absent": [
+        182
+      ],
+      "min_level": 0,
+      "why": "Nhận nhiệm vụ tìm ngọc bội trước; chưa có vật phẩm 182.",
+      "evidence": [
+        {
+          "path": "script/Á½ºþÇø/°ÍÁêÏØ/obj/ÓñÅå.lua",
+          "sha256": "E565F13F798FD243F70173AD8C056256C1003C750E0AE40363FA99B673E58DF5",
+          "lines": []
+        },
+        {
+          "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË2¹ÅÀÏÌ«¶Ô»°.lua",
+          "sha256": "D075045D85B59794A8056574CC0FA96D07813187DA51D46D43D99F617F90B70F",
+          "lines": []
+        }
+      ]
+    },
+    "50": {
+      "task": 47,
+      "byte": 0,
+      "values": [
+        1
+      ],
+      "present": [
+        182
+      ],
+      "absent": [],
+      "min_level": 0,
+      "why": "Mang ngọc bội 182 về Cổ Lão Thái.",
+      "evidence": [
+        {
+          "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË2¹ÅÀÏÌ«¶Ô»°.lua",
+          "sha256": "D075045D85B59794A8056574CC0FA96D07813187DA51D46D43D99F617F90B70F",
+          "lines": []
+        },
+        {
+          "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË2¹ÅÀÏÌ«¶Ô»°.lua",
+          "sha256": "D075045D85B59794A8056574CC0FA96D07813187DA51D46D43D99F617F90B70F",
+          "lines": []
+        }
+      ]
+    },
+    "61": {
+      "task": 44,
+      "byte": 0,
+      "values": [
+        20
+      ],
+      "present": [],
+      "absent": [],
+      "min_level": 0,
+      "why": "Gặp người dạy võ trước khi quay về.",
+      "evidence": [
+        {
+          "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË5»¢×Óµù¶Ô»°.lua",
+          "sha256": "D2256F6A98E90BCFB3AF408C851DC62E519B13C8C273B9BB71713EA5606D4EA5",
+          "lines": []
+        },
+        {
+          "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË5»¢×Óµù¶Ô»°.lua",
+          "sha256": "D2256F6A98E90BCFB3AF408C851DC62E519B13C8C273B9BB71713EA5606D4EA5",
+          "lines": []
+        }
+      ]
+    },
+    "67": {
+      "task": 49,
+      "byte": 0,
+      "values": [
+        1
+      ],
+      "present": [],
+      "absent": [
+        179
+      ],
+      "min_level": 0,
+      "why": "Đã nhận nhiệm vụ và chưa có dược liệu 179.",
+      "evidence": [
+        {
+          "path": "script/global/pgaming/npc/hieuthuoc/thon/giangtanthon.lua",
+          "sha256": "4AB55685A07CB6AA2D81D6B2D792003CA518CF31CF215A86B51C7D8544A61944",
+          "lines": []
+        },
+        {
+          "path": "script/global/pgaming/npc/hieuthuoc/thon/giangtanthon.lua",
+          "sha256": "4AB55685A07CB6AA2D81D6B2D792003CA518CF31CF215A86B51C7D8544A61944",
+          "lines": []
+        }
+      ]
+    },
+    "130": {
+      "task": 68,
+      "byte": 0,
+      "values": [
+        3
+      ],
+      "present": [
+        187
+      ],
+      "absent": [],
+      "min_level": 0,
+      "why": "Cần vật phẩm 187 trước khi giao.",
+      "evidence": [
+        {
+          "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÆòØ¤¶Ô»°.lua",
+          "sha256": "36A53EE2BCFE5759822B99B92497D769DC6F050BEAC010BEDBD944C66122D08B",
+          "lines": []
+        },
+        {
+          "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÆòØ¤¶Ô»°.lua",
+          "sha256": "36A53EE2BCFE5759822B99B92497D769DC6F050BEAC010BEDBD944C66122D08B",
+          "lines": []
+        }
+      ]
+    },
+    "166": {
+      "task": 25,
+      "byte": 0,
+      "values": [
+        3
+      ],
+      "present": [],
+      "absent": [],
+      "min_level": 0,
+      "why": "Nhận việc trước khi đến khách điếm.",
+      "evidence": [
+        {
+          "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Ö°ÄÜ_¿ÍÕ»ÀÏ°åÄï.lua",
+          "sha256": "10D268B3F178B65D45340066514218681EADF161B5B0E4C63C162D4B9AFB6C73",
+          "lines": []
+        },
+        {
+          "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Ö°ÄÜ_¿ÍÕ»ÀÏ°åÄï.lua",
+          "sha256": "10D268B3F178B65D45340066514218681EADF161B5B0E4C63C162D4B9AFB6C73",
+          "lines": []
+        }
+      ]
+    },
+    "173": {
+      "task": 26,
+      "byte": 0,
+      "values": [
+        3
+      ],
+      "present": [],
+      "absent": [],
+      "min_level": 0,
+      "why": "Nhận lời chuyển tin trước khi đến NPC.",
+      "evidence": [
+        {
+          "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÕÔÃ¼¶ù.lua",
+          "sha256": "08B9163B3E7FD73BBFE09CC4F5AB1037C8675F5CD175DC6A36A88DA953C9DC46",
+          "lines": []
+        },
+        {
+          "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÕÔÃ¼¶ù.lua",
+          "sha256": "08B9163B3E7FD73BBFE09CC4F5AB1037C8675F5CD175DC6A36A88DA953C9DC46",
+          "lines": []
+        }
+      ]
+    },
+    "174": {
+      "task": 26,
+      "byte": 0,
+      "values": [
+        6
+      ],
+      "present": [],
+      "absent": [],
+      "min_level": 0,
+      "why": "Đã gặp người nhận tin mới quay lại.",
+      "evidence": [
+        {
+          "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÆòØ¤.lua",
+          "sha256": "B369C1C9B6DDCEC58AC517EAF0805858ECE8A0A0560BE4D10A4540F352CF1A2A",
+          "lines": []
+        },
+        {
+          "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÆòØ¤.lua",
+          "sha256": "B369C1C9B6DDCEC58AC517EAF0805858ECE8A0A0560BE4D10A4540F352CF1A2A",
+          "lines": []
+        }
+      ]
+    },
+    "216": {
+      "task": 18,
+      "byte": 0,
+      "values": [
+        6
+      ],
+      "present": [],
+      "absent": [],
+      "min_level": 0,
+      "why": "Đã hoàn thành việc được giao mới quay lại cửa hàng.",
+      "evidence": [
+        {
+          "path": "script/global/pgaming/npc/taphoa/thon/longtuyenthon.lua",
+          "sha256": "4A6DC10279427AA66AE579201F084943E9533C74EAF942959F8A1D7749CECCD4",
+          "lines": []
+        },
+        {
+          "path": "script/global/pgaming/npc/taphoa/thon/longtuyenthon.lua",
+          "sha256": "4A6DC10279427AA66AE579201F084943E9533C74EAF942959F8A1D7749CECCD4",
+          "lines": []
+        }
+      ]
+    },
+    "229": {
+      "task": 20,
+      "byte": 0,
+      "values": [
+        5
+      ],
+      "present": [],
+      "absent": [
+        231
+      ],
+      "min_level": 0,
+      "why": "Đã nhận yêu cầu và chưa có vật phẩm 231; xem hội thoại cửa hàng.",
+      "evidence": [
+        {
+          "path": "script/global/pgaming/npc/taphoa/thon/longtuyenthon.lua",
+          "sha256": "4A6DC10279427AA66AE579201F084943E9533C74EAF942959F8A1D7749CECCD4",
+          "lines": []
+        },
+        {
+          "path": "script/global/pgaming/npc/taphoa/thon/longtuyenthon.lua",
+          "sha256": "4A6DC10279427AA66AE579201F084943E9533C74EAF942959F8A1D7749CECCD4",
+          "lines": []
+        }
+      ]
+    },
+    "230": {
+      "task": 20,
+      "byte": 0,
+      "values": [
+        5
+      ],
+      "present": [],
+      "absent": [
+        232
+      ],
+      "min_level": 0,
+      "why": "Đã nhận yêu cầu và chưa có vật phẩm 232.",
+      "evidence": [
+        {
+          "path": "script/½­ÄÏÇø/ÁúÈª´å/obj/¼ñÊ°_°×Ñ©°ÙºÏ.lua",
+          "sha256": "7D54D6E8DA22F91A7AC8610A8FC39F970C9DDB6C70D2BE4FF53868CF4E546EBD",
+          "lines": []
+        },
+        {
+          "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÖÓÀë.lua",
+          "sha256": "EB62D5E0A67D48A2E993C1ED9334CC05E659EC1D026AC3CB60F139BD0330B6BF",
+          "lines": []
+        }
+      ]
+    },
+    "231": {
+      "task": 20,
+      "byte": 0,
+      "values": [
+        5
+      ],
+      "present": [
+        231,
+        232
+      ],
+      "absent": [],
+      "min_level": 0,
+      "why": "Cần cả hai vật phẩm 231 và 232 trước khi giao.",
+      "evidence": [
+        {
+          "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÖÓÀë.lua",
+          "sha256": "EB62D5E0A67D48A2E993C1ED9334CC05E659EC1D026AC3CB60F139BD0330B6BF",
+          "lines": []
+        },
+        {
+          "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÖÓÀë.lua",
+          "sha256": "EB62D5E0A67D48A2E993C1ED9334CC05E659EC1D026AC3CB60F139BD0330B6BF",
+          "lines": []
+        }
+      ]
+    }
+  },
+  "hints": [
+    {
+      "faction": 0,
+      "category": 6,
+      "task": 7,
+      "byte": 0,
+      "text": "Thiếu Lâm: đang thuộc bổn môn, hệ Kim; nhận xuất sư từ cấp 50 tại Huyền Nan khi task 7 = 60*256. Giao đủ bốn bảo vật ở trạng thái 60*256+10.",
+      "source": {
+        "path": "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÂÞººÌÃ/npc/Â·ÈË_ÐþÄÑ.lua",
+        "sha256": "8C33EE7430A5A1EAFDD926B5D9D03F261FEBE3732C2ECEAF08FC04F062D76D30",
+        "lines": []
+      }
+    },
+    {
+      "faction": 1,
+      "category": 8,
+      "task": 121,
+      "byte": 0,
+      "text": "Cấp 90, danh vọng cấp 5, đã ký danh Thiên Vương (task 38 byte 1 = 127), không đang thuộc Thiên Vương. Theo NPC nếu cần nhận lại thư.",
+      "source": {
+        "path": "script/½­ÄÏÇø/ÁÙ°²/ÁÙ°²/npc/Â·ÈË_ÕÅÐ¡Èª.lua",
+        "sha256": "62A1F02F52FA68CEF05D86D2490D8B5D4CD43E68491B6E4E1CFDE5DF5863B833",
+        "lines": []
+      }
+    },
+    {
+      "faction": 1,
+      "category": 10,
+      "task": 38,
+      "byte": 1,
+      "text": "Ký danh: cấp 10, không đang thuộc Thiên Vương. 20 gặp chủ quán; 40 tìm ba dược liệu; 60 chờ rượu; 80 giao rượu; 127 đã hoàn thành.",
+      "source": {
+        "path": "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc01/twnpc01.lua",
+        "sha256": "0F1E721489D2332959175C42760E4CE5C69B047A7201CCF4A30CEFAA19984963",
+        "lines": []
+      }
+    },
+    {
+      "faction": 3,
+      "category": 8,
+      "task": 124,
+      "byte": 0,
+      "text": "Cấp 90, danh vọng cấp 5, ký danh Ngũ Độc (task 37 byte 2 = 127), không đang thuộc Ngũ Độc.",
+      "source": {
+        "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÆÝÔÊÕæ.lua",
+        "sha256": "C2572270DF7E5815A17003E09B65F7CAACBD8AE0B389E3F73EFDF71B6A7D8CE3",
+        "lines": []
+      }
+    },
+    {
+      "faction": 3,
+      "category": 10,
+      "task": 37,
+      "byte": 2,
+      "text": "Ký danh cấp 10, task 37 byte 2: 0 chưa nhận; 10 thử luyện; 127 hoàn thành. NPC đầu vào có lỗi gọi GetFaction thiếu dấu ngoặc, không sao chép lỗi.",
+      "source": {
+        "path": "script/½­ÄÏÇø/Îå¶¾½Ì/Îå¶¾½Ì/npc/Â·ÈË_Îå¶¾µÜ×Ó1.lua",
+        "sha256": "A4B8CAB9AF442D6D2700D108290F1E81C6BF81AAF20430389382700F25648112",
+        "lines": []
+      }
+    },
+    {
+      "faction": 5,
+      "category": 8,
+      "task": 126,
+      "byte": 0,
+      "text": "Cấp 90, danh vọng cấp 5, ký danh Thúy Yên (task 36 byte 2 = 127), không đang thuộc Thúy Yên.",
+      "source": {
+        "path": "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/npc/Â·ÈË_¶ÎË¼³É.lua",
+        "sha256": "08CBF0C5B437E48D779F6AB8AD58CE96724DAD928518A2536E65BC71BF7B09FF",
+        "lines": []
+      }
+    },
+    {
+      "faction": 5,
+      "category": 10,
+      "task": 36,
+      "byte": 2,
+      "text": "Ký danh cấp 10, không đang thuộc Thúy Yên; 10 thử luyện; 127 hoàn thành.",
+      "source": {
+        "path": "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_´äÑÌÃÅµÜ×Ó01.lua",
+        "sha256": "F2E32B66362EC8DEB75BDCE5D5EE612A871998E43D125280326B905F0B8C6498",
+        "lines": []
+      }
+    },
+    {
+      "faction": 8,
+      "category": 8,
+      "task": 129,
+      "byte": 0,
+      "text": "Cấp 90, danh vọng cấp 5, ký danh Võ Đang (task 31 byte 1 = 127), không đang thuộc Võ Đang.",
+      "source": {
+        "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/Â·ÈË_ÀîÌìÄ¿.lua",
+        "sha256": "D4F45CD9E9D1799BA5F1A46A72412BCBD253EAE14D674EB1017EB2E5F9A0AFFD",
+        "lines": []
+      }
+    },
+    {
+      "faction": 8,
+      "category": 10,
+      "task": 31,
+      "byte": 1,
+      "text": "Ký danh cấp 10; 5 thử luyện, 127 hoàn thành. Nhận nhiệm vụ từ Thanh Phong trước khi vào động.",
+      "source": {
+        "path": "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc01/wdnpc01.lua",
+        "sha256": "2254E1727F4E116A858835CFDE7C3E2C2BC8C15A007EE96A864BDD6B131303BB",
+        "lines": []
+      }
+    },
+    {
+      "faction": 9,
+      "category": 8,
+      "task": 130,
+      "byte": 0,
+      "text": "Cấp 90, danh vọng cấp 5, ký danh Côn Lôn (task 31 byte 2 = 127), không đang thuộc Côn Lôn.",
+      "source": {
+        "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Ì¾Ï¢ÀÏÈË.lua",
+        "sha256": "BECED4D2B9880CB192C95CCC1F944530E1071A74CBB8D3296506B68E561C743F",
+        "lines": []
+      }
+    },
+    {
+      "faction": 9,
+      "category": 10,
+      "task": 31,
+      "byte": 2,
+      "text": "Ký danh cấp 10: 0 chưa nhận, 10 thử luyện, 20 đã giao Kim Tơ Hầu, 127 hoàn thành. Nhặt Sơn Lý Hồng trước khi đánh khỉ.",
+      "source": {
+        "path": "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Í¯Ï¦ÑÕ.lua",
+        "sha256": "6F6F303D70F94EBC59F07A8F44485A11936B9BA4727E78EA85E7798DE40932EE",
+        "lines": []
+      }
+    }
+  ],
+  "files": {
+    "settings/faction/ÃÅÅÉÉè¶¨.ini": "3A59162C9D6A3C350B42D3234F14D6930BC85AB4EC54DC498B3A1078652FA8D9",
+    "settings/faction/ÃƒÃ…Ã…Ã‰Ã‰Ã¨Â¶Â¨.ini": "03AEB1792449CB1297A8EA1C4209D920389D8D2311236FFA8EE9CD6E5E352F5D",
+    "script/task/newtask/newtask_head.lua": "DFBE04461B0EB099A4B303FA6DD1190AD768C9DD45F48FD40ABCE854EE0C58CB",
+    "script/task/newtask/education/dragonfive.lua": "5ABF554B8F1CEDA37C109009C448A59DC0115114B487ACEE062C66010FEE38BD",
+    "script/item/pack.lua": "05DB199566D78130D1644885200E9834216371A38AE27DCD8AC5B4129909C7AA",
+    "script/item/letter.lua": "F3477CF736B9AED7100D5DEE47F13E741010E0B72013D6EBF9B48FE70ACBB7B0",
+    "script/item/letter1.lua": "89789C2F05C8D290643DF6031A5B18A68695256BA044CCA2F9A15721AA5AE767",
+    "script/item/letter2.lua": "BF1AA87DE21A771E0B87A879E6084CD29DF6FDB31E6C06BC9B5F8C32A868AC60",
+    "settings/item/000/magicscript.txt": "4361B8D48DB3A075BE50AB34ECDEAEC119C93FB58CEE3E89229F1B0FE9BA7B19",
+    "settings/item/001/magicscript.txt": "4361B8D48DB3A075BE50AB34ECDEAEC119C93FB58CEE3E89229F1B0FE9BA7B19",
+    "settings/item/002/magicscript.txt": "4361B8D48DB3A075BE50AB34ECDEAEC119C93FB58CEE3E89229F1B0FE9BA7B19",
+    "settings/item/003/magicscript.txt": "4361B8D48DB3A075BE50AB34ECDEAEC119C93FB58CEE3E89229F1B0FE9BA7B19",
+    "settings/item/004/magicscript.txt": "D4288D122573ADBD25911DBCD9803546E09BE254A8477C533EE57E213AD85BF0",
+    "settings/item/magicscript.txt": "CFB587E53A838529F461E79B8660E1F1E3D6171483813EBE86B4F6BAA47DFC96",
+    "script/task/newtask/branch/zhengpai/branch_aoyunzong.lua": "1AE0E1FD15586DBCBDEF52CFD0125DD5C5CF507F9233201F90249C75836943CE",
+    "script/task/newtask/branch/zhongli/branch_liunanyun.lua": "23CA8B1510098D1C1D535532F89A810ECA5F24A5D873D79295D17E7D914967A8",
+    "script/task/newtask/branch/xiepai/passerby_tuobahuaichuan.lua": "686552647734EB77E252DE170AE6958217D2BD0C23F2591A524AF674610F311A",
+    "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_¾ÆµêÀÏ°å¶Ô»°.lua": "0F4B80285FE7AD2CF510079A4192395090CD779D6C74DCCC5F8612098CCD1D9B",
+    "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj03.lua": "428D0A487CA3ECC6F4CA4FB7873AAEF606018870216D4F86FB3B4C6E26A76659",
+    "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj02.lua": "2ADB4400E7CC78815AAAAB2AAC9F368CB20165EE2A5C574567514C90B0490D45",
+    "script/Á½ºþÇø/ÎäÁêÉ½/ÎäÁêÉ½/obj/twobj04.lua": "1FFE9AD1C4214BFB2D0C025B069B9D0842FDF6F984EE4D3E439CF0D8DBDEF751",
+    "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_01¶¾Éß.lua": "23F687883A1FA8AF1B12153D5F173CD08A049ACE57D3C44D833E11EC789BFECB",
+    "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_02¶¾Ð«.lua": "CD697046E33E07A17964904619EB2BEA4307906917F9FC957A80037EA8430904",
+    "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_03Ö©Öë.lua": "A9E86EDB03BBCB332A7208264C6EE359641AEDD7F24A7F41B3DAD82577BE7A5B",
+    "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_04ó¸òÜ.lua": "9F5585CB02EC4DC6B144EFB6C40BB71F5735E9D7570A010E161A782A16296899",
+    "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Õ½¶·_wuen_05òÚò¼.lua": "9FAF08171E21CE53D6E83E33DA8EBD6064DD09537BE444D3EA28ACCD59937D66",
+    "script/½­ÄÏÇø/Îå¶¾½Ì/ÈëÃÅÃÔ¹¬/npc/Â·ÈË_Îå¶¾µÜ×Ó2.lua": "DBD56898BAC116EC5EC357A3E0DD6CD9A69C0C868F7F85C7FB33399E0E87B844",
+    "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Õ½¶·_cylen_´äÑÌÃÅµÜ×Ó.lua": "29A843A224DDB44CEF361E6E5C241CCA27ACAB996BAC602813B65916D10497B6",
+    "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_´äÑÌÃÅµÜ×Ó02.lua": "C1F0B7E3311537477DB7E3CAD287B85D925DF591B942005B7725B0B988ADCF55",
+    "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/¾®µ×ÃÔ¹¬/npc/wdenemy01/wdenemy01.lua": "0CE9FC2CDF2618B4EE54F4DA90AF581287C3B0F728C2892977C4D338A4C1F589",
+    "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/wdnpc01/wdnpc01.lua": "2254E1727F4E116A858835CFDE7C3E2C2BC8C15A007EE96A864BDD6B131303BB",
+    "script/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/npc/Õ½¶·_klen_½ðË¿ºïÍõ.lua": "63B8A5EC9E79E418279F98A66F516467AA58AE77F8D19C2EB7AE5B8A23ADC9FB",
+    "script/Î÷±±±±Çø/À¥ÂØÅÉ/¿ì»îÁÖÃÔ¹¬/obj/¼ñÊ°_klen_É½Àïºì.lua": "0C120A27F252F259843BAE270EEB78510B41D1DE90328DC70CD62DFE5E9FA77C",
+    "script/global/pgaming/npc/chuongmoncacphai/conlon.lua": "98FB08C04A89191C1AAEBDD23C6B0EE5671270D55C5AD24A9F94463F7B82E351",
+    "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua": "AD44F600A9FFCE6E7315AD0DEDFD72A26B3AF0873426E317510E22CE8B901879",
+    "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË4Ð¡Óæ¶Ô»°.lua": "3704A92D7143D79B37CF746A1F2509E12AB99A9814F998C5415CDE49D0B1C100",
+    "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË9°¢·¼¶Ô»°.lua": "05CA159098053B2B657653692957D70F15B69163D8650C784D52C2823890A9B9",
+    "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË5ÓÎ¿Í¶Ô»°.lua": "C7137250D0DCC93075592918727FAF5D4FD29201B75D99D7AD01C9AEF8DC7C73",
+    "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË5»¢×Óµù¶Ô»°.lua": "D2256F6A98E90BCFB3AF408C851DC62E519B13C8C273B9BB71713EA5606D4EA5",
+    "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË8ÎâºìÃ·¶Ô»°.lua": "E7FEBD3B6BA1C6DFEE7D4A66E1E8C59E6589CBB8BAE28770FC56DF19CD0E61DB",
+    "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË3»¢×Ó¶Ô»°.lua": "02DBE88E1F7ED7F89C713F8B486F9694E57A8193B6CD317B1C1CD350EE9DB618",
+    "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Â³Ò¯¶Ô»°.lua": "050AFAB15CF92D17D8947859C06EC02F0043CCBF60E769441B4F9E380DF0B3A1",
+    "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Å£Å£¶Ô»°.lua": "1F5C4A39AD31ADED5C59A9ECAAB2AC641EB67B6FC5214F1C9E1FE8D420A3E7D2",
+    "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_ÀîÔ¥¶Ô»°.lua": "B403D4F25E8DF3918442EE187851FEDC6197DB5FC5078325A7CCC42D3A961DFE",
+    "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÀÏÖì¶Ô»°.lua": "7E92F1EF6B19EF00C22C7C48C271E1542980B9DDAA521C00DAF03BA5C4579A5D",
+    "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ó¯Ó¯¶Ô»°.lua": "4623DE042ED1FF69F61B740599B067EA3FB7BBEE84E903319891B20A840C213E",
+    "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ë«Ë«¶Ô»°.lua": "2EFB9E42CFF3363967B756B355CDBE5A5655DE5354526438F2C887EABE244867",
+    "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ð¡Áú¶Ô»°.lua": "8B4E0F6582ADF7F53EC02A0239BF07B38EBE5BBF70113D77CC2B916E881C8770",
+    "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ð¡À¼¶Ô»°.lua": "0C381E05E8D7CF92667456B9A508204392A219BAB1A4CF74B5C403A7C1B0E08F",
+    "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÉÏ¹ÙÇï.lua": "85BE7EE3CB39A2DA03CDC8BBED0076D986FC39C04622D1C015BC6A4D11F18051",
+    "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÆòØ¤.lua": "B369C1C9B6DDCEC58AC517EAF0805858ECE8A0A0560BE4D10A4540F352CF1A2A",
+    "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Ö°ÄÜ_¿ÍÕ»ÀÏ°åÄï.lua": "10D268B3F178B65D45340066514218681EADF161B5B0E4C63C162D4B9AFB6C73",
+    "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Ö°ÄÜ_ÎäÊ¦.lua": "B44AB710F34D9E3DA5667263A147C2E9A37393CC8FB89CFF0A220330FB988638",
+    "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Âê&°¢È«.lua": "321757A84BEBF2683AEBCC219EA5840FB13DDC8FAD1D90F22003886D89B96204",
+    "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Çí.lua": "BC6959042F488F080A3193F1A66C87FEA22CC8613820A46A60E460F051ABDC58",
+    "script/global/pgaming/npc/taphoa/thon/longtuyenthon.lua": "4A6DC10279427AA66AE579201F084943E9533C74EAF942959F8A1D7749CECCD4",
+    "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_Åí·Å.lua": "CBD7E0BE74D88F69D414EB27899C74BC4B5E34889C07EBC5B19B0EE58E29F97F",
+    "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÖÓÀë.lua": "EB62D5E0A67D48A2E993C1ED9334CC05E659EC1D026AC3CB60F139BD0330B6BF",
+    "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË2¹ÅÀÏÌ«¶Ô»°.lua": "D075045D85B59794A8056574CC0FA96D07813187DA51D46D43D99F617F90B70F",
+    "script/Á½ºþÇø/°ÍÁêÏØ/obj/ÓñÅå.lua": "E565F13F798FD243F70173AD8C056256C1003C750E0AE40363FA99B673E58DF5",
+    "script/global/pgaming/npc/hieuthuoc/thon/giangtanthon.lua": "4AB55685A07CB6AA2D81D6B2D792003CA518CF31CF215A86B51C7D8544A61944",
+    "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÆòØ¤¶Ô»°.lua": "36A53EE2BCFE5759822B99B92497D769DC6F050BEAC010BEDBD944C66122D08B",
+    "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÕÔÃ¼¶ù.lua": "08B9163B3E7FD73BBFE09CC4F5AB1037C8675F5CD175DC6A36A88DA953C9DC46",
+    "script/½­ÄÏÇø/ÁúÈª´å/obj/¼ñÊ°_°×Ñ©°ÙºÏ.lua": "7D54D6E8DA22F91A7AC8610A8FC39F970C9DDB6C70D2BE4FF53868CF4E546EBD",
+    "script/ÖÐÔ­±±Çø/ÉÙÁÖÅÉ/ÂÞººÌÃ/npc/Â·ÈË_ÐþÄÑ.lua": "8C33EE7430A5A1EAFDD926B5D9D03F261FEBE3732C2ECEAF08FC04F062D76D30",
+    "script/½­ÄÏÇø/ÁÙ°²/ÁÙ°²/npc/Â·ÈË_ÕÅÐ¡Èª.lua": "62A1F02F52FA68CEF05D86D2490D8B5D4CD43E68491B6E4E1CFDE5DF5863B833",
+    "script/Á½ºþÇø/ÌìÍõ°ï/ÌìÍõ°ï/npc/twnpc01/twnpc01.lua": "0F1E721489D2332959175C42760E4CE5C69B047A7201CCF4A30CEFAA19984963",
+    "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÆÝÔÊÕæ.lua": "C2572270DF7E5815A17003E09B65F7CAACBD8AE0B389E3F73EFDF71B6A7D8CE3",
+    "script/½­ÄÏÇø/Îå¶¾½Ì/Îå¶¾½Ì/npc/Â·ÈË_Îå¶¾µÜ×Ó1.lua": "A4B8CAB9AF442D6D2700D108290F1E81C6BF81AAF20430389382700F25648112",
+    "script/Î÷ÄÏÄÏÇø/´óÀí¸®/´óÀí¸®/npc/Â·ÈË_¶ÎË¼³É.lua": "08CBF0C5B437E48D779F6AB8AD58CE96724DAD928518A2536E65BC71BF7B09FF",
+    "script/Î÷ÄÏÄÏÇø/´äÑÌÃÅ/´äÑÌÃÅ/npc/Â·ÈË_´äÑÌÃÅµÜ×Ó01.lua": "F2E32B66362EC8DEB75BDCE5D5EE612A871998E43D125280326B905F0B8C6498",
+    "script/ÖÐÔ­ÄÏÇø/Îäµ±ÅÉ/Îäµ±ÅÉ/npc/Â·ÈË_ÀîÌìÄ¿.lua": "D4F45CD9E9D1799BA5F1A46A72412BCBD253EAE14D674EB1017EB2E5F9A0AFFD",
+    "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Ì¾Ï¢ÀÏÈË.lua": "BECED4D2B9880CB192C95CCC1F944530E1071A74CBB8D3296506B68E561C743F",
+    "script/Î÷±±±±Çø/À¥ÂØÅÉ/À¥ÂØÅÉ/npc/Â·ÈË_Í¯Ï¦ÑÕ.lua": "6F6F303D70F94EBC59F07A8F44485A11936B9BA4727E78EA85E7798DE40932EE",
+    "script/task/newtask/master/newtaskprize.lua": "675634FC31EDB232D7E8B81655F463FF5D61A42D2B367BA12B0891B3CBB19D91",
+    "script/global/general/lenhbaitanthu.lua": "30B0DC4B7A22E0FC3B66145F7A63B5277C6BC03777CCB0E13F92EB8B1795A688",
+    "script/global/station.lua": "66AE191812D8FDBCBC642393095C1BC821618A53EDFDC7B80FF2B82F8584F2F1",
+    "script/global/gm/gm_script.lua": "E6143EE3038F5F376B171B88FD288BCE1F4B014BB63EC84EA19AEC5A6A5322CB",
+    "script/task/newtask/map_index.lua": "93959E2979916701F5DB83BC314FEBA53C2B8F8F712016C9595BE0D9A05D2112"
+  },
+  "village_hints": {
+    "101": {
+      "task": 46,
+      "done": [
+        2
+      ],
+      "evidence": [
+        {
+          "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË4Ð¡Óæ¶Ô»°.lua",
+          "sha256": "3704A92D7143D79B37CF746A1F2509E12AB99A9814F998C5415CDE49D0B1C100",
+          "lines": [
+            17
+          ]
+        }
+      ]
+    },
+    "102": {
+      "task": 48,
+      "done": [
+        3
+      ],
+      "evidence": [
+        {
+          "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË9°¢·¼¶Ô»°.lua",
+          "sha256": "05CA159098053B2B657653692957D70F15B69163D8650C784D52C2823890A9B9",
+          "lines": [
+            16
+          ]
+        }
+      ]
+    },
+    "103": {
+      "task": 47,
+      "done": [
+        3
+      ],
+      "evidence": [
+        {
+          "path": "script/Á½ºþÇø/°ÍÁêÏØ/npc/°ÍÁêÏØ_Â·ÈË5ÓÎ¿Í¶Ô»°.lua",
+          "sha256": "C7137250D0DCC93075592918727FAF5D4FD29201B75D99D7AD01C9AEF8DC7C73",
+          "lines": [
+            33
+          ]
+        }
+      ]
+    },
+    "201": {
+      "task": 44,
+      "done": [
+        100
+      ],
+      "evidence": [
+        {
+          "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË5»¢×Óµù¶Ô»°.lua",
+          "sha256": "D2256F6A98E90BCFB3AF408C851DC62E519B13C8C273B9BB71713EA5606D4EA5",
+          "lines": [
+            18
+          ]
+        }
+      ]
+    },
+    "202": {
+      "task": 49,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË8ÎâºìÃ·¶Ô»°.lua",
+          "sha256": "E7FEBD3B6BA1C6DFEE7D4A66E1E8C59E6589CBB8BAE28770FC56DF19CD0E61DB",
+          "lines": [
+            13
+          ]
+        }
+      ]
+    },
+    "203": {
+      "task": 45,
+      "done": [
+        100
+      ],
+      "evidence": [
+        {
+          "path": "script/Î÷ÄÏ±±Çø/½­½ò´å/Â·ÈËnpc/Î÷ÄÏ±±Çø--½­½ò´å-Â·ÈË3»¢×Ó¶Ô»°.lua",
+          "sha256": "02DBE88E1F7ED7F89C713F8B486F9694E57A8193B6CD317B1C1CD350EE9DB618",
+          "lines": [
+            26
+          ]
+        }
+      ]
+    },
+    "301": {
+      "task": 70,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Â³Ò¯¶Ô»°.lua",
+          "sha256": "050AFAB15CF92D17D8947859C06EC02F0043CCBF60E769441B4F9E380DF0B3A1",
+          "lines": [
+            51
+          ]
+        }
+      ]
+    },
+    "302": {
+      "task": 65,
+      "done": [
+        9,
+        11
+      ],
+      "evidence": [
+        {
+          "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Å£Å£¶Ô»°.lua",
+          "sha256": "1F5C4A39AD31ADED5C59A9ECAAB2AC641EB67B6FC5214F1C9E1FE8D420A3E7D2",
+          "lines": [
+            31
+          ]
+        },
+        {
+          "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_Å£Å£¶Ô»°.lua",
+          "sha256": "1F5C4A39AD31ADED5C59A9ECAAB2AC641EB67B6FC5214F1C9E1FE8D420A3E7D2",
+          "lines": [
+            64
+          ]
+        }
+      ]
+    },
+    "303": {
+      "task": 69,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/Î÷±±ÄÏÇø/ÓÀÀÖÕò/npc/ÓÀÀÖÕò_ÀîÔ¥¶Ô»°.lua",
+          "sha256": "B403D4F25E8DF3918442EE187851FEDC6197DB5FC5078325A7CCC42D3A961DFE",
+          "lines": [
+            51
+          ]
+        }
+      ]
+    },
+    "401": {
+      "task": 74,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_ÀÏÖì¶Ô»°.lua",
+          "sha256": "7E92F1EF6B19EF00C22C7C48C271E1542980B9DDAA521C00DAF03BA5C4579A5D",
+          "lines": [
+            28
+          ]
+        }
+      ]
+    },
+    "402": {
+      "task": 72,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ó¯Ó¯¶Ô»°.lua",
+          "sha256": "4623DE042ED1FF69F61B740599B067EA3FB7BBEE84E903319891B20A840C213E",
+          "lines": [
+            41
+          ]
+        }
+      ]
+    },
+    "403": {
+      "task": 68,
+      "done": [
+        4,
+        5
+      ],
+      "evidence": [
+        {
+          "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ë«Ë«¶Ô»°.lua",
+          "sha256": "2EFB9E42CFF3363967B756B355CDBE5A5655DE5354526438F2C887EABE244867",
+          "lines": [
+            47
+          ]
+        },
+        {
+          "path": "script/ÖÐÔ­±±Çø/ÖìÏÉÕò/npc/ÖìÏÉÕò_Ë«Ë«¶Ô»°.lua",
+          "sha256": "2EFB9E42CFF3363967B756B355CDBE5A5655DE5354526438F2C887EABE244867",
+          "lines": [
+            56
+          ]
+        }
+      ]
+    },
+    "501": {
+      "task": 73,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ð¡Áú¶Ô»°.lua",
+          "sha256": "8B4E0F6582ADF7F53EC02A0239BF07B38EBE5BBF70113D77CC2B916E881C8770",
+          "lines": [
+            25
+          ]
+        }
+      ]
+    },
+    "502": {
+      "task": 71,
+      "done": [
+        4,
+        5
+      ],
+      "evidence": [
+        {
+          "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+          "sha256": "AD44F600A9FFCE6E7315AD0DEDFD72A26B3AF0873426E317510E22CE8B901879",
+          "lines": [
+            17
+          ]
+        },
+        {
+          "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_ËÕ´óÂè¶Ô»°.lua",
+          "sha256": "AD44F600A9FFCE6E7315AD0DEDFD72A26B3AF0873426E317510E22CE8B901879",
+          "lines": [
+            29
+          ]
+        }
+      ]
+    },
+    "503": {
+      "task": 66,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/ÖÐÔ­ÄÏÇø/µ¾Ïã´å/npc/µ¾Ïã´å_Ð¡À¼¶Ô»°.lua",
+          "sha256": "0C381E05E8D7CF92667456B9A508204392A219BAB1A4CF74B5C403A7C1B0E08F",
+          "lines": [
+            21
+          ]
+        }
+      ]
+    },
+    "601": {
+      "task": 25,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÉÏ¹ÙÇï.lua",
+          "sha256": "85BE7EE3CB39A2DA03CDC8BBED0076D986FC39C04622D1C015BC6A4D11F18051",
+          "lines": [
+            34
+          ]
+        }
+      ]
+    },
+    "602": {
+      "task": 26,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Â·ÈË_ÆòØ¤.lua",
+          "sha256": "B369C1C9B6DDCEC58AC517EAF0805858ECE8A0A0560BE4D10A4540F352CF1A2A",
+          "lines": [
+            40
+          ]
+        }
+      ]
+    },
+    "603": {
+      "task": 27,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/Î÷±±±±Çø/ÁúÃÅÕò/npc/Ö°ÄÜ_¿ÍÕ»ÀÏ°åÄï.lua",
+          "sha256": "10D268B3F178B65D45340066514218681EADF161B5B0E4C63C162D4B9AFB6C73",
+          "lines": [
+            18
+          ]
+        }
+      ]
+    },
+    "701": {
+      "task": 22,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Ö°ÄÜ_ÎäÊ¦.lua",
+          "sha256": "B44AB710F34D9E3DA5667263A147C2E9A37393CC8FB89CFF0A220330FB988638",
+          "lines": [
+            20
+          ]
+        }
+      ]
+    },
+    "702": {
+      "task": 23,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Âê&°¢È«.lua",
+          "sha256": "321757A84BEBF2683AEBCC219EA5840FB13DDC8FAD1D90F22003886D89B96204",
+          "lines": [
+            37
+          ]
+        }
+      ]
+    },
+    "703": {
+      "task": 24,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/Î÷ÄÏÄÏÇø/Ê¯¹ÄÕò/npc/Â·ÈË_°¢Çí.lua",
+          "sha256": "BC6959042F488F080A3193F1A66C87FEA22CC8613820A46A60E460F051ABDC58",
+          "lines": [
+            22
+          ]
+        }
+      ]
+    },
+    "801": {
+      "task": 18,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/global/pgaming/npc/taphoa/thon/longtuyenthon.lua",
+          "sha256": "4A6DC10279427AA66AE579201F084943E9533C74EAF942959F8A1D7749CECCD4",
+          "lines": [
+            57
+          ]
+        }
+      ]
+    },
+    "802": {
+      "task": 19,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_Åí·Å.lua",
+          "sha256": "CBD7E0BE74D88F69D414EB27899C74BC4B5E34889C07EBC5B19B0EE58E29F97F",
+          "lines": [
+            22
+          ]
+        }
+      ]
+    },
+    "803": {
+      "task": 20,
+      "done": [
+        10
+      ],
+      "evidence": [
+        {
+          "path": "script/½­ÄÏÇø/ÁúÈª´å/npc/Â·ÈË_ÖÓÀë.lua",
+          "sha256": "EB62D5E0A67D48A2E993C1ED9334CC05E659EC1D026AC3CB60F139BD0330B6BF",
+          "lines": [
+            13
+          ]
+        }
+      ]
+    }
+  },
+  "navigation_return": [
+    {
+      "path": "script/global/station.lua",
+      "sha256": "66AE191812D8FDBCBC642393095C1BC821618A53EDFDC7B80FF2B82F8584F2F1",
+      "lines": [
+        150,
+        153,
+        156,
+        200,
+        204,
+        207,
+        235,
+        240,
+        243
+      ]
+    },
+    {
+      "path": "script/global/gm/gm_script.lua",
+      "sha256": "E6143EE3038F5F376B171B88FD288BCE1F4B014BB63EC84EA19AEC5A6A5322CB",
+      "lines": [
+        1535,
+        1536,
+        1553,
+        1554
+      ]
+    },
+    {
+      "path": "script/task/newtask/map_index.lua",
+      "sha256": "93959E2979916701F5DB83BC314FEBA53C2B8F8F712016C9595BE0D9A05D2112",
+      "lines": [
+        266,
+        270
+      ]
+    }
+  ]
+}

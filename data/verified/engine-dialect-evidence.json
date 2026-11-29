@@ -1,0 +1,12 @@
+{
+  "schema": "jxqa.engine-dialect-evidence.v1",
+  "source_root": "G:/Games/VLTK/05_UAT/V5.2/CGPT_RC08_NATIVE/evidence",
+  "observed_in": "Separate CGPT RC09/RC10 native audit, 2026-11-26; not a JxQA native run",
+  "references": [
+    {"path": "RC10_NATIVE_CHECKPOINT_20261126.md", "sha256": "A6892D16390CFB43C26E796D93944D42B56C395488B50C0EF01C67279327D52B", "finding": "Reports actual Lua4 dostring compile and rejected mutable nested closure; pcall and string unavailable, strlen/strfind/unpack available."},
+    {"path": "NATIVE_AB_CODE_AUDIT_20261126.json", "sha256": "0DF35D0172D565826BC1AE538EC18FD27ABB02E5F781E99281362FA1C4395242", "finding": "Rows CAP|dostring|function, CAP|pcall|nil, positive and negative compiler controls."},
+    {"path": "native_api_probe.lua", "sha256": "641C3E677AA23C075628E45373C9529250178716E3E0AC1683998C56A04BE8FB", "finding": "Probe tests types of true/false, but their returned types were not retained in inspected result; do not assume globals exist."}
+  ],
+  "decision": "Generate 1/nil flags and avoid Lua5-only boolean literals, modern standard-library namespaces and local function declarations. Preserve raw source bytes and numeric state values, including 0. Lua5.1 tests are simulations only.",
+  "limits": "Exact JxQA Lua4 parsing, native Include/callback execution, client font and gameplay remain unverified. Existing RC10 client endpoint/login gate remains HOLD. No VM/server boot or modification of other project."
+}

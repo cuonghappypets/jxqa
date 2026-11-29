@@ -1,0 +1,266 @@
+[
+  {
+    "guide_line": 1532,
+    "source": "script/task/newtask/branch/zhengpai/branch_aoyunzong.lua",
+    "sha256": "1AE0E1FD15586DBCBDEF52CFD0125DD5C5CF507F9233201F90249C75836943CE",
+    "source_lines": [
+      42,
+      386
+    ],
+    "before": "{{1050,{1000}},{196,{0}}}",
+    "after": [
+      [
+        1050,
+        [
+          1000
+        ]
+      ]
+    ],
+    "unclaimed_bit": [
+      196,
+      1
+    ]
+  },
+  {
+    "guide_line": 1545,
+    "source": "script/task/newtask/branch/zhengpai/branch_aoyunzong.lua",
+    "sha256": "1AE0E1FD15586DBCBDEF52CFD0125DD5C5CF507F9233201F90249C75836943CE",
+    "source_lines": [
+      42,
+      390
+    ],
+    "before": "{{1051,{1000}},{196,{0,1}}}",
+    "after": [
+      [
+        1051,
+        [
+          1000
+        ]
+      ]
+    ],
+    "unclaimed_bit": [
+      196,
+      2
+    ]
+  },
+  {
+    "guide_line": 1556,
+    "source": "script/task/newtask/branch/zhengpai/branch_aoyunzong.lua",
+    "sha256": "1AE0E1FD15586DBCBDEF52CFD0125DD5C5CF507F9233201F90249C75836943CE",
+    "source_lines": [
+      42,
+      394
+    ],
+    "before": "{{1052,{1000}},{196,{0,1,2,3,4,5}}}",
+    "after": [
+      [
+        1052,
+        [
+          1000
+        ]
+      ]
+    ],
+    "unclaimed_bit": [
+      196,
+      3
+    ]
+  },
+  {
+    "guide_line": 1564,
+    "source": "script/task/newtask/branch/zhengpai/branch_aoyunzong.lua",
+    "sha256": "1AE0E1FD15586DBCBDEF52CFD0125DD5C5CF507F9233201F90249C75836943CE",
+    "source_lines": [
+      42,
+      398
+    ],
+    "before": "{{1053,{1000}},{196,{1,2,3,4,5,6}}}",
+    "after": [
+      [
+        1053,
+        [
+          1000
+        ]
+      ]
+    ],
+    "unclaimed_bit": [
+      196,
+      4
+    ]
+  },
+  {
+    "guide_line": 1578,
+    "source": "script/task/newtask/branch/zhongli/branch_liunanyun.lua",
+    "sha256": "23CA8B1510098D1C1D535532F89A810ECA5F24A5D873D79295D17E7D914967A8",
+    "source_lines": [
+      41,
+      391
+    ],
+    "before": "{{1054,{1000}},{197,{0}}}",
+    "after": [
+      [
+        1054,
+        [
+          1000
+        ]
+      ]
+    ],
+    "unclaimed_bit": [
+      197,
+      1
+    ]
+  },
+  {
+    "guide_line": 1589,
+    "source": "script/task/newtask/branch/zhongli/branch_liunanyun.lua",
+    "sha256": "23CA8B1510098D1C1D535532F89A810ECA5F24A5D873D79295D17E7D914967A8",
+    "source_lines": [
+      41,
+      395
+    ],
+    "before": "{{1054,{1000}},{197,{0,1}}}",
+    "after": [
+      [
+        1055,
+        [
+          1000
+        ]
+      ]
+    ],
+    "unclaimed_bit": [
+      197,
+      2
+    ]
+  },
+  {
+    "guide_line": 1598,
+    "source": "script/task/newtask/branch/zhongli/branch_liunanyun.lua",
+    "sha256": "23CA8B1510098D1C1D535532F89A810ECA5F24A5D873D79295D17E7D914967A8",
+    "source_lines": [
+      41,
+      399
+    ],
+    "before": "{{1056,{1000}},{197,{1,2,3,4,5}}}",
+    "after": [
+      [
+        1056,
+        [
+          1000
+        ]
+      ]
+    ],
+    "unclaimed_bit": [
+      197,
+      3
+    ]
+  },
+  {
+    "guide_line": 1606,
+    "source": "script/task/newtask/branch/zhongli/branch_liunanyun.lua",
+    "sha256": "23CA8B1510098D1C1D535532F89A810ECA5F24A5D873D79295D17E7D914967A8",
+    "source_lines": [
+      41,
+      403
+    ],
+    "before": "{{1057,{1000}},{197,{1,2,3,4,5,6}}}",
+    "after": [
+      [
+        1057,
+        [
+          1000
+        ]
+      ]
+    ],
+    "unclaimed_bit": [
+      197,
+      4
+    ]
+  },
+  {
+    "guide_line": 1617,
+    "source": "script/task/newtask/branch/xiepai/passerby_tuobahuaichuan.lua",
+    "sha256": "686552647734EB77E252DE170AE6958217D2BD0C23F2591A524AF674610F311A",
+    "source_lines": [
+      41,
+      464
+    ],
+    "before": "{{1058,{1000}},{198,{0}}}",
+    "after": [
+      [
+        1058,
+        [
+          1000
+        ]
+      ]
+    ],
+    "unclaimed_bit": [
+      198,
+      1
+    ]
+  },
+  {
+    "guide_line": 1627,
+    "source": "script/task/newtask/branch/xiepai/passerby_tuobahuaichuan.lua",
+    "sha256": "686552647734EB77E252DE170AE6958217D2BD0C23F2591A524AF674610F311A",
+    "source_lines": [
+      41,
+      468
+    ],
+    "before": "{{1059,{1000}},{198,{0,1}}}",
+    "after": [
+      [
+        1059,
+        [
+          1000
+        ]
+      ]
+    ],
+    "unclaimed_bit": [
+      198,
+      2
+    ]
+  },
+  {
+    "guide_line": 1638,
+    "source": "script/task/newtask/branch/xiepai/passerby_tuobahuaichuan.lua",
+    "sha256": "686552647734EB77E252DE170AE6958217D2BD0C23F2591A524AF674610F311A",
+    "source_lines": [
+      41,
+      472
+    ],
+    "before": "{{1060,{1000}},{198,{0,1,2}}}",
+    "after": [
+      [
+        1060,
+        [
+          1000
+        ]
+      ]
+    ],
+    "unclaimed_bit": [
+      198,
+      3
+    ]
+  },
+  {
+    "guide_line": 1647,
+    "source": "script/task/newtask/branch/xiepai/passerby_tuobahuaichuan.lua",
+    "sha256": "686552647734EB77E252DE170AE6958217D2BD0C23F2591A524AF674610F311A",
+    "source_lines": [
+      41,
+      476
+    ],
+    "before": "{{1060,{1000}},{198,{0,1,2,3,4,5,6}}}",
+    "after": [
+      [
+        1061,
+        [
+          1000
+        ]
+      ]
+    ],
+    "unclaimed_bit": [
+      198,
+      4
+    ]
+  }
+]
