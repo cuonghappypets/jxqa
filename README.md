@@ -10,7 +10,7 @@ JxQA giúp bạn biết gặp ai, đi đâu, tọa độ nào và cần làm gì
 
 ![Cẩm nang Võ Lâm](images/handbook.webp)
 
-Tải hoặc clone repository, giải nén nếu cần, rồi chạy `OPEN-HANDBOOK.cmd` hoặc mở `handbook/index.html` bằng trình duyệt. Không cần cài MkDocs, Python hoặc chạy server để đọc cẩm nang.
+**[Mở cẩm nang trực tuyến](https://cuonghappypets.github.io/jxqa-handbook/)** — xem trực tiếp trên trình duyệt, không cần tải addon hoặc cài phần mềm. Bản HTML offline vẫn có thể mở từ bản clone repository bằng `OPEN-HANDBOOK.cmd`. Gói Releases chỉ chứa addon và dữ liệu cần thiết để cài thử.
 
 | Thôn Trấn | Môn Phái | Hoàng Kim |
 | --- | --- | --- |
