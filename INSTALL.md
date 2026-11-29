@@ -2,7 +2,7 @@
 
 **Chỉ sử dụng bản game clone độc lập để thử nghiệm.** Chưa nghiệm thu trực tiếp trong engine JX. Không cài vào PLAY, không ghi đè lệnh bài gốc 4911.
 
-Cẩm nang không cần cài addon: chạy OPEN-HANDBOOK.cmd.
+Cẩm nang trực tuyến: https://cuonghappypets.github.io/jxqa/
 
 ## Addon
 
@@ -26,5 +26,5 @@ py tools/install_sandbox.py uninstall sandbox/my-game
 
 Không xóa backup/journal thủ công; nếu có drift, dừng kiểm tra. Rollback file không rollback database. Không cài chồng alpha.9 lên bản cũ chưa gỡ.
 
-Installer và dữ liệu bắt buộc giữ nguyên byte từ alpha.9. Xem cẩm nang offline tại handbook/getting-started/install-jxv5.html để biết chi tiết.
+Installer và dữ liệu bắt buộc giữ nguyên byte từ alpha.9. Xem https://cuonghappypets.github.io/jxqa/getting-started/install-jxv5.html để biết chi tiết.
 

@@ -10,11 +10,11 @@ JxQA giúp bạn biết gặp ai, đi đâu, tọa độ nào và cần làm gì
 
 ![Cẩm nang Võ Lâm](images/handbook.webp)
 
-**[Mở cẩm nang trực tuyến](https://cuonghappypets.github.io/jxqa-handbook/)** — xem trực tiếp trên trình duyệt, không cần tải addon hoặc cài phần mềm. Bản HTML offline vẫn có thể mở từ bản clone repository bằng `OPEN-HANDBOOK.cmd`. Gói Releases chỉ chứa addon và dữ liệu cần thiết để cài thử.
+**[Mở cẩm nang trực tuyến](https://cuonghappypets.github.io/jxqa/)** — xem trực tiếp trên trình duyệt, không cần tải addon hoặc cài phần mềm. Bản HTML offline vẫn có thể mở từ bản clone repository bằng `OPEN-HANDBOOK.cmd`. Gói Releases chỉ chứa addon và dữ liệu cần thiết để cài thử.
 
 | Thôn Trấn | Môn Phái | Hoàng Kim |
 | --- | --- | --- |
-| ![Thôn Trấn](handbook/assets/banners/thon-tran-thumb.webp) | ![Môn Phái](handbook/assets/banners/mon-phai-thumb.webp) | ![Hoàng Kim](handbook/assets/banners/hoang-kim-thumb.webp) |
+| ![Thôn Trấn](docs/assets/banners/thon-tran-thumb.webp) | ![Môn Phái](docs/assets/banners/mon-phai-thumb.webp) | ![Hoàng Kim](docs/assets/banners/hoang-kim-thumb.webp) |
 | 8 thôn, 24 nhiệm vụ | 10 môn phái cổ điển | Long Ngũ, chính tuyến và phụ tuyến theo ba phe |
 
 - Tra cứu bằng tên, NPC, vật phẩm, cấp độ hoặc tọa độ; tìm tiếng Việt có dấu và không dấu.
@@ -36,7 +36,7 @@ Chưa nghiệm thu trực tiếp trong engine JxV5.2. Chỉ cài thử trên clo
 - `addon/`: payload và manifest.
 - `tools/install_sandbox.py`: installer và rollback có kiểm tra tương thích.
 - `data/verified/`: chỉ bảy file bằng chứng bắt buộc để installer kiểm tra manifest.
-- `handbook/`: cẩm nang HTML tĩnh.
+- `docs/`: cẩm nang HTML tĩnh.
 
 Không chứa snapshot source game, dữ liệu server, sandbox hoặc lịch sử nghiên cứu. Cẩm nang và addon là hai thành phần độc lập.
 
