@@ -25,6 +25,7 @@ JxQA giúp bạn biết gặp ai, đi đâu, tọa độ nào và cần làm gì
 
 **0.1.0-alpha.9 — bản thử nghiệm.** Addon gồm 17 file Lua riêng, không ghi đè lệnh bài gốc. Hỗ trợ hướng dẫn và điều hướng theo tiến độ nhân vật; không tự nhận, hoàn thành hoặc reset nhiệm vụ, không tự trao thưởng.
 
+- [Tải addon alpha.9](https://github.com/cuonghappypets/jxqa/releases/download/v0.1.0-alpha.9/JxQA-0.1.0-alpha.9-addon.zip) — chỉ gói cài addon, không kèm website.
 - [Hướng dẫn cài đặt thử nghiệm](INSTALL.md)
 - [Thay đổi](CHANGELOG.md)
 - [Tình trạng quyền phân phối](LICENSE_STATUS.md)
